@@ -83,3 +83,9 @@ Under rooted ancestry, mainly through birth, census and residence records. Genet
 ## Are tax and economic policy covered?
 
 Only how each model approaches them. The Tax, Land and Money documentation covers the detail. See [connections to related topics](../resources/connections-to-related-topics.md).
+
+<br>
+
+## How does superintelligence help communities investigate ancestry and compare choices about national life?
+
+It can help compare records, check [ancestry estimates](../superintelligence-and-nations/evidence-of-ancestry.md) and examine [results in different communities](../superintelligence-and-nations/comparing-communities.md). Residents decide which outcomes matter, with existing status and basic protections preserved.

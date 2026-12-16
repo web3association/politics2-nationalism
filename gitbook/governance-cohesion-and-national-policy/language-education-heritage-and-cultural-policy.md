@@ -248,3 +248,5 @@ Culture is also affected by land use, planning and infrastructure. Historic buil
 ## Cultural requirements and prohibitions
 
 Some states may seek to protect culture through rules restricting particular practices. The proposed uses and limitations of such prohibitions, including the difficulty of regulating private behaviour, are discussed in **Naturalisation and civic or cultural citizenship tests**. The broader problem is that culture cannot be reduced to a list of visible practices. Language, institutions, family life, habits and personal preferences all contribute to its continuity.
+
+Compare [translation, local teaching and community archives](../superintelligence-and-nations/language-and-culture.md) against two different aims, access today and transmission to children over time.

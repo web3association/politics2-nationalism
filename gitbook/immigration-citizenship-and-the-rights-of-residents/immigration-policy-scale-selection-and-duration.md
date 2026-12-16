@@ -143,3 +143,9 @@ Immigration restriction is not necessarily far-right, and support for immigratio
 | **Risk at the extreme**         | Understates housing, service, labour-market, integration or consent constraints.                                                 | Converts concerns about continuity or borders into collective blame or unequal treatment of minority citizens. |
 
 A country can combine controlled borders with refugee protection, a common language with minority cultural protections, or limited immigration with an achievable citizenship pathway. The main questions are therefore who may enter, whether residence is temporary or permanent, what integration is expected and when national membership becomes available.
+
+<br>
+
+## Revisiting a recruitment programme
+
+Before extending a recruitment programme, compare [actual care hours and vacancies](../superintelligence-and-nations/automation-and-migration.md) with the assumptions used when places were authorised. Reassess future entry separately from the security of current residents.

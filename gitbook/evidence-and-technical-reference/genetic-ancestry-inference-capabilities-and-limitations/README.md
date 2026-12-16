@@ -186,3 +186,9 @@ Some results may concern conditions where early action matters. Examples include
 The infrastructure developed for ancestry verification could also support a wider public health screening service. This could provide information about ancestral history, family relationships, traits and health risks.
 
 However, the governance of additional uses is a separate question from the original ancestry assessment. The relevant privacy and consent considerations are addressed in **Sensitive data, consent and privacy**.
+
+<br>
+
+## When the comparison changes
+
+Test the same family with [different reference samples](../../superintelligence-and-nations/evidence-of-ancestry.md). A shift in the estimate illustrates why [comparisons across groups](../../superintelligence-and-nations/interpreting-group-differences.md) require precise definitions and a separate account of uncertainty.

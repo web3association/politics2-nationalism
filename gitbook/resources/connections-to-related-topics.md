@@ -1,5 +1,7 @@
 # Connections to related topics
 
+[Governance](https://governance.politics2.org) covers how residents can challenge a forecast before [a local trial](../superintelligence-and-nations/northvales-decision.md). [Identity](https://identity.politics2.org) examines the privacy of [family records](../superintelligence-and-nations/evidence-of-ancestry.md) and other proofs.
+
 Several other topics examine economic and organisational institutions that interact with national self-government. They share a concern with local autonomy, unearned income and the rewards of contribution, and offer practical frameworks alongside the political questions examined here.
 
 <br>

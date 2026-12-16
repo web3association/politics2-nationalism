@@ -82,6 +82,15 @@
 * [Digital identity, consultation and democratic participation](political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md)
 * [Pluralism between and within political communities](political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md)
 
+## Superintelligence and nations
+
+* [What could better models reveal about ancestry?](superintelligence-and-nations/evidence-of-ancestry.md)
+* [What can genetics show about differences between groups?](superintelligence-and-nations/interpreting-group-differences.md)
+* [What can communities learn from one another?](superintelligence-and-nations/comparing-communities.md)
+* [Would automation change the case for immigration?](superintelligence-and-nations/automation-and-migration.md)
+* [What happens to a shared language and culture?](superintelligence-and-nations/language-and-culture.md)
+* [How should Northvale decide?](superintelligence-and-nations/northvales-decision.md)
+
 ## Evidence and technical reference
 
 * [Documentary genealogy and historical records](evidence-and-technical-reference/documentary-genealogy-and-historical-records.md)

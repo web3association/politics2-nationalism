@@ -87,3 +87,5 @@ Its openness depends on how narrowly culture is defined and whether cultural mem
 Because that population predominantly defines the national culture, protecting it can often be the most reliable way to preserve its heritage and culture.
 
 Ancestral nationalism should be the most reliable approach for preserving continuity of group identity, although even this model still does not prevent slow and gradual change through intermixing.
+
+Compare [a family history](../superintelligence-and-nations/evidence-of-ancestry.md) with [a difference between samples](../superintelligence-and-nations/interpreting-group-differences.md). A claim about relatives and a comparison of communities require different evidence.

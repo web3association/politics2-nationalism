@@ -134,3 +134,5 @@ Appeals and oversight should cover not only membership outcomes but also errors 
 ## Privacy as part of feasibility
 
 Privacy is not separate from the practical viability of the proposed system. Poor governance could produce public distrust, resistance and harmful secondary uses. Data collection, storage, access, retention, deletion and secondary use are some of the core design questions to resolve alongside test accuracy and administrative cost.
+
+One person's submission may reveal relationships involving relatives who never agreed to share them. Limit retention, prevent unrelated searches and provide [a voluntary alternative](../superintelligence-and-nations/evidence-of-ancestry.md) where a family wishes to keep its records private.

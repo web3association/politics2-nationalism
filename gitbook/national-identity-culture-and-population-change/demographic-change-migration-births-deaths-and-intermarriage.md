@@ -117,3 +117,9 @@ This can create conditions for disputes and conflict if the ancestral population
 The ancestral population may then need to reclaim its self-determination to better guarantee its continuity as a distinct group.
 
 A nation that wants more control over its future therefore benefits from understanding group differences before deciding whom to admit and who can become a citizen.
+
+<br>
+
+## Changing demand for paid work
+
+Vary [the pace of automation](../superintelligence-and-nations/automation-and-migration.md) alongside births, age, family formation and moves. A fall in recruitment this year leaves many effects on the next generation unresolved.

@@ -12,6 +12,7 @@
 * **Territorial self-government and institutional alternatives:** When territories have grounds for self-government, and the options ranging from local communities and devolution to federalism, special jurisdictions and independence.
 * **Comparative evaluation and competing arguments:** How the models compare on continuity, inclusion, freedom, equality, feasibility and cost, liberal critiques of nationalism, and the settings each model suits best, including mixed-model alternatives.
 * **Political transitions and future possibilities:** How changes could be made legitimately, protecting existing citizens and residents, local experimentation, digital identity and participation, and pluralism within and between communities.
+* **Superintelligence and nations:** What ancestry evidence can establish, how to compare community outcomes and how labour demand and translation affect national choices.
 * **Evidence and technical reference:** Genealogical records, what genetic ancestry testing can and can't establish, how a proposed ancestry verification process would work and its risks of error, and the handling of sensitive data.
 * **Background:** A short history of the ideas behind nationalism and self-determination.
 * **Resources:** Connections to related topics, a glossary, and sources and further reading.

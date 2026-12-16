@@ -178,3 +178,5 @@ Considering group differences is useful because it helps a population assess how
 * Does it prefer assimilation, integration or no additional settlement?
 
 The existence of potential economic benefits does not remove these questions about identity, culture and collective preferences.
+
+Where [demand for workers changes](../superintelligence-and-nations/automation-and-migration.md), compare participation outside employment too. A family may use [translation and local classes](../superintelligence-and-nations/language-and-culture.md) for different purposes.

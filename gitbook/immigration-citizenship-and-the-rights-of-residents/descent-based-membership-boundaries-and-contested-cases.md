@@ -269,3 +269,5 @@ These could allow communities to follow their preferences without continually re
 ## Relationship to verification
 
 Boundary rules determine what the system is trying to establish. Verification procedures determine how those rules are applied to individuals. Documentary evidence, genetic methods, reference populations, uncertainty, appeals, privacy and implementation costs are addressed separately in the section about evidence and technical references.
+
+A community chooses its criterion. An estimate under that criterion can be mistaken or change as evidence improves. Preserve [existing citizenship and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) while a person seeks correction of [the underlying record](../superintelligence-and-nations/evidence-of-ancestry.md).

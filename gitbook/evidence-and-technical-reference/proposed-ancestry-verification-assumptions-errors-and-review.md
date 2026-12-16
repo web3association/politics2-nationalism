@@ -250,3 +250,5 @@ The intention is to reduce large-scale error and allow the system to improve bef
 ## Verification and political legitimacy
 
 A technically functioning system does not eliminate disputes about the membership rule itself. People may challenge both the quality of the evidence and the legitimacy of using ancestry to determine rights. The constitutional and democratic issues are therefore separate from the laboratory and administrative process. They are addressed in **Constitutional change, consent and democratic legitimacy**.
+
+Give applicants the evidence, method and version behind a result. Offer independent review and alternative records. A later change in [the reference sample](../superintelligence-and-nations/evidence-of-ancestry.md) should reopen a disputed finding without jeopardising existing citizenship.

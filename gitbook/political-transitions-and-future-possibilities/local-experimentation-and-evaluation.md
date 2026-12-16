@@ -180,3 +180,5 @@ Successful local arrangements may attract wider support and influence national p
 * Financial sustainability.
 
 Local experiments provide evidence and experience. They do not automatically settle every question involved in national change.
+
+A result may depend on local volunteers or transport links. Repeat [the comparison](../superintelligence-and-nations/comparing-communities.md) in a different setting before wider adoption and record the conditions for [ending a trial](../superintelligence-and-nations/northvales-decision.md).

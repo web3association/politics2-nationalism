@@ -412,3 +412,5 @@ The detailed proposed distinctions between minimum rights, reciprocal access and
 Some decisions are primarily questions of political priority: who receives support, which communities are protected and what outcomes matter most. Others are primarily questions of implementation: how to build safely, manage efficiently or apply standards consistently. A workable system needs to recognise both.
 
 Technical competence does not decide every question of fairness, while political preference does not replace engineering, medical or administrative expertise.
+
+Compare [labour saved in administration](../superintelligence-and-nations/automation-and-migration.md) with continuing demand for housing, transport and care. Publish effects on neighbouring districts that share the facilities.
