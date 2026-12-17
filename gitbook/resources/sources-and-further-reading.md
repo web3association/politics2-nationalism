@@ -102,7 +102,7 @@ Identifies regional genetic groups in the United Kingdom, using people whose gra
 
 <br>
 
-## Superintelligence and nations
+## Superintelligence
 
 <br>
 

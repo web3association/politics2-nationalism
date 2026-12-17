@@ -82,7 +82,7 @@
 * [Digital identity, consultation and democratic participation](political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md)
 * [Pluralism between and within political communities](political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md)
 
-## Superintelligence and nations
+## Superintelligence <a href="#superintelligence-and-nations" id="superintelligence-and-nations"></a>
 
 * [What could better models reveal about ancestry?](superintelligence-and-nations/evidence-of-ancestry.md)
 * [What can genetics show about differences between groups?](superintelligence-and-nations/interpreting-group-differences.md)
