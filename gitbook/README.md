@@ -10,7 +10,7 @@ Different forms suit different societies, and people within any nation-state als
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * Each nation decides for itself who belongs to it, what it wants to preserve and how it is governed.
 * Historical peoples and cultures that want continuity can preserve it, and new societies can form around other ideas.
