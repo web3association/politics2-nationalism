@@ -24,7 +24,7 @@ Membership is open to people who adopt Northvale's language, customs and public 
 
 Full membership is based on descent from Northvale's historical population. Northvale might start with rooted ancestry, counting the descendants of everyone recorded as living there in a census taken a century ago, whatever their bloodline. Others can live and work there on long-term visas without becoming full political members. The model gives the strongest protection to the continuity of the historical population, but it raises the hardest questions about mixed ancestry, long-settled residents and people who have already become citizens.
 
-Under the proposed ancestral approach, existing citizens would remain unless the state could establish that they have stronger ancestral ties to another nation, and no one would lose citizenship without another secure nationality. See [existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
+Suppose Northvale's service recognises more of a citizen's ancestors elsewhere after a change of records. That leaves the person's existing citizenship in place. Compare [the case against withdrawal on ancestry alone](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough) with the case for letting an established population decide which traditions its institutions will maintain.
 
 ## A mixed approach
 

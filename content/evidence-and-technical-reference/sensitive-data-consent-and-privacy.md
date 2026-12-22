@@ -85,7 +85,11 @@ Credentials could reduce the need to repeatedly disclose underlying personal inf
 * Revocation rules.
 * Dispute resolution.
 
-Their privacy benefits depend on implementation rather than following automatically from the technology.
+## What if protection fails years after collection?
+
+If [P = NP undermined the confidentiality of stored records](../superintelligence-and-nations/p-versus-np-and-self-government.md), a different credential might protect future interactions. It could never recall copies already disclosed. A family relationship revealed in an old file might identify relatives who never agreed to take part.
+
+Before collecting sensitive information, ask whether the office can decide the case from less revealing evidence. Where it can, use that evidence. Where a finding is all that another office needs, provide only that finding. Set a retention period that allows a genuine appeal, limit access during it and check whether recipients also remove their copies. If exposure would put families at serious risk and the office cannot protect them, forgo collection and provide another route to a decision.
 
 ## Genetic information and family privacy
 

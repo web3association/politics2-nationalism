@@ -268,6 +268,8 @@ Major infrastructure includes:
 
 It can be assessed through engineering expertise, economic evidence and public need. However, infrastructure can become security-sensitive where it affects sovereignty or external control.
 
+A region could own a port and still rely on a single foreign service to settle every freight bill. If [P = NP undermined ordinary digital payments](../superintelligence-and-nations/p-versus-np-and-self-government.md), compare the cost of domestic settlement with the terms offered by a service shared with trading partners. Include the wages advanced while invoices are disputed, the cost of imported parts and the time small firms can afford to wait. A fall in the port's administrative costs could coincide with suppliers having to borrow more.
+
 **Civic nationalists** prioritise national benefit and equal access.
 
 **Cultural nationalists** may consider effects on historical towns, landscapes and cultural sites.

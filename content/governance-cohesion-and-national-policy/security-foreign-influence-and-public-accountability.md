@@ -158,3 +158,9 @@ Public accountability requires institutions that can identify misconduct, misuse
 Security policy is not only about identifying potential threats. It also concerns how institutions remain competent, transparent and accountable while exercising sensitive powers. The appropriate arrangements may differ between military command, public office, technical infrastructure, policing and ordinary employment.
 
 Different nationalist approaches place different weight on citizenship, cultural alignment and ancestry, but all must address the practical questions of vetting, external influence and misuse of public authority.
+
+## Who could refuse to recognise a national decision?
+
+Suppose a joint office certifies trade documents for [Northvale and a neighbouring port](../superintelligence-and-nations/p-versus-np-and-self-government.md). A foreign minister threatens to suspend recognition until Northvale changes its language policy. A domestic monopoly could use the same power against a district. In both cases ask which official can issue the order, who can overturn it and whether another office can settle outstanding claims.
+
+Agree grounds for suspension in advance. Require reasons, an independent appeal and review before an order can continue. Test a refusal by the largest trading partner. If no alternative can keep essential supplies moving, include that dependence in the decision to join the service.

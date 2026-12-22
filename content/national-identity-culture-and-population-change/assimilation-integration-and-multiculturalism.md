@@ -48,17 +48,11 @@ If it wants to remain homogeneous to protect its ancestral group's way of life, 
 
 ## Assumptions about the ability to assimilate
 
-A society may want to preserve its traditions while inviting migrants to join it. One potential problem is assuming that all groups can assimilate into another group's culture.
+If Northvale wants newcomers to learn its language, compare people who had a place in class with people still on the waiting list. Ask which lessons were accessible, how often learners used the language outside class and whether each person wanted the same level of fluency. Someone who uses both languages at home may have met the stated public goal while keeping a different family tradition.
 
-If a culture produces greater prosperity, there would be an argument for other nations to duplicate its most important features. Although this may be logical, it is not something regularly observed.
+A difference in average attainment leaves ability, opportunity and preference entangled. Inferring that ancestry prevents a group learning a culture would require ruling out these alternatives. [A model trained on group differences](../superintelligence-and-nations/interpreting-group-differences.md) could predict the old gap accurately even if a better timetable would close it. Test the change with the people previously unable to attend.
 
-One potential explanation is intellectual capacity. Some groups are more intelligent than others, and genetics influences this.
-
-Culture is downstream from the people who form the nation. In some instances, groups may be unable to replicate another group's culture because of differences in general intelligence.
-
-A second explanation is the practical reality of assimilation. Adopting another way of life can require abandoning practices and norms learned while growing up.
-
-People may be willing or able to abandon some aspects without fully giving up their historical identity.
+Adopting another way of life can also involve changing practices learned while growing up. Language proficiency tells us little about which other changes people would choose.
 
 ## Integration
 

@@ -10,9 +10,17 @@ Changing future admission rules is different from changing the status of people 
 
 ## When can existing citizenship change?
 
-Groups have the right to associate with one another and to end an association. A nation seeking ancestral self-determination may therefore reconsider whom it recognises as a citizen. That choice matters when groups no longer wish to share a government.
+A nation seeking ancestral self-determination may want to reconsider who belongs to it. The case for letting a voluntary association choose its members is strongest where a person who leaves can continue living, working and voting on the same terms. Removing citizenship can change all three conditions. What justifies that extra power?
 
 Revising the rules for future citizens is one decision. Applying those rules to people who already hold citizenship is another. Existing citizens rely on their status for political rights, legal protection and a secure place to live. Under the proposal, any decision to withdraw a person's citizenship would require an individual review and confirmation that the person already holds another secure nationality.
+
+## Would stronger ancestral ties elsewhere be enough?
+
+Suppose a more capable service finds a citizen's grandparents in another country's records. The citizen has a second passport but has always lived and voted here. The result might help establish a family connection. It cannot show that the citizen consented to give up their nationality or that the state may take it away.
+
+For states bound by the [1961 Convention on the Reduction of Statelessness](https://www.unhcr.org/rs/sites/rs/files/legacy-pdf/UNStatelessnessConvention1961eng.pdf#page=5), Article 9 prohibits deprivation of nationality on racial, ethnic, religious or political grounds. Holding another nationality does not remove that prohibition. Examine what the proposed criterion actually does, including whether a rule described as ancestral operates on ethnic grounds. Check the applicable constitution, law and treaty obligations before considering any change.
+
+A state could instead recognise historical communities, support their language and devolve decisions while preserving existing citizenship. That leaves the historical population without exclusive power over national decisions. It also lets people whose status is at stake help decide the rules. Prefer that approach to reopening citizenship on ancestry alone. Require a separate lawful basis and independent hearing for any proposed deprivation. The authority making the proposal must be open to challenge without using the records in dispute.
 
 ## Why a population might seek change
 
@@ -57,11 +65,21 @@ A transition may encounter people whose ancestral position is unclear. Reasons m
 * Mixed ancestry.
 * Uncertain links to another country.
 
-The proposed approach is that people retain legal status while evidence is reviewed. Possible arrangements include transitional citizenship, permanent residence or another protected legal category. Uncertainty should not be treated as proof that a person belongs nowhere.
+Keep existing citizenship and residence in force while the evidence is reviewed. Substituting a residence permit for citizenship can remove the right to vote on the very rule being challenged. Arrange temporary proof of existing rights if needed, with an independent appeal.
+
+## What if a national credential stops working abroad?
+
+A citizen living abroad cannot renew a travel document after the national identity service suspends a group of digital credentials. A long-term resident using the same service cannot show an employer that their permission to work continues. Neither person has applied for a change of status.
+
+Keep existing recognition in place while the evidence is checked. Give the citizen a consular hearing and the resident a local one, with an independent appeal. Consider earlier documents, independently retained decisions and testimony where displacement has destroyed records. Cover the period of review with temporary evidence limited to the purpose at hand. A missing entry by itself should settle neither citizenship nor residence.
+
+Test the result with the people who must accept it. Will the receiving authority recognise the document? Can the resident continue working while the office checks? Agree how to resolve a refusal across borders before relying on a single [credential service](digital-identity-consultation-and-democratic-participation.md). A decision to change membership rules requires its own justification and procedure.
+
+If the difficulty lasts for years, repeated short extensions can leave the same person unable to sign a lease or take a job. Offer durable evidence of the existing decision, fund local and consular review and set a deadline for either office to give reasons for a refusal. [Recognition of a qualification](../superintelligence-and-nations/p-versus-np-and-self-government.md), permission to work and recognition of nationality need separate answers. Keep current status in force while a refusal is challenged.
 
 ## Statelessness
 
-Citizenship deprivation may leave someone without any nationality if no other state recognises them. To avoid this, citizenship should not be revoked unless another secure nationality has already been obtained or is guaranteed through an enforceable arrangement. A connection by ancestry is not the same as an existing legal right to citizenship.
+Citizenship deprivation may leave someone without any nationality if no other state recognises them. To avoid this, citizenship should not be revoked unless another secure nationality has already been obtained. That safeguard on its own cannot justify deprivation. A connection by ancestry is not the same as an existing legal right to citizenship.
 
 ## Refusal by a receiving state
 

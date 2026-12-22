@@ -12,11 +12,11 @@ Ancestral membership boundaries determine who belongs to the nation and who can 
 
 The proposed boundary should be pragmatic, administratively workable and not excessively strict. If too rigid, it may create statelessness and unnecessary exclusion. If too loose, it may fail to protect the continuity and self-determination of the historical population. The following principles are proposed:
 
-* **Avoid statelessness:** No one should be left without a country of legal belonging. During a transition, people should retain legal status until another citizenship or secure status is available.
+* **Avoid statelessness:** Preserve existing nationality through any review. Another residence permit cannot supply citizenship or, on its own, justify [deprivation of nationality](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough).
 * **Avoid unrealistic purity standards:** Rules should account for mixed ancestry, uncertain records and historical population mixture rather than demand total purity.
 * **Protect ancestral continuity:** The boundary should preserve the identity and continuity of the long-established ancestral group.
 * **Protect self-determination:** Distinct ancestral groups should have meaningful opportunities to govern themselves where clear collective support exists.
-* **Distinguish citizenship from political membership:** Citizenship, voting and representation may use different thresholds. Legal citizenship can be broader to reduce statelessness, while political membership can be stricter.
+* **Distinguish citizenship from political membership:** Test any proposed difference in [voting rights](voting-representation-and-eligibility-for-public-office.md) against political equality and the applicable protections for citizens.
 * **Use proportionate restrictions:** Restrictions should be no stricter than necessary for the objective. Different requirements may apply to citizenship, voting, public office or migration decisions.
 * **Balance national and local authority:** Decisions better handled locally should not be controlled unnecessarily by national government. Local autonomy becomes especially important where some citizens have limited national influence.
 * **Establish clear rules:** The system should define ancestral ties, thresholds, evidence standards, mixed-ancestry cases and dispute procedures.
@@ -140,7 +140,7 @@ Some existing citizens may lack provable ties to the historical population and a
 * Historical displacement.
 * Insufficient data.
 
-Citizenship should not be revoked unless an alternative citizenship or secure status is available. A temporary or transitional citizenship category could be used during review, but the person should not become stateless.
+Where the evidence is uncertain, maintain existing citizenship. A secure residence permit abroad offers no answer to a claim that an existing citizenship was wrongly withdrawn. Give the person a hearing under the [rules for existing citizens](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 ## Serious crime and weak ancestral ties
 

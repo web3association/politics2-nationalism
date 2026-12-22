@@ -38,7 +38,7 @@ Yes. They may live and work there on long-term or perpetual visas without becomi
 
 ## Would existing citizens lose their citizenship?
 
-Groups have the right to associate with one another and to end an association. Citizenship can change as those relationships change. Under the proposed ancestral approach, existing citizens would keep their citizenship unless the state could establish stronger ancestral ties to another nation. Revocation would require another secure nationality, and grace periods would give people time to adjust. See [existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
+A proposal based on stronger ancestry elsewhere would put existing citizens at risk even if the state had to provide the evidence. Prefer preserving existing citizenship while communities pursue continuity through their institutions and local decisions. [Another passport and a family record](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough) cannot by themselves justify withdrawal. Keep existing status while a decision is challenged.
 
 ## How are minorities and dissenters protected?
 
@@ -63,3 +63,7 @@ Only how each model approaches them. The Tax, Land and Money documentation cover
 ## How does superintelligence help communities investigate ancestry and compare choices about national life?
 
 It can help compare records, check [ancestry estimates](../superintelligence-and-nations/evidence-of-ancestry.md) and examine [results in different communities](../superintelligence-and-nations/comparing-communities.md). Residents decide which outcomes matter, with existing status and basic protections preserved.
+
+## Would P = NP make it easier for small nations to govern themselves?
+
+It could if practical methods brought the cost of planning services within reach of small communities. If digital evidence also became unreliable, a worker might find it harder to have a qualification accepted abroad or receive wages from a foreign employer. [Northvale's port](../superintelligence-and-nations/p-versus-np-and-self-government.md) shows why it can make sense to run a service locally and agree how to recognise one another's decisions across borders.

@@ -100,7 +100,7 @@ Blood nationalism may be easier to envisage where those that will be excluded ha
 
 For states previously organised on a civic basis, milder nativist approaches or rooted ancestry may be more practical than strict blood nationalism. They could begin addressing demographic change without requiring membership to depend entirely on common blood.
 
-A proposed ancestral approach would allow existing citizens to remain unless the state can establish that they have stronger ancestral ties to another nation. This places the burden on the state rather than requiring every individual to prove inclusion in a narrowly defined biological group.
+One proposal would require the state to show stronger ancestral ties elsewhere before reconsidering anyone's citizenship. This shifts the burden away from individuals with missing family records. Even perfect evidence of those ties leaves [the legal basis and justification for withdrawal](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough) unresolved. Protecting historical institutions while retaining existing citizenship avoids that risk.
 
 Under stricter blood or blood-and-soil approaches, that burden could instead fall on each person. Because civic citizenship is widespread, the ancestral approach is presented as more pragmatic for avoiding statelessness during a transition.
 

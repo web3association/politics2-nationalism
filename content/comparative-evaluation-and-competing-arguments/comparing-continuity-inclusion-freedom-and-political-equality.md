@@ -120,15 +120,11 @@ Members of the historical population may also disagree with the dominant cultura
 
 ## Intelligence, inherited characteristics and dysgenic concerns
 
-Differences in general intelligence and behaviours between populations can be highly relevant to long-term outcomes. Some differences may be reduced through environmental improvements, including nutrition and education.
+A distinct argument for an ancestral boundary is that it could preserve inherited characteristics thought to sustain prosperity and trust. This is a prediction about outcomes in future generations. It needs stronger evidence than the observation that a historical population values continuity.
 
-However, differences can persist even in prosperous and diverse societies where groups live in similar environments. Under civic or cultural nationalism, populations with lower average IQ could migrate and obtain citizenship.
+A national average can move when the shares of groups with different measured scores change. The calculation holds scores fixed. It cannot tell us why the groups differed, whether the next generation will face the same conditions or whether a change in citizenship rules would alter who lives, works or raises children in the country. [The limits of population comparisons](../superintelligence-and-nations/interpreting-group-differences.md) apply even when a model can process every available record.
 
-Intermixing with the historical population could produce an intellectual dysgenic trend. Even without intermixing, growth in a lower-average-IQ population could reduce the national average.
-
-This could negatively affect cohesion, crime and economic prosperity. From the perspective of ancestral nationalism, restricting membership can help preserve inherited characteristics of the historical population, including physical traits, intelligence and behaviour.
-
-It is therefore seen as a more effective solution for reducing uncertainty about the long-term effects of population replacement or intermixing.
+Compare all three approaches on the outcomes at issue, including education, security and economic opportunity. Test them against changes to schools and public institutions under existing membership rules. A preference for the continuity of a historical people can stand on its own. The comparison above gives no basis for crediting a membership rule with an additional gain in intelligence, trust or prosperity.
 
 ## Diversity within states and between nations
 

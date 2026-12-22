@@ -66,7 +66,7 @@ Differences may also involve sexuality, proselytising, public religious expressi
 
 ## Work ethic and economic outcomes
 
-Groups may differ in willingness or ambition to work, producing differences in access to jobs and business opportunities. Unequal outcomes can generate wealth gaps. Groups may also differ in how they interpret success and failure, or in their willingness to rely on state welfare. These differences can contribute to disputes about contribution, fairness and public support.
+Two districts with similar numbers of people looking for work may differ in vacancies, working hours and unpaid care. If [automation](../superintelligence-and-nations/automation-and-migration.md) removes jobs in only one, a subsequent difference in employment is poor evidence of a difference in willingness to work. Ask which opportunities people actually had, who could reach them and what residents contributed outside paid employment before judging the fairness of support.
 
 ## Historical grievances
 
@@ -87,14 +87,9 @@ The security and sovereignty dimensions are considered further in **Security, fo
 
 ## Intelligence
 
-Differences in intelligence between groups could contribute to:
+Suppose an employer records lower assessment scores for workers from one district. Test whether the assessment predicts performance in the job, whether both groups had the same training and whether it measured familiarity with the test language. Then repeat the comparison with the [qualifications workers can actually establish](../superintelligence-and-nations/p-versus-np-and-self-government.md) if digital credentials become unreliable.
 
-* Skills gaps.
-* Group dominance in particular industries.
-* Unequal wealth outcomes.
-* Uneven distributions of skills across economic sectors.
-
-Lower intelligence can be associated with higher crime and impulsivity, and greater vulnerability to misinformation, exploitation and poor decision-making. Differences in reproduction, migration and acceptance of cousin marriage could contribute to a decline in the population's average intelligence over time. A decline could make other issues, including crime, work ethic and politics, increasingly problematic. Lower intelligence does not necessarily create disputes directly. However, it can produce conditions in which problems arise more frequently and lead to conflict.
+The pattern could come from who reached the assessment at all. Even a stable difference in group averages cannot by itself establish a genetic cause or justify an inference about an individual's conduct. [Separate measurements from explanations](../superintelligence-and-nations/interpreting-group-differences.md) before deciding whether to change training, recruitment or the service recognising qualifications.
 
 ## Gender norms and child welfare
 

@@ -12,6 +12,8 @@ Suppose a district can automate scheduling and translation immediately. With slo
 
 Now assume equipment becomes reliable enough to save half the time per visit. If the number needing visits doubles, total hours stay the same. If needs stay level, a recruitment target based on last year's vacancies deserves revision. Check actual waiting times, quality and what residents want a person to do.
 
+A district can have qualified carers already living there and still report vacancies because employers cannot confirm their training. Separate hours lost to [disputed qualifications](p-versus-np-and-self-government.md) from hours saved by better scheduling. Compare a funded assessment of practical skills with recruitment elsewhere, using the same standard of care and counting how soon patients could be seen.
+
 ## How might communities respond?
 
 A civic model may emphasise equal participation and a path to citizenship. A cultural model may expand language teaching. An ancestral community may prioritise links with families abroad. A mixed model may distinguish labour entry from longer-term membership. Each needs to account for births, ageing, households with several backgrounds and intermarriage over generations. Protect existing citizenship, residence and due process under every approach.

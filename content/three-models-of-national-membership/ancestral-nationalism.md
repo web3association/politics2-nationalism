@@ -38,7 +38,7 @@ Voting rights may be granted to all citizens or only to citizens meeting a parti
 
 Eligibility to represent or govern the nation may similarly be available to all citizens or restricted to those meeting a stronger ancestral requirement. Ancestral thresholds for citizenship, voting and public office do not necessarily have to be identical.
 
-The argument for separate thresholds is that legal belonging and political control serve different purposes. Local and regional communities may also set stricter ancestral standards for their own membership, including blood-and-soil requirements, while the national boundary stays broader. The resulting questions about unequal citizenship, local autonomy, safeguards and legitimacy are examined in the membership and comparative-evaluation pages.
+The argument for separate thresholds is that legal belonging and political control serve different purposes. Local and regional communities may also set stricter ancestral standards for their own membership, including blood-and-soil requirements, while the national boundary stays broader. For a public election, test any further restriction against [the political rights of existing citizens](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md#are-national-voting-rights-necessary). A voluntary association may have a stronger case for a distinct membership rule than a body exercising power over every resident. An inability to recover a family record should leave [existing citizenship](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) intact.
 
 ## Boundary and verification questions
 

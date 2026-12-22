@@ -6,7 +6,7 @@ description: >-
 
 # Constitutional change, consent and democratic legitimacy
 
-Political systems are difficult to change because they determine who holds power, who belongs to the political community and how collective decisions are made. Over time, a system becomes embedded in laws. institutions, education, public expectations and personal identity. Even where people believe another arrangement would be better, changing the existing system can therefore be slow, contested and complex.
+Political systems are difficult to change because they determine who holds power, who belongs to the political community and how collective decisions are made. Over time, a system becomes embedded in laws, institutions, education, public expectations and personal identity. Even where people believe another arrangement would be better, changing the existing system can therefore be slow, contested and complex.
 
 Proposing an alternative is only the beginning. A transition also requires persuasion, institutional reform, dispute management and a legitimate process for expressing the affected population's preferences. These difficulties become more substantial where the proposal changes citizenship or voting rights.
 
@@ -20,7 +20,7 @@ Every state needs some common rules, but not every aspect of life needs to follo
 
 Some communities may organise around liberal or universalist commitments. Others may place greater emphasis on ancestry and inherited culture. However, voluntary cultural association is different from public authority over everyone living in a territory.
 
-Meaningful choice requires opportunities to challenge local decisions and change arrangements, it shouldn't always default to an expectation that dissenters move away.
+Give dissenters who stay a way to challenge local decisions and change arrangements.
 
 ## Willingness to pursue change
 
@@ -62,6 +62,14 @@ The most serious disputes arise where people who previously possessed citizenshi
 A system cannot be replaced through force, manipulation or unclear procedures without risking serious division. Processes for foundational political change need to be transparent and peaceful.
 
 The more fundamental the change, the greater the need for clear procedures, public scrutiny, safeguards, legal clarity and a credible expression of consent. Changes involving citizenship deprivation or political exclusion also raise substantial legal, ethical and humanitarian concerns.
+
+## Who chooses the electorate during a disruption?
+
+Suppose Northvale votes on a change to membership. Of 10,000 citizens eligible under the existing rule, 1,000 cannot use the usual identity service. The proposal receives 4,600 votes in favour and 4,400 against. Even with a perfect count, the missing voters could change the outcome. If the rule also required approval from half of those eligible, counting only those the service recognises would lower the threshold from 5,000 to 4,500. The same ballots would appear to pass both tests.
+
+Keep the franchise and threshold fixed under the rules in force for that vote. Let an independent authority establish who qualified at the agreed date, with a private route for people abroad or lacking records. Pause the contested change and offer the opportunity to vote under the [published procedures](digital-identity-consultation-and-democratic-participation.md#who-can-participate-in-a-decision-about-membership). Give the review a deadline and publish reasons for any extension so the incumbent cannot use an interruption to postpone a challenge indefinitely.
+
+An association could consult its own members in parallel to show whether the proposed settlement protects their traditions. Report that judgement separately. It could support a demand for autonomy without deciding the rights of everyone in the territory.
 
 ## Path dependence in civic systems
 

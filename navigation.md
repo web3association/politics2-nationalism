@@ -89,6 +89,7 @@
 * [What can communities learn from one another?](content/superintelligence-and-nations/comparing-communities.md)
 * [Would automation change the case for immigration?](content/superintelligence-and-nations/automation-and-migration.md)
 * [What happens to a shared language and culture?](content/superintelligence-and-nations/language-and-culture.md)
+* [Could P = NP make Northvale more independent?](content/superintelligence-and-nations/p-versus-np-and-self-government.md)
 * [How should Northvale decide?](content/superintelligence-and-nations/northvales-decision.md)
 
 ## Evidence and technical reference

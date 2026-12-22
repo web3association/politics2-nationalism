@@ -146,3 +146,9 @@ The available options form a range rather than a single solution:
 Local and protected communities, together with autonomous regions and federal units, are presented here as particularly compelling practical options. They can allow historical populations to preserve their preferred way of life without relying entirely on a successful national transition.
 
 Special jurisdictions can create additional room for development and experimentation. Independent statehood remains a possible but comparatively difficult outcome.
+
+## Which choices would independence actually change?
+
+Before a vote on statehood, compare the same service under the best available offer of greater autonomy, a shared agreement and independence. In [Northvale's example](../superintelligence-and-nations/p-versus-np-and-self-government.md), local planners can schedule the ferries under any arrangement that gives them the power. None can guarantee that a neighbouring port will accept a worker's certificate.
+
+Ask each side to show what it can decide alone, what another government has agreed and what still depends on negotiation. Include the terms for people already living or working across the boundary and the cost of keeping their rights usable if talks fail. Residents may value the power to negotiate in their own name even where the two arrangements would cost the same.

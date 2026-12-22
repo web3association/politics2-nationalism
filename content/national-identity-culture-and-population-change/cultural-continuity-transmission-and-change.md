@@ -36,19 +36,11 @@ Preserving the populations that created and transmitted a national culture can p
 
 ## Ancestral and genetic influences on culture
 
-When considering whether groups can assimilate into another country's culture, an important question is how much ancestry and genetics influence the culture itself.
+Family ties can motivate people to preserve a tradition. A parent might pass on a language through conversation, organise classes or support a school that teaches it. A child with the same ancestry who grows up elsewhere might never hear the language.
 
-One factor is differences in general intelligence between populations.
+Suppose two districts differ in school results and in use of the language at home. The difference alone cannot tell us whether ancestry, teaching, time available for practice or a preference for another language explains the result. [Check what the comparison measures](../superintelligence-and-nations/interpreting-group-differences.md) before treating it as evidence of any group's capacity to participate.
 
-If one country has a higher average IQ, it may be easier for that population to create a prosperous society. Higher average intelligence may make it easier to create a high-trust society in which citizens cooperate in positive-sum games. A number of social outcomes could be downstream from a higher average IQ.
-
-It is difficult to say that every distinct ancestral group has the intellectual capacity to adopt the cultures of other groups because of genetic differences in general intelligence.
-
-Even if intelligence were not a factor, assimilation would still depend on whether those groups want to adopt another culture fully and abandon their own.
-
-Ancestral ties to culture and heritage may also influence people's interest in preserving another group's culture at the expense of giving up their own.
-
-Even where people can adopt another group's culture, it remains a question whether they will want to keep it unchanged if their own ancestral group becomes more dominant and gains greater voting power.
+A historical community may value both descent and cultural transmission. Judge each outcome separately. If the concern is that the language will disappear from daily use, compare the effects of [teaching, translation and opportunities to speak](../superintelligence-and-nations/language-and-culture.md) under the same membership rules.
 
 ## Continuity and cultural adaptation
 
