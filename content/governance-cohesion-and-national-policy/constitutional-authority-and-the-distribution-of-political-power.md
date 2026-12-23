@@ -23,7 +23,7 @@ Migration, citizenship, voting eligibility and eligibility for office affect the
 * Who may serve in roles such as the judiciary or senior civil service.
 * Who may become president, prime minister or head of state.
 
-The detailed membership arrangements are discussed in **Immigration, citizenship and the rights of residents**. Their constitutional importance is that they determine who can influence subsequent decisions.
+The detailed membership arrangements are discussed in [Immigration, citizenship and the rights of residents](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md). Their constitutional importance is that they determine who can influence subsequent decisions.
 
 ## Civic approaches to political authority
 
@@ -55,34 +55,17 @@ Different nationalist approaches place different priorities on these arrangement
 
 **Ancestral nationalism** may seek explicit protection for the historical population's self-determination and continued political authority.
 
-## Elections and democratic governance
+## Elections, appointments and public money
 
-Electoral arrangements influence who gains power and how political preferences become government policy. Relevant decisions include:
+Ask which decisions the office controls. A member of a historical assembly can be answerable to members of that people for the use of its endowment. A councillor who sets compulsory charges for the whole town needs a mandate from a wider public. Separating the offices can matter more than changing the voting system.
 
-* Election administration.
-* Voting systems.
-* Electoral boundaries.
-* Political finance.
-* Voting transparency.
-* Districting.
-* Referendums.
-* Public accountability.
-
-**Civic nationalists** generally support equal voting rights for citizens and impartial administration.
-
-**Cultural nationalists** may support the same structures while expecting the electorate to share a sufficiently integrated cultural identity.
-
-**Ancestral nationalists** may be concerned that non-ancestral communities will vote as blocs, change priorities or support migration and constitutional policies rejected by the historical population. They may therefore prefer to exclude non-ancestral communities from national democratic participation.
+A town might give each school board control of teaching, while elected councillors set a common funding formula. Protect a minimum level of provision, specify who can change the formula and publish the effect on each school. Otherwise a council that cannot abolish the board could close its school by withholding funds. [Two peoples sharing a school](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) illustrates what happens when there are too few pupils to sustain both programmes on equal payments per pupil.
 
 ## Courts and constitutional interpretation
 
-Courts interpret laws, review government action and determine how constitutional principles apply. Judicial appointments and constitutional review can have substantial long-term consequences.
+If a court can redefine a people's membership, it can change who speaks for that people. If leaders alone interpret the rules, they can keep critics off the register. Agree which questions belong to the assembly, which evidence can be disputed and which rights a court can enforce. Give the applicant reasons and an independent hearing before the election.
 
-**Civic nationalists** commonly emphasise judicial independence, equal treatment and rights protection for all citizens.
-
-**Cultural nationalists** may expect courts to respect inherited legal traditions and cultural continuity.
-
-**Ancestral nationalists** may be concerned that courts could interpret citizenship or equality provisions in ways that weaken ancestral self-determination. They may prefer judges who understand and prioritise the historical nation's continuity.
+Appoint reviewers through a published procedure. Require disclosure of interests, a substitute when a reviewer has a stake and public reasons for decisions. [The Sámi Parliament case](what-does-a-protected-electorate-protect.md) illustrates how a dispute over names on a register can affect a whole people's representation.
 
 ## Federalism, devolution and regional authority
 
@@ -94,7 +77,7 @@ The distribution of power determines whether decisions are concentrated national
 
 **Ancestral nationalists** may support autonomy for historical populations where national politics has become demographically or culturally misaligned with their interests.
 
-The different territorial arrangements are described in **Territorial self-government and institutional alternatives**.
+The different territorial arrangements are described in [Territorial self-government and institutional alternatives](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
 
 ## Local participation and national authority
 

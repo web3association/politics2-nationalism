@@ -1,179 +1,45 @@
 ---
-description: >-
-  How civic, cultural and ancestral nationalism compare on administrative
-  feasibility, costs, resilience and unintended consequences.
+description: "How to compare the full costs of membership rules, recruitment and a transfer of power, including mistakes and delay."
 ---
 
 # Comparing feasibility, costs, resilience and unintended consequences
 
-Membership principles need institutions capable of applying them. The practical comparison therefore concerns administration, testing, political incentives, demographic control, economic effects and transition risks.
+The cheapest rule to write can be the most expensive to correct. Compare the time families spend applying, staff needed to decide, mistakes, appeals and what happens to work, schooling or voting during a delay.
 
-## Administrative simplicity under civic nationalism
+## What will the register cost?
 
-Civic nationalism is one of the simpler models to establish because membership mainly requires agreement about political values, institutions and responsibilities. It does not require verifying ancestry or determining whether a person has fully assimilated culturally.
+A civic route based on years of residence can use existing records where those records cover the population. A person who travelled frequently, fled conflict or worked informally may still need a hearing. A standard test is easier to mark than a judgement about commitment. Passing it need tell us little about what the person will do next.
 
-Citizenship tests can focus on civic knowledge, language, institutions and legal expectations. This makes the process comparatively straightforward to standardise.
+A language test requires teachers, accessible test centres, consistent marking, allowances for disability and a second chance. If the aim is everyday communication, compare spending the same money on classes. Trying to verify private beliefs or daily conformity adds an intrusive burden that a [test of practical competence](../immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md) avoids.
 
-## Civic citizenship costs
+Descent can be straightforward where an accepted parent is already on a register. Establishing the first register after displacement may require years of evidence and adjudication. A rigid cut-off can make the decision faster by assigning the entire cost of missing records to applicants. Compare [documentary evidence](../evidence-and-technical-reference/documentary-genealogy-and-historical-records.md), testimony and [the cost of erroneous refusals](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md). A mixed system adds the cost of maintaining more than one roll and deciding which powers each controls.
 
-A civic citizenship process should generally be relatively inexpensive to establish and operate. Knowledge tests commonly use clear criteria that do not change frequently. This allows predictable administration and streamlined assessment. However, simplicity does not mean that the test reliably establishes enduring commitment or integration.
+## Can an incumbent choose the next electorate?
 
-## Cultural citizenship costs
+A minister might rush through applications before a close vote, postpone decisions in opposition districts, change the language test or choose a historical date that excludes a rival family. Descent rules constrain some forms of discretion while increasing the importance of decisions about the founding population. A common citizenship still needs an independent registrar.
 
-Cultural nationalism generally requires more assessment than civic nationalism. The process may consider:
+Publish processing times, reasons for refusal and corrections by type of case. Fix the lawful rules in advance, protect private records and provide a hearing before exclusion can decide the result. [Changing the register](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md) and correcting a mistake on it are different decisions.
 
-* Language.
-* Historical knowledge.
-* Customs.
-* Social norms.
-* Cultural participation.
-* Acceptance of the political framework.
+## Can temporary recruitment cost more than settlement?
 
-This requires more judgement but can still be standardised to a degree. It is generally presented as less administratively demanding than ancestry verification.
+In [Northvale's ten-year comparison](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md), five cohorts fill the same 100 jobs as one cohort with four renewals. At the assumed prices, replacing everyone costs £500,000 in recruitment, against £180,000 for initial recruitment and renewals. The £320,000 difference leaves out training, housing, family life and the benefits of returning home. It says nothing about the value of citizenship.
 
-## The difficulty of cultural assessment
+If workers prefer a short stay and demand ends in two years, repeated recruitment may never be necessary. If a region needs permanent staff and keeps losing experienced people, compare secure settlement, training local residents and [automation of particular tasks](../superintelligence-and-nations/automation-and-migration.md). Include what happens to the district losing trained staff.
 
-Assimilation is difficult to define, measure and enforce. Language fluency, behaviour, values and identity do not always align. A person may pass formal requirements while remaining socially separate. Another may participate deeply while still being considered insufficiently assimilated. This creates risks of:
+## Can a decision be reversed?
 
-* Arbitrary decisions.
-* Inconsistent standards.
-* Discrimination.
-* Psychological pressure.
-* Administrative disputes.
+A country can change the number of future discretionary invitations under any membership model. Once families have moved, a nominally temporary scheme may be difficult to unwind without breaking promises or disrupting care. Children, contracts and local attachments remain when a vacancy disappears. A change of policy cannot make somebody else's country accept a family.
 
-The problem does not necessarily disappear after citizenship is granted.
+Separating residence from political membership lets a people recruit without automatically enlarging its electorate. It can also create a growing population with no way to replace the officials controlling its future. Budget for [independent remedies and review of status](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md). Include the political cost if the same families remain excluded generation after generation.
 
-## Cultural enforcement
+## Which arrangement survives a crisis?
 
-Preservation requires continuing decisions about which practices count as acceptable. Attempts to verify daily behaviour can become intrusive. A system that tries to enforce detailed cultural conformity may require surveillance and excessive control. This limits how reliably cultural nationalism can preserve every aspect of national life. The testing mechanisms are discussed in **Naturalisation and civic or cultural citizenship tests**.
+Suppose the port loses a grant and must save money immediately. A common government can redeploy funds quickly but may cut the smaller language programme first. A guaranteed budget can keep it alive but leave less for emergency repairs. A joint veto can prevent a unilateral cut and also hold up a necessary one. Compare [a minimum teaching allocation](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md), a reserve and a time-limited power to move money subject to review.
 
-## Ancestral verification costs
+A shared identity might help people accept a sacrifice. Test who supplied help, whose wages were protected and whose complaints were heard. Apply [the same checks on influence](../governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability.md) to an outside lender and to a local official whose relatives hold the contract.
 
-Ancestral nationalism can require a substantial initial administrative effort, although less under rooted ancestry, which relies mainly on existing birth, census and residence records, than under bloodline thresholds that need genetic evidence. The system needs to define the population, establish evidence standards and resolve uncertain cases. Questions arise around:
+## What changes the balance?
 
-* Mixed ancestry.
-* Disputed lineage.
-* Historical migration.
-* Missing records.
-* Reference populations.
-* Appeals.
-* Privacy.
-* Changes in evidence.
+If the current institutions protect the relevant powers and complaints are resolved, changing the national membership rule adds avoidable risk. If promised authority has repeatedly been withdrawn, compare a protected agreement with a territorial transfer. Include new administration, disputed boundaries, debt, services shared across borders and recognition by other authorities.
 
-The more precise the boundary becomes, the fewer unresolved edge cases may remain, but compromises are still required. The technical methods and costs are addressed in **Evidence and technical reference**.
-
-## Long-term ancestry-based administration
-
-Once descent rules and verification arrangements are established, citizenship may become relatively simple to administer. The state does not need to repeatedly assess subjective cultural assimilation or ideological commitment. Inheritance rules can be more stable and predictable across generations. This can be presented as a long-term advantage despite the initial complexity.
-
-## Strategic naturalisation
-
-If civic citizenship is relatively easy to acquire and provides substantial benefits, people may seek it for instrumental reasons. Possible motivations include access to:
-
-* Welfare.
-* Passports.
-* Labour markets.
-* Property.
-* Political influence.
-* Security protections.
-
-Naturalisation may therefore occur without deep identification or loyalty.
-
-## Migration and demographic control
-
-Civic and cultural nationalism can influence immigration through border policy. However, they cannot easily control emigration, fertility, mortality, intermarriage or identity change.
-
-Once citizenship has been granted, changing the demographic direction becomes more difficult. New citizens gain rights and political influence and may oppose policies that reduce their status or interests. Cultural requirements may slow change but do not eliminate this problem.
-
-## Ancestral membership and resident population change
-
-Ancestral nationalism separates national membership from residence. External groups may live in the country on visas without automatically joining the electorate. This retains greater control over citizenship and national political power. However, it does not prevent the resident population from changing through migration, births, deaths, emigration or intermarriage.
-
-## Reversing migration-related changes
-
-Because non-members do not automatically receive citizenship, ancestral nationalism can make migration-related changes easier to reverse at the level of membership and voting power.
-
-Where social or cultural tensions arise, the state may respond through visa or residency rules rather than confront the difficulty of revoking citizenship.
-
-This also reduces reliance on large-scale assimilation as a condition of acquiring citizenship. The proposals and transition concerns are discussed in **Existing citizenship, denaturalisation and security of residence**.
-
-## Government representation risks
-
-Under civic nationalism, elected governments can substantially alter immigration and naturalisation policy. A government may justify a major change through selective economic or social arguments, producing lasting demographic consequences.
-
-Stronger direct public influence could reduce this risk, but would increase governance complexity.
-
-Under cultural nationalism, governments also determine what counts as sufficient assimilation. Cultural standards may be manipulated, applied inconsistently or changed for political advantage.
-
-Ancestral nationalism narrows the scope for governments to transform the electorate quickly through naturalisation. This is presented as reducing the risk of short-term political actors reshaping national membership in ways the historical population considers illegitimate.
-
-## Unequal international outcomes
-
-Migration is unlikely to be distributed evenly if civic or cultural nationalism is adopted widely. Some states may receive large inflows while others remain relatively homogeneous.
-
-As a result, some countries retain stronger cultural and population continuity while others face repeated demographic transformation and integration pressures. The same formal membership model can therefore produce unequal outcomes internationally.
-
-## Economic openness and skills
-
-Civic nationalism can be useful where attracting workers, investment and talent is a major priority. Its more accessible membership may make it easier to retain people who want long-term security.
-
-Cultural nationalism can also admit outsiders, although the adaptation requirements may make entry more demanding.
-
-Ancestral nationalism may face disadvantages in attracting skilled workers, students and investors where citizenship is unavailable. In countries facing ageing populations or strong economic competition, this can become a structural cost.
-
-## External influence
-
-People joining a nation may retain family, economic, emotional or political connections abroad. Such ties are often manageable but can become significant during diplomatic conflict or security crises. Cultural assimilation does not necessarily remove them.
-
-Ancestral nationalism seeks to reduce their direct political influence by limiting national membership and voting power. Non-citizen residents may still contribute economically without shaping the long-term direction of the state through national elections.
-
-However, narrower membership does not remove the need for security vetting, disclosure and conflict-of-interest rules.
-
-## Resilience in crises
-
-A society that functions during stable periods may become more divided during economic collapse, social unrest, war, diplomatic confrontation and rapid demographic change. Differences in loyalty, trust, mutual support and willingness to defend the country may become more important.
-
-Civic nationalism may face difficulties if its shared identity is too thin.
-
-Cultural nationalism may appear cohesive until a crisis exposes incomplete assimilation.
-
-Ancestral nationalism may benefit from shared identity and attachment, although common descent does not guarantee political agreement or effective institutions.
-
-## Transition costs
-
-Moving from civic or cultural nationalism to ancestral nationalism can be especially disruptive. The state may need to:
-
-* Redefine membership.
-* Change citizenship law.
-* Redesign immigration policy.
-* Determine the position of existing citizens.
-* Establish verification systems.
-* Handle domestic opposition.
-* Address international reactions.
-
-Such a transition could produce instability, legal disputes and a legitimacy crisis. Gradual implementation may reduce disruption but does not eliminate the complexity. Changing directly from a civic system to a stricter form, such as blood-and-soil nationalism, would be more disruptive again, because fewer existing citizens would qualify.
-
-## International legitimacy
-
-Ancestral nationalism is likely to attract stronger criticism because it explicitly connects membership to descent. It may be regarded as discriminatory or incompatible with liberal equality norms. Consequences may include:
-
-* Reputational costs.
-* Diplomatic pressure.
-* Strained international relationships.
-* Opposition from international institutions.
-
-These are practical considerations alongside the domestic objectives of the system.
-
-## Stability and contested boundaries
-
-A boundary that changes frequently can make citizenship and political status insecure. A boundary that never changes may struggle to accommodate historical development, intermarriage and newly recognised evidence.
-
-The distinction between correcting evidence and politically expanding membership is therefore important. These questions are developed in **Descent-based membership: boundaries and contested cases**.
-
-## Overall practical comparison
-
-Civic nationalism offers comparatively simple administration and flexibility but weaker guarantees of historical continuity.
-
-Cultural nationalism attempts stronger continuity while preserving a route for outsiders, but faces difficult assessment and enforcement problems.
-
-Ancestral nationalism directly protects descent-based membership but requires difficult boundary decisions and it has a substantial amount of transition work. Any transition would likely involve membership verification, legal and diplomacy costs.
+A new arrangement has to work during the transition as well as afterwards. Keep [existing citizens and residents secure](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md), fund the old and new services during handover and name the institution that can stop a transfer if a remedy fails. Compare [the choices that remain](context-dependent-conclusions-and-mixed-model-alternatives.md) once those costs are included.

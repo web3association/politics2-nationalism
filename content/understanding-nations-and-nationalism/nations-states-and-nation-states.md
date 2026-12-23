@@ -47,3 +47,9 @@ National membership can also describe wider ideas about national identity and so
 Nationalism is primarily concerned with defining who belongs to the nation and who holds the authority to shape its political future.
 
 This does not necessarily mean that everyone residing within a nation-state must belong to the national community on the same terms. Other groups and cultures may coexist within a state, depending on its rules for membership, residence and cultural expectations. Those boundaries are reflected in migration, residency, citizenship and integration policies.
+
+## What follows from belonging?
+
+A people can see itself as a nation while sharing a state with others. Its members can have a strong claim to choose their own representatives without a settled claim to every power of a state. Conversely, a citizen may be entitled to help replace the government while declining to identify with a historical nation.
+
+Follow [one household through the different statuses](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md). For each person ask who can grant or terminate the status, what decision that person can make, what the authority owes them and how to contest its answer.

@@ -1,39 +1,39 @@
 ---
-description: >-
-  How ideas of nationhood and self-determination developed, from popular
-  sovereignty to international law, devolution and autonomy.
+description: "How debates about national sovereignty, culture and independence shaped today's choices about membership and autonomy."
 ---
 
 # A short history of nationalism and self-determination
 
-The ideas in this documentation draw on more than two centuries of thinking about nations and self-determination. This page outlines the history of those ideas, rather than the history of particular nations.
+The idea that a people may govern itself leaves two difficult questions. Who are the people, and must they have a state of their own? Political movements have given different answers even when they used the same language of national freedom.
 
 ## Nations and popular sovereignty
 
-Modern nationalism is usually dated to the late eighteenth century. The American and French revolutions placed sovereignty in the people rather than in a monarch, and the French Revolution in particular presented the nation as the source of political authority.
+[Article 3 of France's 1789 Declaration of the Rights of Man and of the Citizen](https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen) located sovereignty in the nation. Once a nation becomes the source of public authority, deciding who belongs to it shapes who can claim to govern. The principle alone gives no detailed test of membership.
 
 ## Culture and language
 
-In the late eighteenth and early nineteenth centuries, writers such as Johann Gottfried Herder emphasised language, folk culture and shared history as the foundations of a people. These ideas influenced the cultural nationalist movements of nineteenth-century Europe.
+The writings of [Johann Gottfried Herder](https://plato.stanford.edu/entries/herder/) placed language and historical experience at the centre of understanding different peoples. That interest in cultural particularity raises a question that persists today. Can a people keep a language in everyday use when schools, administration and work operate in another?
 
 ## Unification and independence
 
-During the nineteenth century, nationalist movements pursued the unification of peoples divided between several states, as in Italy and Germany, and independence from multinational empires. Giuseppe Mazzini argued that each nation should form its own state as part of a wider order of free nations.
+Nineteenth-century nationalists could seek to bring territories together or to separate from a larger state. [Giuseppe Mazzini's writings on Europe](https://sourcebooks.fordham.edu/Mod/1852mazzini.asp) illustrate the case for Italian unity within a wider order of nations. A political boundary that unites one nation can leave other peoples divided or in a minority.
 
 ## Self-determination in international law
 
-After the First World War, Woodrow Wilson made national self-determination a central principle of the peace settlement in Europe. The United Nations Charter of 1945 refers to the self-determination of peoples, and the International Covenant on Civil and Political Rights of 1966 states in its first article that all peoples have the right of self-determination. In the decades after 1945, the principle underpinned decolonisation.
+The [UN Charter of 1945](https://www.un.org/en/about-us/un-charter/full-text) includes self-determination among the purposes of the United Nations. The [1960 declaration on independence for colonial countries and peoples](https://digitallibrary.un.org/record/662085?ln=en) addressed colonial rule. Article 1 of the [1966 International Covenant on Civil and Political Rights](https://2covenants.ohchr.org/About-ICCPR.html) recognises the right of peoples to self-determination.
 
-## Civic and ethnic nationalism
+Disputes continue over which people, which territory and which powers are at issue. Compare [a decolonisation ballot and an Indigenous representative body](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md). Each involves a special electorate for a particular purpose.
 
-In _The Idea of Nationalism_ (1944), the historian Hans Kohn distinguished a Western nationalism, based on shared political institutions, from an Eastern nationalism based on common descent and culture. The contrast was later described as civic and ethnic nationalism.
+## How old are nations?
 
-Later scholars, including Ernest Gellner, Benedict Anderson and Anthony D. Smith, debated whether nations are modern creations or rest on older ethnic communities. Political philosophers such as Yael Tamir and David Miller developed forms of liberal nationalism, arguing that national identity can be compatible with individual rights.
+[Hans Kohn](https://www.routledge.com/The-Idea-of-Nationalism-A-Study-in-Its-Origins-and-Background/Kohn/p/book/9781412804769) contrasted accounts of nationhood grounded in political institutions with those emphasising culture and descent. His geographical division can obscure the way both appear in a single country.
+
+[Ernest Gellner](https://www.cornellpress.cornell.edu/book/9780801475009/nations-and-nationalism/) linked modern nationalism to the needs of industrial society. [Benedict Anderson](https://www.versobooks.com/products/1126-imagined-communities) asked how people come to imagine a community with strangers. [Anthony D. Smith](https://unpress.nevada.edu/9780874172041/national-identity/) examined the earlier memories, symbols and ethnic ties that can give a modern nation its identity. A new state can draw on a much older people. The age of either leaves the rights of neighbours to be justified.
 
 ## Devolution and autonomy
 
-Since the late twentieth century, regions with distinct identities have gained greater self-government, as in Scotland, Wales and Catalonia, and referendums on independence have been held in Quebec in 1980 and 1995 and in Scotland in 2014. These arrangements show the range of options between a centralised state and full independence.
+[Scotland's 2014 referendum](https://www.electoralcommission.org.uk/sites/default/files/pdf_file/Scottish-independence-referendum-report.pdf) asked whether Scotland should become independent. Voters rejected independence. [Åland's Parliament](https://www.lagtinget.ax/english/tasks-parliament) illustrates another lasting possibility, a legislature with powers of its own within a wider state. A vote on statehood and an agreement on education, revenue or settlement answer different questions.
 
 ## Where this documentation fits
 
-This documentation draws on these debates but organises them around three forms of nationalism, civic, cultural and ancestral, and around the practical choices a nation faces about membership, immigration and self-government. The [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md) page explains how its terms relate to others in common use.
+The [three models](../understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md) separate shared political institutions, shared culture and descent so readers can test the case for each. Historical movements often combine them. Compare [other uses of the terms](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md), [the liberal case for minority powers](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md) and [options for two peoples sharing a homeland](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md).

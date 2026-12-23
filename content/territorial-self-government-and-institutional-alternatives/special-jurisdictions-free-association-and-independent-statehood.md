@@ -82,20 +82,13 @@ The powers available depend on the legal arrangement and the wider state's const
 
 ## Freely associated states
 
-A freely associated state is a self-governing political entity maintaining a voluntary formal relationship with another sovereign state. The relationship is normally established through a compact or agreement. The associated state governs its internal affairs while delegating or sharing functions such as:
+In free association, a self-governing community agrees with another state how they will share or delegate particular functions. The [Republic of the Marshall Islands and the United States](https://www.doi.gov/oia/islands/marshallislands) have a Compact of Free Association. The duties depend on the compact. Agree how to fund each service, which decisions require both parties and what survives a termination.
 
-* Defence.
-* Foreign affairs.
-* Citizenship arrangements.
-* Economic support.
+A community may prefer this to devolution if it wants to negotiate as a party to an agreement and retain control over its own institutions. The other state can decline. Without an acceptable offer, test what the community could afford independently.
 
-The Republic of the Marshall Islands is an example of a state with a Compact of Free Association with the United States. Free association allows a political community to retain substantial self-government while maintaining a structured relationship with another state.
+## Independent statehood
 
-## Fully sovereign states
-
-There are around 193 widely recognised sovereign states. Some have existed for hundreds of years, and the populations associated with them may have much longer histories.
-
-Sovereignty provides the broadest form of political authority available to a territorial community. However, creating a new sovereign state remains difficult.
+Independence can give a people final domestic authority over its constitution, citizenship and future admission rules. That matters when control of settlement itself is the disputed power. A small state may still depend on its neighbours for transport, defence or access to work. Cost those dependencies and establish who would be entitled to citizenship before asking people to decide.
 
 ## Recognition and territorial integrity
 
@@ -112,7 +105,7 @@ Existing states sometimes contain populations whose political identities or cons
 * Citizenship.
 * The status of minorities remaining on each side.
 
-The legitimacy and transition questions are considered further in **Political transitions and future possibilities**.
+The legitimacy and transition questions are considered further in [Political transitions and future possibilities](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
 ## New civic societies
 
@@ -122,13 +115,13 @@ This can make a more fluid civic identity acceptable from the beginning. Civic n
 
 ## Preserving older nations while creating new ones
 
-The proposed broader approach is to protect historical populations and cultures while allowing room for new societies. Ancestral nationalism is presented as more compelling for preserving established historical nations. Civic and cultural nationalism may be more suitable for new developments or communities willing to adopt a more flexible identity. The combination could preserve inherited diversity while also creating opportunities for innovation and new forms of cooperation.
+A historical people may choose to keep authority over a particular site while supporting a new civic community on adjacent land. Agree access, revenue and responsibility for water and schools before offering homes or jobs. The sponsoring government must explain what residents can decide, whether the charter can be withdrawn and which court hears disputes.
 
 ## Other experimental possibilities
 
 Voluntary communities, charter cities, special economic zones, autonomous regions, seasteading projects and negotiated political settlements represent different possibilities for experimentation. They involve very different levels of autonomy.
 
-Some can begin through ordinary private organisation, while others require legislation or specific political agreements. Their experimental uses are considered in **Local experimentation and evaluation**.
+Some can begin through ordinary private organisation, while others require legislation or specific political agreements. Their experimental uses are considered in [Local experimentation and evaluation](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md).
 
 ## Selecting an appropriate territorial arrangement
 
@@ -143,9 +136,7 @@ The available options form a range rather than a single solution:
 * Free association combines self-government with a formal external relationship.
 * Sovereign states provide independent national authority.
 
-Local and protected communities, together with autonomous regions and federal units, are presented here as particularly compelling practical options. They can allow historical populations to preserve their preferred way of life without relying entirely on a successful national transition.
-
-Special jurisdictions can create additional room for development and experimentation. Independent statehood remains a possible but comparatively difficult outcome.
+Start with the smallest arrangement that can deliver the authority sought. A lease can secure rooms for classes. A charter can give a city power to set a budget. Neither can guarantee control of national citizenship law. Compare a binding regional settlement with independence when the disputed power cannot be secured locally.
 
 ## Which choices would independence actually change?
 

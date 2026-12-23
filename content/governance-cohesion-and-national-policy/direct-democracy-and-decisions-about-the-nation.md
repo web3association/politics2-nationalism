@@ -48,7 +48,7 @@ The argument for direct involvement is particularly strong here: if citizens are
 
 Delegating these questions entirely to representatives creates a potential conflict. Those exercising power also control important rules about who can grant that power in the future.
 
-Direct public approval can provide an additional check. It does not eliminate the need for fair procedures or protections against unjustified disenfranchisement. The underlying membership distinctions are examined in Immigration, citizenship and the rights of residents.
+Direct public approval can provide an additional check. It does not eliminate the need for fair procedures or protections against unjustified disenfranchisement. Compare [residence, citizenship and national belonging](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md).
 
 ## Major frameworks rather than every adjustment
 
@@ -75,13 +75,13 @@ A vote demonstrating what a community wants does not automatically establish its
 
 ## The difficulty of voting on voting rights
 
-A proposal to change the electorate creates a particular problem: who should vote on that change?
+Suppose supporters of a referendum want to add a residence test that would exclude a quarter of current electors. Using that test for the referendum would grant part of their request before anyone voted. Using the existing register without hearing those it already excludes can preserve an earlier injustice.
 
-If the proposal excludes some existing voters, defining the referendum electorate according to the proposed new rules would already assume part of the outcome. The process therefore needs an independently justified basis for participation rather than allowing the proposal's supporters simply to define the electorate most likely to approve it.
+Start with the lawful rules in force. Publish both registers in a form that lets each person check their own entry without disclosing family histories. Hear challenges to the existing rule, correct mistakes before the vote and give affected non-voters a route to propose alternatives. If an unlawful exclusion could change the result, pause for a remedy. An accurate count cannot repair a wrongly constituted electorate.
 
-This does not prevent communities from conducting their own consultations. It distinguishes an expression of group preference from a binding decision about the wider political order. The broader issue is discussed in **Constitutional change, consent and democratic legitimacy**.
+Compare [the vote on a transfer of school powers](what-does-a-protected-electorate-protect.md), [the effect of missing credentials](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md) and [the authority to change constitutional rules](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
-## Evidence informs the choice; it cannot make the choice
+## What can evidence settle?
 
 There is no single answer to how open a nation should be, what citizenship should require or how much continuity it should prioritise.
 
@@ -144,7 +144,7 @@ Proposals affecting established status require separate consideration of their e
 * Deciding what authority they may legitimately exercise.
 * Implementing an authorised decision fairly.
 
-The community-level framework is developed in **Applying self-determination: powers, procedures and safeguards**.
+The community-level framework is developed in [Applying self-determination: powers, procedures and safeguards](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
 
 ## Participation without constant voting
 
@@ -152,7 +152,7 @@ Direct involvement can include consultation and deliberation before a binding de
 
 Frequent ballots can create fatigue or repeatedly attract an unrepresentative portion of the population. The system should therefore reserve binding votes for decisions important enough to justify sustained attention.
 
-Digital tools may make participation easier, but lower administrative costs do not remove these concerns. The practical opportunities and limitations are discussed in **Digital identity, consultation and democratic participation**.
+Digital tools may make participation easier, but lower administrative costs do not remove these concerns. The practical opportunities and limitations are discussed in [Digital identity, consultation and democratic participation](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md).
 
 ## Start with the decisions that define the nation
 

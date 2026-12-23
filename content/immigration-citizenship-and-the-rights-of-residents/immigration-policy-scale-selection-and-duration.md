@@ -93,39 +93,26 @@ Other combinations include low immigration with equal civic membership for those
 
 A population may value ancestral, cultural and demographic continuity and prefer low immigration or demanding naturalisation. Another may value openness, pluralism and equal membership across different backgrounds, leading it to favour accessible citizenship and larger inflows. Relatively homogeneous and highly diverse societies can both be peaceful, democratic and cohesive.
 
-An ancestral conception of the nation is not necessarily hostile to outsiders, and a civic conception does not require unrestricted immigration. Low, moderate or high immigration can be a legitimate collective choice when adopted through lawful and democratic institutions. Major demographic policies should consider democratic consent, public capacity and their effects on established populations and newcomers.
+An ancestral conception of the nation is not necessarily hostile to outsiders, and a civic conception does not require unrestricted immigration. A population can make a case for low, moderate or high discretionary immigration. Each choice remains subject to legal protections and commitments already made. Major demographic policies should consider democratic consent, public capacity and their effects on established populations and newcomers.
 
-## Left and right approaches
+## Which choices are linked in practice?
 
-The political left generally emphasises equality, social welfare, labour rights and reducing hierarchy. The political right generally emphasises order, continuity, private property, sovereignty and established institutions. Both traditions contain moderate and democratic positions.
+A government can recruit for a shortage, restrict permanent settlement and offer equal workplace protection. Another can admit fewer people, promise a path to citizenship and insist on competence in a public language. To compare them, hold the number of jobs and quality of the service fixed. Include the cost of training replacement staff and the risk that workers with alternatives will decline an insecure offer.
 
-Far-left and far-right movements are not uniform. Some far-left traditions are internationalist; others have supported immigration controls to protect workers or centralised national projects.
+| Reason for entry | What must be decided separately? |
+| --- | --- |
+| Work or study | Who verifies the offer, whether the person can switch sponsor and how long the permission lasts |
+| Family reunion | Which existing commitments, caring relationships and interests of children would be affected by refusal |
+| Return of a citizen or displaced family | What right already exists, how to prove it and whether someone else now occupies the family home |
+| A claim for protection | How to assess danger independently and prevent removal before a fair decision |
+| Discretionary settlement | How housing, language teaching and other services can expand and what future membership is offered |
 
-Some far-right movements emphasise cultural assimilation, while ancestral variants place greater weight on descent and historical population continuity.
+These questions cut across familiar political divisions. A defender of economic freedom may favour labour mobility but oppose a guaranteed subsidy. A trade union might support equal treatment while opposing visas tied to one employer. Someone concerned about historic continuity might welcome descendants returning and restrict other discretionary settlement. Test each proposal on its consequences for the people already there, those admitted and those refused.
 
-Immigration restriction is not necessarily far-right, and support for immigration is not necessarily far-left. The following comparison describes common tendencies rather than positions held by every movement.
-
-| **Factor**                      | **Far-left tendencies**                                                                                                          | **Far-right tendencies**                                                                                       |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Basis of membership**         | Residence, participation, class solidarity or universal equality.                                                                | Ancestry, inherited culture, religion or demanding assimilation.                                               |
-| **Understanding of the nation** | Borders and nation-states may be secondary to international solidarity.                                                          | The nation is a historical community whose identity, sovereignty and continuity should be protected.           |
-| **Demographic diversity**       | Generally accepts or values diversity and opposes preservation of racial homogeneity.                                            | Often seeks cultural continuity; ancestral variants may also seek demographic continuity.                      |
-| **Scale of immigration**        | Often more permissive, although labour-oriented movements may favour controls protecting wages and conditions.                   | Usually substantially lower or more selective immigration.                                                     |
-| **Selection**                   | Humanitarian need, family unity and equal treatment rather than wealth or skills alone.                                          | Skills, economic benefit, security, cultural compatibility or connections to the national population.          |
-| **Temporary labour**            | May oppose insecure status because it enables exploitation; often supports equal labour rights and permanent residence pathways. | May accept temporary workers while restricting permanent membership.                                           |
-| **Asylum and refugees**         | Universal obligations, humanitarian protection and displaced people's rights.                                                    | National discretion, border control, security, capacity and deterrence of unfounded claims.                    |
-| **Naturalisation**              | Accessible citizenship for long-term residents.                                                                                  | Longer residence and stronger language, loyalty, character or assimilation requirements.                       |
-| **Birthright citizenship**      | Broad eligibility to prevent inherited exclusion.                                                                                | Conditional eligibility based on parental citizenship or status.                                               |
-| **Dual citizenship**            | Generally accepts overlapping citizenships and identities.                                                                       | More likely to prefer exclusive citizenship or renunciation of previous nationality.                           |
-| **Long-term residents**         | Reduces distinctions between citizens and established residents.                                                                 | Reserves political and some social rights for citizens.                                                        |
-| **Integration**                 | Multiculturalism and accommodation of different identities.                                                                      | Assimilation into a common language, culture and traditions.                                                   |
-| **Unauthorised migration**      | Regularisation, due process, labour protection and preventing exploitation.                                                      | Detention, removal, enforcement and deterrence.                                                                |
-| **Border enforcement**          | Less restrictive borders and stronger migrant safeguards.                                                                        | Stronger physical and legal border controls.                                                                   |
-| **Central concern**             | Exclusion, exploitation and unequal treatment.                                                                                   | Sovereignty, security, cohesion and national continuity.                                                       |
-| **Risk at the extreme**         | Understates housing, service, labour-market, integration or consent constraints.                                                 | Converts concerns about continuity or borders into collective blame or unequal treatment of minority citizens. |
-
-A country can combine controlled borders with refugee protection, a common language with minority cultural protections, or limited immigration with an achievable citizenship pathway. The main questions are therefore who may enter, whether residence is temporary or permanent, what integration is expected and when national membership becomes available.
+For states parties the [Migrant Workers Convention](https://www.ohchr.org/Documents/ProfessionalInterest/cmw.pdf) addresses employment conditions and information about rights and admission terms in Articles 25 and 33. [Refugee protection](https://www.unhcr.org/about-unhcr/overview/1951-refugee-convention) raises different obligations from recruitment. Check applicable law before treating a numerical target as decisive.
 
 ## Revisiting a recruitment programme
 
 Before extending a recruitment programme, compare [actual care hours and vacancies](../superintelligence-and-nations/automation-and-migration.md) with the assumptions used when places were authorised. Reassess future entry separately from the security of current residents.
+
+Compare [five cohorts and repeated renewals](what-happens-when-a-temporary-stay-becomes-a-life.md) and [access to services before a first tax payment](basic-rights-public-services-and-contribution-based-benefits.md).

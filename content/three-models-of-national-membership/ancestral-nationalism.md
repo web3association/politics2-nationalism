@@ -1,96 +1,43 @@
 ---
-description: >-
-  How ancestral nationalism defines the nation by shared ancestry, and what it
-  means for membership, citizenship and voting.
+description: "Why a historical people may want to govern itself in its homeland and which powers different forms of membership can justify."
 ---
 
 # Ancestral nationalism
 
-Ancestral nationalism defines the nation through shared ancestry or lineage. Membership is something a person is born into rather than something fully acquired through citizenship, cultural adoption or political loyalty. The term is used here as an umbrella for three forms that define the historical people in different ways: rooted ancestry, blood nationalism and blood-and-soil nationalism. The argument for it as a pragmatic solution at the nation-state level is compelling for historical nation-states, because it protects the continuity of a people and, in its rooted form, is more practical nationally for a country changing from a civic system than its stricter forms. Local and regional choice is still needed alongside it.
+A people may want its descendants to govern their own future in the place their families helped make. Even if every newcomer learnt the language, kept its traditions and supported its present laws, a different people carrying on those practices would not necessarily meet that aim. Ancestral nationalism makes the relationship between generations part of what constitutes the nation.
 
-## Forms of ancestral nationalism
+## What is valuable about the connection?
 
-**Rooted ancestry** passes membership by descent from the people settled in the country on a fixed date, whatever their bloodline. **Blood nationalism** passes it by descent from the founding bloodline or bloodlines. **Blood-and-soil nationalism** requires both kinds of descent, and its stricter versions also require a person's own lived connection to the homeland. Each is a valid way of defining membership, and they are ranked alongside milder membership rules in Related forms of nationalism and terminology.
+A historical people can have obligations to relatives, neighbours and generations yet to come. It may maintain burial grounds, recover records after displacement, provide a home for returning families or keep a promise about land. Members can value the continued existence of this particular community without believing it is better than another. They may also disagree about the future or prefer to leave. A leader cannot infer consent to a programme from descent.
 
-Where ancestral nationalism is recommended at the nation-state level, it means rooted ancestry unless stated otherwise. How the fixed date is chosen, and how it can later be moved, is set out in Descent-based membership: boundaries and contested cases.
+Cultural continuity and political self-determination can reinforce each other. An assembly can keep a language school open when a distant government has other priorities. But a people may freely decide to teach in two languages. The power to make that choice matters even if the resulting culture changes.
 
-## Principal objective
+## Which people?
 
-The goal is to protect the interests, identity and continuity of the nation's ancestral group. The state prioritises the historical population and its inherited culture, traditions and identity. People without the required ancestry may be excluded from full national membership even if they are culturally integrated, legally loyal or born in the country.
+* **Rooted ancestry** recognises descent from people settled in a place at a specified date. It can include several founding populations, longstanding minorities and mixed families. It can miss people displaced before the register was made.
+* **Descent from particular families or peoples** can recognise descendants living abroad. It can leave out other families rooted in the same place.
+* **Descent combined with a formative connection** asks for a lived relationship with the homeland as well as family ties. It can exclude descendants who were prevented from returning.
 
-## Exclusive membership
+Some peoples recognise adopted children or other forms of kinship. Who may speak for the people and how they recognise a relationship matter as much as the survival of records. Compare [the terminology and its history](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md), [disputed cases](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md) and [what evidence can establish](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md).
 
-Ancestral nationalism is exclusive in principle. Unlike civic membership, which may be acquired through legal and political commitment, or cultural membership, which may be acquired through assimilation, ancestral belonging is inherited. Non-members may still receive permission to live and work in the state. Residence does not necessarily make them full members of the nation.
+## Why sovereignty matters
 
-## Strong continuity
+Suppose a wider government may enrol new members in a people's assembly, revoke its jurisdiction or cut off its entire budget. Even if it acts generously today, the people must rely on someone else's permission to continue governing. A right to make representations before those decisions gives them a hearing but no power to withhold consent.
 
-Because membership depends on descent, the nation's identity is treated as more fixed and less open to change. This can strengthen historical continuity for the ancestral population while making the identity less accessible to outsiders. At the national level, the state may be understood as the political home of a specific people, with a primary moral duty to support that population's survival and flourishing. Supporting that population does not require imposing one preference on everyone. Communities that prefer civic, cultural or stricter arrangements should have room to live by them locally or regionally.
+The strongest case for independent statehood arises when the decisions the people need to make concern the territory itself, including future settlement, and lesser arrangements cannot keep those decisions in their hands. If the claim concerns a particular institution, authority over its membership, functions and finance can be a more direct answer. A territorial settlement needs to address [other peoples in the same homeland](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) and residents belonging to none. A people outside the state can also have a claim to repair after dispossession.
 
-## Citizenship
+## Citizenship and an invitation to work
 
-Citizenship is tied to ancestry. Some versions may recognise any verified ancestral connection. Others may require a minimum amount. Some may provide partial membership or limited rights to people outside the required ancestry, while stricter versions deny full membership entirely. The appropriate boundary is therefore a separate design question rather than something settled by the label alone.
+An ancestral nation can distinguish joining its people from residence or citizenship of a shared state. It might favour citizens' descendants in a route to return, limit discretionary settlement or invite workers for a defined period without promising citizenship. Someone with a real choice to remain at home can reasonably accept that offer. The host must honour it too. [Follow a worker through ten contracts](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) before deciding what the same argument means for settled families.
 
-## Voting
+## Voting and office
 
-Voting rights may be granted to all citizens or only to citizens meeting a particular ancestral threshold. A stricter political boundary may be intended to protect the long-established population's interests and self-determination. An ancestrally governed state could reserve national voting for that population.
+A people has a strong claim to choose the members of its own representative institutions. For ordinary elections to a government that exercises authority over all citizens, retain equal political rights. Reserving a vote for a people's members when they decide whether to surrender a protected power can prevent its abolition by an outside majority. It also gives those members additional influence. Define the power, require their representatives to answer to them and specify a way out of deadlock.
 
-## Representation and public office
+A stricter proposal reserves national voting and office to citizens meeting an ancestry threshold. It aims to prevent future naturalisation from transferring political control. Even a perfectly accurate threshold would deprive other citizens of the means to replace those governing them on unrelated matters. Compare [the 50% proposal](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md), [legal protections](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md) and [a vote with two required majorities](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md).
 
-Eligibility to represent or govern the nation may similarly be available to all citizens or restricted to those meeting a stronger ancestral requirement. Ancestral thresholds for citizenship, voting and public office do not necessarily have to be identical.
+## When does the model fit?
 
-The argument for separate thresholds is that legal belonging and political control serve different purposes. Local and regional communities may also set stricter ancestral standards for their own membership, including blood-and-soil requirements, while the national boundary stays broader. For a public election, test any further restriction against [the political rights of existing citizens](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md#are-national-voting-rights-necessary). A voluntary association may have a stronger case for a distinct membership rule than a body exercising power over every resident. An inability to recover a family record should leave [existing citizenship](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) intact.
+Where belonging to a historical people is the end itself, a civic qualification or cultural test cannot reproduce it. Recognise the people's ability to define its own membership and sustain institutions in the homeland. Consider rooted ancestry where the people deliberately include everyone settled at a historical date, with provision for missing and displaced families. Where the objective is everyday language use, test teaching directly. Where peoples overlap, compare [mixed government](mixed-models.md) before making descent a condition of public power.
 
-## Boundary and verification questions
-
-An ancestral model needs to determine:
-
-* Which form of ancestral nationalism is used, and which historical population or populations define the nation.
-* What qualifies as sufficient ancestral connection.
-* How mixed ancestry is handled.
-* How longstanding minority communities are treated.
-* What happens when records are incomplete.
-* Whether legal membership and political participation use different criteria.
-* How decisions are challenged.
-* How stability and protection against statelessness are maintained.
-
-The boundary proposals belong in **Descent-based membership: boundaries and contested cases**. The evidence and verification methods are addressed in the final section with evidence and technical references.
-
-## Summary of advantages and disadvantages
-
-The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
-
-**Advantages**
-
-* **Direct protection of ancestral continuity:** Descent-based membership is intended to preserve the historical population rather than rely on civic commitment or cultural assimilation.
-* **Cultural and heritage preservation:** Maintaining the population that created and transmitted the culture is presented as a stronger basis for preserving its traditions, language and historical memory.
-* **Protection of self-determination:** Reserving national political membership for the historical population is intended to preserve its authority over the country's future.
-* **Less reliance on assimilation:** The state need not use comprehensive cultural adaptation as the route through which outsiders become national members.
-* **Separation of residence and citizenship:** Migrants may live and work under residence arrangements without automatically joining the political nation, retaining greater flexibility over future migration policy.
-* **Long-term membership predictability:** Once boundaries and verification arrangements exist, citizenship inherited through descent can be simpler than repeated assessments of cultural or ideological commitment.
-* **Reduced electorate transformation and external influence:** Narrower membership limits the ability of governments to reshape the electorate rapidly and reduces direct national political participation by external communities.
-* **Preservation of inherited characteristics and global diversity:** Ancestrally defined membership can help with protecting distinct populations, their inherited traits and the diversity between historical nations.
-* **Intergenerational orientation and attachment:** Descent-based identity can strengthen concern for descendants, family formation, land, heritage and the defence of the homeland.
-
-**Disadvantages and risks**
-
-* **Unequal citizenship or political status:** Separate ancestry thresholds for citizenship, voting and office-holding can create resentment, exclusion and legitimacy problems.
-* **Demographic change continues:** Migration, emigration, intermarriage, births and deaths can still change the resident population even where citizenship is restricted.
-* **Difficult membership boundaries:** Mixed ancestry, historical migration, disputed lineage and incomplete evidence can produce contentious or apparently arbitrary decisions.
-* **High transition costs:** Moving from civic membership may require major legal, administrative and institutional changes, particularly concerning existing citizens.
-* **International criticism and diplomatic costs:** Descent-based distinctions may conflict with existing equality commitments and damage relationships with other states or institutions.
-* **Reduced economic attractiveness:** Limited access to citizenship may make it harder to attract and retain skilled workers, students or investors.
-
-## Questions for evaluation
-
-The model raises questions about:
-
-* Its ability to preserve the historical population.
-* The relationship between ancestral and cultural continuity.
-* The practical definition of the ancestral group.
-* Equal and unequal political status.
-* Administrative and transition costs.
-* International legitimacy.
-* Economic effects of restricted membership.
-* The status of residents who are not national members.
-
-These are examined in **Comparative evaluation and competing arguments**.
+None of these choices ensures a numerical majority. Emigration, intermarriage, births and changes in affiliation can alter a population under any membership rule. Explain any additional objective of maintaining a majority separately and weigh the costs to other people and later generations.

@@ -1,44 +1,48 @@
 ---
-description: >-
-  One fictional region followed through civic, cultural and ancestral
-  nationalism, and a mixed approach.
+description: "How four approaches would affect the same families, a port recruiting workers and a school with three teaching programmes."
 ---
 
 # A simple worked example
 
-This example follows one fictional region through the three forms of nationalism. It shows how each answers the same questions differently, rather than recommending one.
+Northvale is a fictional region of two million people with its own language and institutions. Most residents descend from families who have lived there for centuries. One in ten arrived in the past thirty years, about 200,000 people. Most of those arrivals have become citizens. The arrival figure alone tells us neither how many people can vote nor how they will vote.
 
-## The region
+Northvale has gained more powers over its own affairs. At its port, two historical peoples live on the same streets. The port needs workers, a school needs rebuilding and one people wants a guarantee that its descendants will still decide what the school teaches. For this example, keep existing citizenship and homes secure under every option.
 
-Northvale is a fictional region of two million people with its own language and institutions. Most residents descend from people who have lived there for centuries. About one in ten arrived in the last thirty years, and most of them have become citizens. Northvale has gained more powers over its own affairs and must now decide how membership will work in future.
+## Who has a stake?
 
-## Under civic nationalism
+* A family from the historical community wants to stay near the port and teach its children in the language its grandparents used. Both parents work shifts.
+* A new worker accepts a two-year post. The offer makes no promise of citizenship. After repeated renewals the worker's child becomes an adult who has never lived elsewhere.
+* A descendant living abroad wants to help direct the school. A teacher who moved to Northvale, became a citizen and learnt the language has no family connection to either people.
 
-Anyone who becomes a citizen is a full member, whatever their ancestry or culture. Northvale sets its own level of immigration and a naturalisation process based on residence, knowledge of its laws and commitment to its institutions, and new citizens shape public life as equals. The model is inclusive and simple to administer, but it does not by itself preserve Northvale's language, culture or historical population.
+These people have overlapping claims. Which of them should decide how the school is run, who gets a place or whether the port recruits another hundred workers?
 
-## Under cultural nationalism
+## Try four membership rules
 
-Membership is open to people who adopt Northvale's language, customs and public norms. Naturalisation includes language and cultural tests, and education supports the national culture. The model protects cultural continuity as long as immigration stays low enough for newcomers to be absorbed. At higher levels, the culture may change faster than assimilation can keep up.
+| Starting point | What it gives the families | What it leaves unresolved |
+| --- | --- | --- |
+| [Civic membership](../three-models-of-national-membership/civic-nationalism.md) | The naturalised teacher has the same political rights as other citizens. The worker can pursue a published route to citizenship. | Could the wider electorate withdraw the original community's power over teaching? |
+| [Cultural membership](../three-models-of-national-membership/cultural-nationalism.md) | The teacher can join through language and shared practice. The worker's family can learn too if classes fit their shifts. | A descendant abroad may struggle to qualify. Passing a test tells us little about use at home. |
+| [Ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) | Descendants can choose representatives for the institutions that carry their people's history, even after a move abroad. | Who represents the teacher, the worker's child and families connected to both peoples in shared decisions? |
+| [Mixed membership](../three-models-of-national-membership/mixed-models.md) | The council runs shared services. Each people governs its teaching and families can opt for a joint programme. | Who pays if one programme is too small to employ enough teachers? |
 
-## Under ancestral nationalism
+## Can the smallest programme survive?
 
-Full membership is based on descent from Northvale's historical population. Northvale might start with rooted ancestry, counting the descendants of everyone recorded as living there in a census taken a century ago, whatever their bloodline. Others can live and work there on long-term visas without becoming full political members. The model gives the strongest protection to the continuity of the historical population, but it raises the hardest questions about mixed ancestry, long-settled residents and people who have already become citizens.
+Northvale has £1.2 million for the school. The building, library and transport cost £400,000. The remaining £800,000 gives each of 200 pupils £4,000 towards teaching. The joint programme attracts 40 pupils and receives £160,000. It needs £200,000 for a minimum teaching team.
 
-Suppose Northvale's service recognises more of a citizen's ancestors elsewhere after a change of records. That leaves the person's existing citizenship in place. Compare [the case against withdrawal on ancestry alone](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough) with the case for letting an established population decide which traditions its institutions will maintain.
+The council can share teachers, find another £40,000 or change the formula. [Reallocating the same budget](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) can keep all three programmes open at a cost to the largest one. A right to choose would be hollow if no teacher could take the class.
 
-## A mixed approach
+## What if the council wants the power back?
 
-Northvale could also combine models. It might use ancestral or cultural membership for the region as a whole while allowing a civic special economic zone, or use civic membership while giving protected cultural institutions and local autonomy to communities that want stronger continuity. See [mixed models](../three-models-of-national-membership/mixed-models.md).
+In one district, 6,000 of 10,000 voters favour transferring school powers to the centre. The vote includes 4,000 electors of the people's assembly whose powers would move. Only 1,000 of them support the transfer. A simple majority transfers control. A rule requiring both majorities leaves it with the assembly.
 
-## Different choices within Northvale
+[Compare both counts](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md). The assembly electorate has more influence over that decision. The justification is protection against losing a particular power. It gives no reason to remove the naturalised teacher's vote for the ordinary government. If the council can close the school by cutting its grant, the guarantee also needs an enforceable budget.
 
-Northvale's residents do not all want the same thing. Suppose the region adopts ancestral membership. One rural district might choose blood-and-soil membership for its own institutions, requiring both descent and a formative connection to the area. A port city might choose civic membership and welcome newcomers. Each would apply its own rules for local membership. People already living there would keep their homes and basic rights, and residents could dissent, move or seek to change the arrangement later. The region keeps one framework without imposing one district's preference on another.
+## What happens at the port?
 
-See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md).
+The community can agree on a temporary post without offering a national vote. It owes the worker the pay and security it promised. After ten two-year contracts the family has lived there for twenty years. The worker's child made no such agreement. Ask whether the family can replace officials deciding their future, challenge a refusal and obtain secure status. [Compare three ways to staff the same jobs](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md).
 
-## What the example shows
+If Northvale wants the last word on future settlement, none of the school arrangements supplies it. Negotiating [regional powers](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) may serve that aim better. If the need for labour changes as [work is automated](../superintelligence-and-nations/automation-and-migration.md), revisit future recruitment separately from the rights of people already there.
 
-* The three forms give different answers to who belongs, but none settles immigration levels or residents' rights on its own.
-* Each preserves something different: institutions and equal citizenship, a shared culture, or the continuity of a people.
-* The people already living in a place need to be considered separately from the rules for future members.
-* Local and regional arrangements allow different choices, including stricter ones, to coexist and change over time.
+## What would change the answer?
+
+Suppose the community keeps its powers and families still stop using the language. The bottleneck may be class hours, time with friends or an absence of work in the language. Compare [translation with local tutors](../superintelligence-and-nations/northvales-decision.md). Now suppose everyone becomes fluent and the centre can still abolish the assembly. The language programme has succeeded and the political question remains.

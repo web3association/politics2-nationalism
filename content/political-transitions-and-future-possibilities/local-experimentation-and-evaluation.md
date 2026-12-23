@@ -34,7 +34,7 @@ Possible settings include:
 * Seasteading projects.
 * Negotiated political settlements.
 
-These provide different levels of autonomy. Some can operate within existing law. Others need specific legislation or political authorisation. Their institutional differences are described in **Territorial self-government and institutional alternatives**.
+These provide different levels of autonomy. Some can operate within existing law. Others need specific legislation or political authorisation. Their institutional differences are described in [Territorial self-government and institutional alternatives](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
 
 ## Areas for experimentation
 
@@ -50,22 +50,17 @@ Within their powers, communities could make different choices about:
 
 This allows people with shared cultural or political preferences to associate without requiring the whole country to adopt the same model. Local institutions may also respond more quickly because decision-makers are closer to the people affected.
 
-## Comparing civic, cultural and ancestral arrangements
+## Which arrangements can a district try?
 
-Different communities could emphasise:
+A council can open an advisory group to residents, contract with a language association or invite a historical people to appoint trustees for its own collection. It can compare an open programme with one organised by members and ask who gains access, who makes decisions and who does the unpaid work.
 
-* Open civic participation.
-* A shared cultural identity.
-* Ancestral continuity, including stricter forms such as blood-and-soil nationalism.
-* Combinations of these principles.
+Existing law and agreements determine what it can delegate. Consent to attend a class cannot authorise a change to the public electorate. A district cannot suspend rights to find out whether residents like the result.
 
-People could observe the results and adopt approaches they consider successful. Preferences may change over time, so arrangements need ways to be reconsidered rather than assumed permanent.
+## What would a local trial tell us about continuity?
 
-## Ancestral continuity as a local experiment
+Suppose a people's assembly wants descendants to be able to stay in a village. It funds apprenticeships in a traditional trade. Count places, completions, jobs available locally and how many people wanted to stay but could not find housing. Ask neighbouring villages whether they lost trainees. Compare the results with travel support or housing assistance at the same cost.
 
-Historical populations seeking stronger recognition may begin with cultural and civic institutions at local or regional scale. They could preserve language, traditions, community facilities and other aspects of inherited identity. If these arrangements are attractive, more members of the historical population may choose to participate.
-
-Growing support could then encourage wider discussion about national recognition or a different balance between civic, cultural and ancestral principles. This provides an incremental route rather than an immediate national overhaul. It matters most for stricter forms such as blood-and-soil nationalism. Communities may also keep their own arrangements without seeking national change.
+If apprentices qualify but move away for lack of homes, revisit the obstacle. If a sponsor uses access to jobs to silence critics, transfer selection to an independent body and hear complaints before the next intake. Even success in retaining families cannot show whether those outside the programme would agree to a different constitution.
 
 ## Legal accountability
 
@@ -99,9 +94,9 @@ Smaller communities may lack the revenue or expertise needed to exercise extensi
 
 ## Evaluation and revision
 
-Experiments are useful where they allow lessons to be drawn before broader adoption. Clear evaluation criteria and safeguards can help distinguish promising reforms, context-dependent successes, unintended costs and approaches that need revision.
+Publish costs, a baseline and what would lead to continuation, revision or closure before recruiting participants. Include people who decline and people who leave in the account of who was reached. Do not assume that a comparison district stood still. [Northvale's two programmes](../superintelligence-and-nations/northvales-decision.md) rank differently depending on what residents want to achieve.
 
-Local trials can contain some failures more effectively than nationwide implementation. Their value depends on a willingness to change unsuccessful policies rather than defend them indefinitely.
+Name the authority that can stop the trial and the service that will continue if it ends. Give pupils time to finish their term and arrange alternative teaching before withdrawing a contract. A new arrangement needs an appeal that remains available after the trial closes.
 
 ## Economic experiments
 
@@ -135,7 +130,7 @@ These can strengthen daily social relationships while preserving traditions or e
 
 ## Digital participation
 
-Digital identity and consultation systems could be tested locally before wider use. They may reduce administrative costs and make it easier to gather preferences. However, digital tools do not automatically produce legitimate or secure political decisions. The opportunities and safeguards are considered in **Digital identity, consultation and democratic participation**.
+Digital identity and consultation systems could be tested locally before wider use. They may reduce administrative costs and make it easier to gather preferences. However, digital tools do not automatically produce legitimate or secure political decisions. The opportunities and safeguards are considered in [Digital identity, consultation and democratic participation](digital-identity-consultation-and-democratic-participation.md).
 
 ## Moving from local evidence to national debate
 

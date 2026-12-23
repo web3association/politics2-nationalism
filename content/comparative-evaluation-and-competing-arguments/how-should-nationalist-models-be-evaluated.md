@@ -1,24 +1,16 @@
 ---
-description: >-
-  The criteria for evaluating civic, cultural and ancestral nationalism,
-  starting from the objective each is meant to serve.
+description: "How to compare membership rules against the same aims and conditions, including what could count against a preferred model."
 ---
 
 # How should nationalist models be evaluated?
 
-Civic, cultural and ancestral nationalism offer different answers to what constitutes a nation, who belongs to it and what its political institutions should preserve. Their suitability depends on the objectives of the society considering them.
-
-A system that prioritises openness and equal citizenship may be judged differently from one that prioritises cultural continuity or the preservation of a historical ancestral population. The comparisons in this section retain the evaluative positions developed throughout this analysis.
+Before comparing membership rules, ask what would persuade supporters that their preferred rule had failed. Would it matter if the historical population grew but members lost control of their institutions? Would open citizenship count as success if a community could no longer use its language in the only school?
 
 ## Begin with the intended objective
 
-Three broad preservation objectives are relevant:
+Distinguish the continuity of shared institutions, a living culture and a historical people. Ask separately whether members have power to change them. The [same event](../understanding-nations-and-nationalism/what-nationalism-seeks-to-preserve-institutions-culture-and-people.md) can be welcome on one measure and a serious loss on another.
 
-* **Civic-state continuity:** Preserving sovereignty, institutions, laws, citizenship, constitutional arrangements and political identity.
-* **Cultural continuity:** Preserving language, customs, traditions, historical memory, social norms and a way of life.
-* **People continuity:** Preserving the historical ancestral population and its descendants as a distinct group.
-
-These objectives overlap, but they are not identical. A state may retain its institutions while its culture and population change. A population may retain its ancestry while changing its religion, language or political values. The first question is therefore what the population wants its political system to protect.
+Hearing only from the current electorate can conceal disputed exclusions. Hearing only from advocates of change can hide what the existing arrangement protects. Invite each side to specify a credible alternative and an outcome it would find unacceptable.
 
 ## Membership and political control
 
@@ -106,24 +98,23 @@ The existence of a clearly identifiable historical population, established cultu
 
 ## Limits of preservation
 
-No political system can prevent every form of change. Even a homogeneous, self-governing population may alter its:
+People may freely alter inherited institutions, traditions and affiliations. Give members the same freedom to revise their preferences that those who designed the system wanted for themselves. Distinguish a choice to stop an activity from a lack of time, land, teaching or authority to carry on.
 
-* Political institutions.
-* Values.
-* Language.
-* Religion.
-* Traditions.
-* Way of life.
+A membership rule can decide who is formally recognised. It cannot guarantee where people will live, whom they marry, what they pass on or how they vote. Compare a [change in the population](../national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage.md) with a change in the rule used to count it.
 
-Migration, emigration and intermarriage may also change population composition. Culture is particularly difficult to preserve because it evolves with technology, environment and preferences. Institutions may be easier to preserve where they function well and their values are widely accepted. Population continuity varies more substantially according to membership rules.
+## What would count as success?
 
-## The conceptual preservation comparison
+Imagine a port where a community is losing pupils, members and authority over its school. Test the same alternatives against each outcome. A policy may succeed on one and fail on another.
 
-The following preservation comparison is intended as a conceptual estimate, not a guarantee of outcomes. It compares how different nationalist models may preserve civic institutions, culture and the historical population.
+| Desired outcome | What to check | What could mislead us |
+| --- | --- | --- |
+| A people continues in its homeland | How many descendants stay or return and how members identify | Their share can fall even as their number rises. |
+| A language continues | Use with friends, at work and with children over time | Many pupils can pass a test and rarely speak it. |
+| A people governs its own affairs | Who sets the curriculum, pays for it and can withdraw the power | A board may have authority on paper and no teachers. |
+| Residents have a say | Who can vote, stand, object and obtain a remedy | Equal weights can conceal exclusions from the register. |
+| Institutions endure by consent | Whether dissenters can replace leaders and reopen the settlement | A lack of complaints can reflect fear of speaking. |
 
-![](../../assets/images/nationalism-preservation-comparison%20%281%29.png)
-
-The detailed comparisons are developed in the following pages.
+Start with [the arithmetic of continuity](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md). Compare the current arrangement, an affordable change within it and a transfer of power. Keep the same families, budget and time period in each comparison. Where the ranking changes with the weight placed on an outcome, [show the trade-off](../superintelligence-and-nations/northvales-decision.md).
 
 ## Evidence does not eliminate differences in preference
 

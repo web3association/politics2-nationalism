@@ -134,7 +134,7 @@ Ancestral nationalists may regard the historical religion as part of the populat
 
 **Religious identity and individual dissent**
 
-A community's historical religious identity is different from compulsory religious conformity. A population may maintain its religious institutions while protecting conscience and equal citizenship. Problems arise where full membership depends on religious adherence or government power is used to enforce observance. These questions are addressed in **Oppression, internal dissent and minority protection**.
+A community's historical religious identity is different from compulsory religious conformity. A population may maintain its religious institutions while protecting conscience and equal citizenship. Problems arise where full membership depends on religious adherence or government power is used to enforce observance. These questions are addressed in [Oppression, internal dissent and minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
 
 ## Media and public broadcasting
 
@@ -171,7 +171,7 @@ Family practices can influence how culture is passed between generations. Questi
 
 **Ancestral nationalists** may attach particular importance to family formation, fertility and intermarriage because of their implications for population continuity.
 
-The fiscal and demographic aspects of these policies are considered in **Public resources, economic policy and service capacity**.
+The fiscal and demographic aspects of these policies are considered in [Public resources, economic policy and service capacity](public-resources-economic-policy-and-service-capacity.md).
 
 ## Local culture, sports and recreation
 
@@ -191,10 +191,18 @@ Local residents can often manage:
 
 ## Heritage and the built environment
 
-Culture is also affected by land use, planning and infrastructure. Historic buildings, landscapes and culturally important sites can be altered by development decisions. A technically efficient project may therefore still raise cultural questions. The planning and distributional dimensions are discussed in **Public resources, economic policy and service capacity**.
+Culture is also affected by land use, planning and infrastructure. Historic buildings, landscapes and culturally important sites can be altered by development decisions. A technically efficient project may therefore still raise cultural questions. The planning and distributional dimensions are discussed in [Public resources, economic policy and service capacity](public-resources-economic-policy-and-service-capacity.md).
 
 ## Cultural requirements and prohibitions
 
-Some states may seek to protect culture through rules restricting particular practices. The proposed uses and limitations of such prohibitions, including the difficulty of regulating private behaviour, are discussed in **Naturalisation and civic or cultural citizenship tests**. The broader problem is that culture cannot be reduced to a list of visible practices. Language, institutions, family life, habits and personal preferences all contribute to its continuity.
+Some states may seek to protect culture through rules restricting particular practices. The proposed uses and limitations of such prohibitions, including the difficulty of regulating private behaviour, are discussed in [Naturalisation and civic or cultural citizenship tests](../immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md). The broader problem is that culture cannot be reduced to a list of visible practices. Language, institutions, family life, habits and personal preferences all contribute to its continuity.
 
 Compare [translation, local teaching and community archives](../superintelligence-and-nations/language-and-culture.md) against two different aims, access today and transmission to children over time.
+
+## Did the language survive beyond the classroom?
+
+A council can count enrolments, pupils able to hold a conversation, families who choose the language at home and the occasions on which they can use it with strangers. Those measures may move in different directions. [UNESCO's assessment of language vitality](https://ich.unesco.org/doc/src/00120-EN.pdf?v=1268152629#page=9) includes transmission between generations, domains of use and access to teaching materials.
+
+The [Welsh Government's analysis of households in the 2021 census](https://www.gov.wales/welsh-language-composition-households-wales-census-2021-html) uses reported ability to speak Welsh. A parent and child recorded as able to speak it might usually speak another language together. Ask families voluntarily about use, include those who have left a programme and check again when pupils leave school.
+
+If pupils learn but have few chances to speak, compare a youth club, local broadcasting and opportunities to work in the language with more classroom hours. If they cannot enrol, address access first. [Translation and local teaching](../superintelligence-and-nations/language-and-culture.md) can complement one another, particularly when a person needs help today and wants to learn over time.

@@ -1,33 +1,22 @@
 ---
-description: >-
-  The central argument: every nation-state must decide who belongs, what to
-  preserve and how to govern itself, and each nation should make that choice.
+description: "How to identify what a nation wants to preserve and which powers or membership rules could secure it."
 ---
 
 # The argument in brief
 
-Nationalism holds that a nation should form its own political community and have collective self-determination. Every nation-state therefore has to decide who belongs to it, what it wants to preserve and how it governs its own future.
+A town invites a worker for two years. Twenty years later the worker's family still lives there. In the meantime a historical people has lost control of its schools, even though the language is taught more widely than before. Is the problem the membership rule, the distribution of power or the terms of the invitation?
 
-## The argument in seven steps
+## How to work from the problem to a proposal
 
-1. A nation is a people who understand themselves as sharing a collective identity, which may rest on ancestry, culture, citizenship, history or a combination of these. A nation is distinct from a state.
-2. Different forms of nationalism define the nation differently and seek to preserve different things. Civic nationalism preserves institutions and equal citizenship, cultural nationalism preserves a shared culture, and ancestral nationalism preserves the continuity of a historical people.
-3. Self-determination, a people's ability to make collective decisions about its own future, is the principle that gives each form its legitimacy.
-4. Membership, immigration, residence and citizenship are related but separate choices. A nation-state can combine them in many ways rather than adopt one fixed package.
-5. Each form suits different societies at the nation-state level. Civic nationalism suits new, mixed or institution-based states, cultural nationalism suits societies seeking a stable common culture with limited immigration, and ancestral nationalism is a pragmatic option for historical nation-states that prioritise the continuity of their population.
-6. People within a country also differ, and their preferences change over time. Local communities, devolution, regional autonomy and special jurisdictions are therefore needed alongside any national arrangement, so that different models, including stricter ones such as blood-and-soil nationalism, can coexist and people can choose between them.
-7. Any transition has to address consent, existing citizenship, the protection of minorities and dissenters, and the avoidance of statelessness, with safeguards for each.
+1. **Identify the people and the place.** A nation is a community whose members understand themselves to belong together. A state exercises public authority over a territory. [Several nations can share a state](../understanding-nations-and-nationalism/nations-states-and-nation-states.md), and a person can belong to more than one.
+2. **Find out what is at risk.** Ask whether families can remain in their homeland, children still use a language and members can govern their institutions. [A rising number of descendants](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md) can coexist with a falling population share and a loss of power.
+3. **Identify what makes someone a member.** Common citizenship, learned practices and family relationships answer different questions. A newcomer may speak the language fluently and a descendant may have grown up abroad. [Which difference matters](../understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md) depends on what the community wants to sustain.
+4. **Find the decision that changes the outcome.** A community might control teaching while another government can close the school or withdraw its income. A [guarantee of consent](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) protects against that transfer. It cannot make pupils use the language outside school.
+5. **Ask who else lives under the decision.** A people has reason to choose its own representatives. A neighbour has reason to choose those who tax and police them. For each vote, [justify who can participate and how much each vote counts](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md). A separate majority gives some people more influence over that decision.
+6. **Check what each side agreed to.** Admission for work need not include settlement or citizenship. [Repeated invitations](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md), locally born children and promises already made change the claims on both sides. Keep rights secure while an independent body hears challenges.
+7. **Compare an achievable change with the alternatives.** Try teaching, a change of hours or a guaranteed budget where these address the problem. Where the obstacle is political control, compare [authority for particular institutions, devolution and a new territorial settlement](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md). Account for the costs to neighbours and the people left in a minority.
+8. **Give later generations a choice.** Decide how to revisit an agreement while protecting each party from unilateral loss of its powers. Publish what would count as failure, who can call for a review and [how a disputed vote can be corrected](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
-## The case for choice at every level
+## Where does the choice lead?
 
-The argument against imposing any one form of nationalism on everyone is compelling because people differ over how the nation should be defined, because their preferences change over time, and because nobody needs to be oppressed by someone else's preference when different forms can coexist. People should be able to express how they want to define the nation, and live that way alongside others who choose the same.
-
-At the nation-state level, ancestral nationalism could be a pragmatic solution for historical nation-states that want to prioritise the continuity of their people. In its rooted form, it can recognise several founding populations, long-settled minorities and mixed ancestry, which makes it more workable across a whole country than its stricter blood and blood-and-soil forms, particularly for a state changing from a civic system. Civic and cultural nationalism, and mixed models, may suit other settings better.
-
-Local and regional solutions are needed as well, whichever form a nation-state adopts. In the short term, this is the level that best suits blood-and-soil nationalism and other stricter forms, because changing a whole country directly to them from a civic system is impractical. Other areas might choose ancestral, cultural, civic or mixed arrangements. Each is a legitimate choice for the people who want it, and each should stay open to change so that one generation's choice does not bind the next.
-
-If people-based forms of nationalism continue to gain support over time, blood-and-soil nationalism could also become a nation-state solution. This is unlikely for many Western countries in the short term. It would need legitimate consent, and communities that prefer something else should still have room to live that way.
-
-The same principle applies to liberalism. Communities that prefer it should be free to live by it, but it should not be forced on people who want something else, as it currently is. The principle also protects people within each community: those who disagree need ways to dissent, secure rights and realistic alternatives.
-
-See [civic, cultural and ancestral nationalism: an overview](../understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md), [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) and [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md).
+If a family wants to learn the language, an accessible class may solve its problem. If a people wants to choose its own curriculum, it needs authority over the school. If it seeks control of settlement in the homeland, even a fully independent school falls short. [Northvale](a-simple-worked-example.md) follows those choices through one community. [The conclusions](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) explain when each model fits and what would change the advice.

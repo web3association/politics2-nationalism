@@ -1,150 +1,41 @@
 ---
-description: >-
-  How liberalism's central commitments relate to nationalism, and the main
-  critiques each makes of the other.
+description: "How liberal and nationalist arguments handle control of a homeland, political equality and the claims of settled workers."
 ---
 
 # Liberalism, nationalism and the critiques
 
-Liberalism is one of the dominant political ideologies of the modern world. Its forms include classical, social, egalitarian and neoliberal traditions. Although they differ, they generally share commitments to individual moral worth, legal equality, basic rights and government by consent.
+A historical people might ask why it should depend on the goodwill of a national majority to keep running its schools. A citizen of another background might ask why the family they were born into should decide whether they can replace the government. The strongest argument for either claim has to answer the other.
 
-## Liberalism's central commitments
+## Can liberals defend national self-government?
 
-Liberal societies typically emphasise:
+A liberal starting point is that people deserve equal concern, freedom to form and revise their own commitments and protection against arbitrary power. Equal standing is compatible with differences in abilities, obligations and attachments. It also leaves room for argument about where the boundaries of a state should be.
 
-* Freedom of speech.
-* Freedom of conscience.
-* Private property.
-* Legal equality.
-* Individual autonomy.
-* Government by consent.
+[Yael Tamir](https://press.princeton.edu/books/ebook/9781400820849/liberal-nationalism-pdf) develops a liberal case for national belonging. [David Miller](https://doi.org/10.1093/0198293569.001.0001) argues that nationality can ground special obligations and a claim to self-determination. A public language, a shared history or common institutions may help people sustain costly commitments to strangers. Whether a particular form of solidarity does so is an [empirical question](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md).
 
-Liberalism developed partly in opposition to inherited hierarchy, religious conformity and arbitrary power. It sought an order in which people were not defined entirely by tribe, class, ethnicity or religion, but recognised as citizens with equal standing.
+A citizen's freedom to choose a way of life is of limited use if no school can teach the language and every job requires leaving home. [Will Kymlicka's account of minority rights](https://doi.org/10.1093/0198290918.001.0001) helps distinguish protecting a people against decisions imposed from outside from limiting the freedom of people within it. An assembly might need authority to run schools while parents retain a choice of school and members can oppose the assembly.
 
-This helped delegitimise caste-like systems and establish a universal language of rights. Liberalism has consequently often presented itself as the moral baseline for modern political life rather than merely one ideology among others.
+## What if ordinary equality changes who governs?
 
-## Equality does not mean identical characteristics
+Suppose a parliament repeatedly admits new citizens over the objections of a historical people whose land it governs. Each admission may be fair to the individual. The cumulative result may still give a different electorate power to dismantle the earlier settlement. Defending the fairness of each application leaves unanswered who had authority to decide the future of that territory.
 
-Liberal equality does not necessarily assume that people are identical in talent, character, preference or outcomes. Instead, it holds that such differences should not determine basic rights, legal standing or political membership once someone is recognised as a citizen.
+The strongest reply is to secure the power in question. A right to teach a language, money to employ teachers and consent before an assembly can be abolished may protect a people even when its share of the electorate falls. A merely advisory board or a grant renewed annually by the majority will struggle to answer this objection.
 
-Liberal societies therefore tend to oppose formal legal discrimination and emphasise procedural fairness over inherited identity. The ideal is equal participation despite differences in religion, wealth, ancestry or culture.
+If the dispute concerns who may settle in the homeland, a school guarantee offers little. Consider a [territorial agreement](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md), a joint decision on settlement rules or a negotiated change in the relationship between peoples. Where neighbours' homes, jobs and family lives are inseparable, exclusive control by either people can subject the other to the very power it fears.
 
-## The relationship with civic nationalism
+## Can a state close its borders and keep an open route to membership?
 
-Civic nationalism is strongly shaped by liberal assumptions. It defines the nation politically: a community of citizens sharing institutions, laws and a common civic project. This aligns with:
+[Michael Walzer's discussion of membership](https://www.hachettebookgroup.com/titles/michael-walzer/spheres-of-justice/9780465081899/) gives political communities considerable discretion over admission while challenging the permanent exclusion of people they recruit to live and work there. A community can choose fewer future invitations and offer a more secure future to those it already relies on.
 
-* Equal citizenship.
-* Legal neutrality.
-* Individual rather than inherited status.
-* Inclusion across different backgrounds.
+The strongest objection comes from a community offering an explicitly temporary exchange. People can benefit from work abroad and want to return home. Requiring every invitation to confer political membership could remove opportunities both sides want. That argument carries more weight when a person has real alternatives, can leave safely and can enforce the agreement. [Twenty years of renewals](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) or a child growing up locally change the question.
 
-Civic nationalism can therefore be understood as nationalism adapted to a liberal age. It attempts to preserve solidarity without grounding membership in ancestry or bloodline.
+## Does a common rule favour one culture?
 
-## The criticism of abstraction
+Holding all hearings in one language can appear even-handed while shifting costs onto a minority. Providing interpretation can make justice accessible while reducing the immediate incentive to learn. Fund access to a hearing in either case. Then compare adult teaching, voluntary associations and [support for transmission at home](../national-identity-culture-and-population-change/cultural-continuity-transmission-and-change.md).
 
-A central criticism is that liberalism begins with an abstract individual and gives insufficient weight to the historical character of communities. Societies are not composed only of interchangeable individuals. They are also shaped by:
+A different partiality can arise when a state recognises only longstanding peoples. New communities may want space for their own institutions. Give them ordinary freedom to associate and test requests for public powers against the same criteria, including effects on existing residents. A newly formed community has a different claim from a people seeking the return of a specific power taken from it.
 
-* Historical populations.
-* Inherited traditions.
-* Collective memory.
-* Social norms.
-* Distinct ways of life.
+## What remains a disagreement about values?
 
-By treating these as politically secondary, liberalism asks communities to accept that preserving their particular character may not be a central duty of the system. It offers unity through equality without necessarily explaining how historical identities and cultures remain intact.
+Imagine everyone can speak the language, services work, nobody faces discrimination and all the promised powers are secure. Some people will still value a continuing ancestral majority. Others will still object to making a neighbour's political rights depend on family origin. A study of economic gains or inherited traits cannot resolve that disagreement.
 
-## Assumptions about assimilation
-
-This abstraction can encourage an assumption that people from very different backgrounds can be integrated through rights, access and citizenship. However, integration and assimilation are not automatic and may not always be possible.
-
-People do not necessarily abandon established loyalties or practices when entering a new legal system. Some retain them openly. Others may outwardly comply while remaining socially separate.
-
-A liberal order therefore depends on more than formal inclusion. It also depends on whether residents adopt the norms and obligations that sustain common life.
-
-## Social cohesion
-
-Liberal societies require trust, reciprocity, civic restraint, shared expectations and acceptance of common rules. These may be easier to maintain where people recognise one another as members of a shared public culture.
-
-Fragmentation can make politics resemble competition between groups with different interests and loyalties. This may weaken solidarity, increase suspicion and make collective sacrifice harder.
-
-Complete uniformity is not required, but institutions need enough common ground to retain legitimacy.
-
-## Economic stability and reciprocity
-
-Political openness can create material risks if it is not accompanied by expectations of contribution and integration. A generous welfare system becomes vulnerable where some people approach it primarily as a source of benefits rather than a reciprocal institution.
-
-Large-scale entry for material advantage without corresponding attachment may create fiscal pressure and resentment. Prosperity also depends on work discipline, trust, institutional confidence and long-term orientation. Legal equality does not automatically produce those qualities.
-
-## Group differences and economic capability
-
-Differences in intelligence and behaviour may also affect economic outcomes. Populations have not had equal success in creating prosperous societies. Advocates of liberal ideals commonly assume that all groups are equally capable of producing them.
-
-Ignoring relevant differences could make a society less productive, less stable and less able to support its preferred political and social arrangements.
-
-## Political power and historical self-determination
-
-When citizenship is broadly extended, changes in population composition can become changes in electoral power. Those changes can affect laws, institutions, public priorities, cultural policy and national identity. Liberalism commonly regards this as a normal result of equal citizenship.
-
-However, it may leave historical populations without a reliable guarantee that their way of life will continue. A previously cohesive community may become several groups competing to direct the state. Minority protections remain important, but those protections are themselves interpreted and maintained through institutions influenced by political majorities.
-
-## Hidden favouritism
-
-Formal equality does not eliminate group preference. Majorities can favour their communities indirectly through:
-
-* Migration rules.
-* Welfare design.
-* Administrative priorities.
-* Education.
-* Selective evidence.
-* Public-interest arguments.
-
-Governments are unlikely to present these as group favouritism. They may describe them as neutral, efficient or humanitarian. In a fragmented society, policy can therefore become a quiet means of distributing resources and building long-term political advantage. Smaller or shrinking communities may lack the voting power to resist cumulative changes.
-
-## The absence of a continuity guarantee
-
-Liberalism does not guarantee that a society's ancestral, cultural, institutional or political character will remain stable. Once equal citizenship is extended, future outcomes depend on demographic change, coalitions and emerging majorities. Liberalism may regard openness to revision as a strength.
-
-From the perspective of historical continuity, it creates uncertainty. A population may adopt liberal principles without fully considering how those principles could change its future political position. Liberalism can therefore be better at legitimising change than preserving inheritance.
-
-## Changes in control
-
-An analogy is a company in which an employee becomes the person in charge. The formal organisation may remain, but its priorities, rules and loyalties may change. Those changes can be beneficial or disruptive.
-
-Similarly, a political system cannot assume that future majorities will retain the assumptions and priorities of earlier ones. A historical population could support a system that eventually enables another group's dominance and then changes to protect that new position.
-
-The assumption that emerging majorities will protect shrinking minorities as earlier majorities did is not guaranteed.
-
-## Liberal universalism and global diversity
-
-Liberalism frequently celebrates diversity. However, if strong boundaries are consistently treated as suspect and societies are encouraged toward the same ideals of openness, mobility and equal citizenship, distinct populations may find continuity harder to preserve.
-
-Diversity within a country may increase while diversity between historical nations declines. The concern is that the result could be a gradual flattening of differences rather than a lasting mosaic of distinct peoples.
-
-Ancestry, genetics, heritage and culture are difficult to protect where continuity is treated as secondary. A more conservative arrangement, including ancestral nationalism, is presented as a possible way to avoid their dilution or loss. The question is not whether openness has value, but whether openness without sufficient limits preserves the distinctiveness that gives diversity meaning.
-
-## Liberalism and dissenting communities
-
-Liberalism becomes coercive where its preferred social model is imposed on an entire population despite substantial differences in how communities want to live, as it commonly is today. A majority's support for civic nationalism does not justify imposing it on people who prioritise ancestral continuity, tradition, cultural preservation and local self-government, including those who prefer stricter forms of nationalism.
-
-Common rules are necessary, but they should not unnecessarily prevent communities from maintaining institutions and ways of life. Decentralisation, local autonomy and voluntary association may provide alternatives. However, dissenters within those communities must also be protected. Otherwise, local self-government can reproduce the domination it was meant to prevent.
-
-The same standard applies in the other direction. People who prefer liberal arrangements should be free to live under them, and ancestral, cultural or stricter communities should not impose their preferences on liberal ones. The objection is to imposing liberalism, and communities remain free to choose it.
-
-## Moving beyond liberalism
-
-Moving beyond liberalism does not mean rejecting everything associated with it, or preventing communities from choosing it. The argument does not require abandoning rule of law, basic rights or equal human dignity. It instead treats liberalism as incomplete. A post-liberal perspective would recognise that:
-
-* People are socially embedded rather than merely autonomous.
-* Political communities are historical and cultural realities, not only legal constructs.
-* Shared norms, trust and continuity matter.
-* Borders and membership have moral significance.
-* A society needs authority to decide who belongs and what it preserves.
-
-The proposed task is to let people express how they want to define the nation and what they want to maintain. An ancestral population that wants to preserve its continuity and culture should be able to pursue that objective, nationally or through local and regional self-government. Communities that prefer civic or liberal arrangements should be able to do the same.
-
-## Self-determination as a response
-
-Liberalism is strongest at explaining fairness within a settled community, but weaker at explaining how that community remains settled. It struggles to account for deep differences, large-scale integration and the cumulative political consequences of demographic change.
-
-For communities that prioritise continuity, a political framework may need to give greater weight to ancestry, history, culture, borders, civic trust and self-government.
-
-Self-determination allows a people to govern its future without control by outside powers or other groups with different interests. It provides a means of protecting ancestry, genetics, heritage, culture and inherited institutions rather than relying indefinitely on the goodwill of changing majorities. Exercised locally and regionally as well as nationally, it also lets people with different preferences live alongside one another without any of them being overruled.
+The [recommendation here](context-dependent-conclusions-and-mixed-model-alternatives.md) gives historical peoples authority over their own institutions and protects equal ordinary political rights for citizens sharing a state. Its cost is that a people seeking exclusive authority over the whole state may have to negotiate with its neighbours indefinitely. The alternative of permanent rule over fellow citizens without their vote carries a greater cost to their self-government.

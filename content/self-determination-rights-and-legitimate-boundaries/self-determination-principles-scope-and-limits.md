@@ -50,23 +50,11 @@ The distinction concerns where the right is exercised and what it seeks to chang
 
 ## Equal participation and collective continuity
 
-Internal self-determination is sometimes presented as a right protecting political participation, representation, equality and non-discrimination.
+A central parliament can honour equal voting rights at every election and still take back powers a historical people relied on. Imagine a community that agreed to join a larger state on condition that it could run its schools. Fifty years later the parliament votes to abolish the arrangement. Counting every vote equally cannot tell us whether parliament was entitled to break that agreement.
 
-However, equal participation does not fully resolve questions of collective continuity.
+The [International Covenant on Civil and Political Rights](https://2covenants.ohchr.org/About-ICCPR.html) addresses several claims. Article 1 concerns peoples' self-determination. Articles 2 and 26 concern protection against discrimination. Article 25 protects citizens' political participation. Article 27 protects members of minorities in the enjoyment of their culture, religion and language together. A promise to maintain a school, a right to use a language and a right to choose a government each require a separate account of who owes what to whom.
 
-If new groups receive voting rights, their relative population size may grow through immigration, emigration and differences in reproduction or mortality.
-
-Their political and cultural influence may increase until they become dominant. Over the long term, they might replace the historical population.
-
-From the historical population's perspective, this can mean losing self-determination because another group's interests increasingly shape national life.
-
-If the historical population then wants to end that influence, separating the country into two states may not appear fair. The newer group entered through the historical population's invitation, yet separation might give it territory and a state against the original population's wishes.
-
-Giving migrants citizenship and political participation therefore does not always produce desirable outcomes.
-
-If adopted broadly, an approach in which migrants eventually receive citizenship could contribute to the replacement of ancestral populations and cultures, reducing global diversity even where the historical populations never wanted that result.
-
-The demographic mechanisms underlying these concerns are discussed in **Demographic change: migration, births, deaths and intermarriage**.
+The [UN Declaration on the Rights of Indigenous Peoples](https://mandates.un.org/mandate/A/RES/61/295) connects self-government and distinct institutions with participation in the state. Articles 3–5, 14 and 33 address self-determination, education and membership. This is a declaration concerning Indigenous peoples. Extending a similar settlement to another community needs its own justification.
 
 ## Which groups should self-determination protect?
 
@@ -78,13 +66,11 @@ The central questions are:
 
 Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings at the national level. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
 
-## Protecting distinct ancestries
+## Protecting distinct peoples
 
-Ancestry concerns descent and origin. People may share a similar genetic ancestry through lineage extending across many generations. Shared ancestry may include adaptations associated with visible differences such as height, facial features, bone structure and skin colour. Such populations may want to protect their continuity as distinct groups.
+A dispersed people may want to return to a homeland, teach its children there and decide how its communal land is used. Even if another country offered every family a home and a school, the place and the relationship between generations would be different. Preserving historical buildings alone would leave the original people without a say in their future.
 
-One of the most reliable ways to do so is to secure self-determination in the homeland from which they originated. Ancestrally based self-determination can help prevent external groups from negatively influencing continuity.
-
-Self-government can allow the group to prioritise its members' access to housing, food, education and public services, supporting livelihoods and continued existence. Protecting distinct ancestral backgrounds is presented here as a compelling way to preserve human diversity.
+Ask which families can stay or return, which institutions they can actually govern and what they could do if a later majority withdrew support. A decline in [the share of residents who are descendants](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md) matters differently if they keep those powers, lose them or never had them.
 
 ## Protecting distinct societies
 
@@ -98,17 +84,9 @@ They have the closest connection to what they developed and experience of how it
 
 ## Distinct ancestries and distinct societies
 
-Protecting ancestry often means protecting both the people and the society they built in their homeland.
+A long history of dispossession gives weight to a claim for repair, particularly where there is a continuing tie to a place and a specific loss can be put right. A family born there several generations later may also have no other home. A grandparent's origin abroad tells us little about where the family can live today.
 
-Protecting a society focuses more directly on its institutions and way of life, although this may also require protecting the self-determination of the ancestral population that built it.
-
-The claim of an ancestral group in its own homeland is presented here as more compelling than the claim of a distinct society formed elsewhere. The ancestral group has nowhere else to go.
-
-However, this priority creates difficult questions where colonisation has produced long-established settler societies.
-
-Historical connections, the development of infrastructure, contributions across generations, reparations and the feasibility of different territorial arrangements all become relevant.
-
-A more detailed Australia example and the proposed ways of handling these competing claims belong in **Grounds for territorial self-government**.
+Compare restoration of a particular site, shared stewardship and political autonomy. The [Australian example](../territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government.md) illustrates why title to land and public authority over neighbours need different arguments. Where two peoples have continuing claims, [shared institutions](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) may allow both to stay.
 
 ## Proportionality and forms of self-government
 
@@ -129,16 +107,6 @@ The question is what degree of authority addresses the community's concerns whil
 
 ## Self-determination and political membership
 
-Protecting a distinct group's self-determination may mean not giving other people citizenship or political membership within the same system.
+Being able to select one's own representatives matters most when another body could select representatives who will surrender a people's powers. A [protected electorate](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) can prevent that. A general rule reserving elections to descendants also decides who controls housing, wages and policing for everyone else. Justify the additional authority and consider [objections from people subject to it](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md).
 
-Giving other groups voting rights can create competing power relationships. If another group grows into a majority, the original group may lose the capacity to govern its own future.
-
-For this reason, self-determination needs to be connected to the group the political system is intended to protect.
-
-The two principal groupings proposed here at the national level are distinct ancestral populations and the groups that built distinct societies.
-
-Applied to these communities, self-determination can provide a more reliable means of preserving continuity over the long term.
-
-## Resources
-
-International IDEA, _Self-determination_: [\*\*](https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf)[https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf\*\*](https://www.idea.int/sites/default/files/publications/self-determination-constitution-brief.pdf**)
+Self-determination also belongs to future members. Specify how they can revisit an agreement, including a decision to share more powers, without giving either side the unilateral ability to dissolve the other's institutions.

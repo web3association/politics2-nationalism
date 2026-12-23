@@ -14,6 +14,12 @@ Now suppose one district reports higher school completion. Which pupils were inc
 
 Use the [National Academies' 2023 guidance](https://www.ncbi.nlm.nih.gov/books/NBK592836/) and the [NHGRI account](https://www.genome.gov/about-genomics/policy-issues/population-descriptors-in-genomics) to choose descriptors relevant to the question and explain their limitations.
 
+## What if a model predicts the gap accurately?
+
+A model might predict marks from a pupil's address because the address reveals which school the pupil attends. It may do so even when changing schools would change the mark. Accurate forecasting under the existing arrangements leaves the effect of a new arrangement open.
+
+A [twin study of school language results](https://kclpure.kcl.ac.uk/portal/files/41169542/Rimfeld_Dale_Plomin_2015_Transl_Psychiatry.pdf#page=2) estimated inherited influences on individual variation. [Within-group heritability](https://pubmed.ncbi.nlm.nih.gov/38470926/) cannot establish a genetic explanation for differences between group averages. Better prediction by superintelligence would still leave that distinction intact. Compare [what happens when access to teaching changes](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) before drawing conclusions about a community's ability to adopt a practice.
+
 ## What follows for membership?
 
 A civic community may look to citizenship and participation. A cultural one may ask about language and shared practice. An ancestral model needs to specify what relationship counts and what evidence could establish it. A mixed model has to explain how its criteria interact when they point in different directions.

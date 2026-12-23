@@ -6,9 +6,9 @@ description: "How records, family relationships and genetic comparison answer di
 
 Better models can help a family find records and compare competing accounts of descent. They answer different questions from the ones a community faces when deciding membership.
 
-Superintelligence already allows much more text to be searched, translated and compared for a given research budget. The hardest part of a particular family history may still be a missing register, a change of name or a relative who wishes to keep an adoption private.
+Suppose superintelligence lets an archivist search and translate far more parish entries. Two records match the family's names, dates and village. A third shows two children of the same name baptised a week apart. Speed has uncovered several possibilities. It has also made it easier to repeat the same mistaken link in hundreds of family trees.
 
-A [2023 experiment on writing](https://pubmed.ncbi.nlm.nih.gov/37440646/) measured the preparation of professional text. A faster account of a family history still needs checking against original records.
+Set aside cases where archivists have checked the original sources. Compare links made with and without assistance, record mistaken matches and missed relatives separately and test records in different languages. A missing register, a change of name or an adoption a relative wants to keep private may still prevent a decision.
 
 ## One family, three kinds of evidence
 

@@ -1,7 +1,5 @@
 ---
-description: >-
-  Short answers to the questions most often raised, with links to the full
-  explanations.
+description: "Short answers about membership, ancestry, invited workers, voting and the rights of people sharing a homeland."
 ---
 
 # Common questions
@@ -12,7 +10,7 @@ An ideology or political movement holding that a nation should form its own poli
 
 ## What is the difference between a nation and a state?
 
-A nation is a community of people with a collective identity and sense of belonging. A state is a political and legal institution with authority over a territory. A nation-state is where the two broadly coincide. See [nations, states and nation-states](../understanding-nations-and-nationalism/nations-states-and-nation-states.md).
+A nation is a community of people with a collective identity and sense of belonging. A state is a political and legal institution with authority over a territory. A nation-state claims legitimacy as the political expression of a nation. See [nations, states and nation-states](../understanding-nations-and-nationalism/nations-states-and-nation-states.md).
 
 ## What are the three forms of nationalism?
 
@@ -20,45 +18,63 @@ Civic nationalism defines the nation through shared citizenship and institutions
 
 ## Which form of nationalism is best?
 
-No single form is best for everyone. At the nation-state level, the argument for ancestral nationalism as a pragmatic solution is compelling for historical nation-states that want to prioritise the continuity of their people, because it protects that continuity while being more workable across a whole country than stricter forms. Civic and cultural nationalism, and mixed models, may suit other settings better. The argument for local and regional choice alongside any national arrangement is compelling because preferences differ and change over time, and because people can then live under the form they prefer without imposing it on others. See [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
+Choose [civic membership](../three-models-of-national-membership/civic-nationalism.md) when shared citizenship defines the nation, [cultural membership](../three-models-of-national-membership/cultural-nationalism.md) when joining requires adopting practices open to newcomers and [ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) when the aim is the continuity of a particular people. [Combining them](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) can serve a shared territory better if the division of power is clear and enforceable.
 
 ## Does ancestral nationalism require a single bloodline?
 
-No. Its rooted form counts descent from the people settled in the country on a fixed date, whatever their bloodline. The argument for that form at the nation-state level is compelling because it can recognise several founding populations and long-settled minorities, unlike the stricter blood and blood-and-soil forms. See [related forms of nationalism and terminology](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md).
+No. Rooted ancestry includes descendants of people settled in a place on an agreed date. Several peoples may qualify. A family displaced just before the date may be left out. [Compare the boundaries](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md) and the reasons for choosing a date.
 
 ## Could a local area or a nation-state adopt blood-and-soil nationalism?
 
-Locally or regionally, yes. The argument for allowing this, and other stricter forms, is compelling where the people living there want it, because they can live by their own preference without imposing it on the rest of the country. The same safeguards apply as for any other arrangement. Adopting a stricter form does not by itself justify removing people who already live there, those who disagree can dissent and seek change, and the choice stays open to revision. See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md) and [applying self-determination: powers, procedures and safeguards](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
+An association could require both descent and historical ties to the homeland. Using that rule to govern a territory affects neighbours, mixed families and displaced people. A local majority cannot by itself justify withdrawing homes, citizenship or ordinary votes. Examine [what the proposed body controls](../territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations.md), [legal limits](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md) and [the alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
 
-Nationally, it is impractical in the short term to change directly from a civic system to blood-and-soil nationalism. If people-based forms of nationalism continue to gain support over time, it could become a nation-state solution, although this is unlikely for many Western countries in the short term. See [context-dependent conclusions and mixed-model alternatives](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
+## Why does a historical people need political power if its culture is flourishing?
+
+Another government could teach the language and still decide to sell the land or close the assembly. A people may want the power to decide its future, including whether to change its traditions. [A protected electorate](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) can stop the transfer of a specified power. A right to be consulted alone cannot.
+
+## Can equal votes coexist with a separate electorate?
+
+Yes, for distinct decisions. Keep equal ordinary votes for citizens and justify who can elect a people's own representatives. Requiring that people's consent before surrendering powers gives some voters extra influence over that transfer. [Northvale's result changes](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) under this rule. A general ancestry threshold would also decide who can replace the government on unrelated matters.
 
 ## Can people without the required ancestry live in an ancestral nation-state?
 
-Yes. They may live and work there on long-term or perpetual visas without becoming full political members. The argument for keeping anti-discrimination protections for residents in workplaces and public settings is compelling because they protect people who have been accepted into the society, and because discrimination in organisations and public groups is harmful. See [residence, citizenship and national belonging](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md) and [discrimination, prejudice, racism and equal treatment](../self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment.md).
+Yes. Permission to work, secure settlement, citizenship, national belonging and a vote are [separate decisions](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md). An invitation may offer only a temporary stay. Explain the terms in advance and provide an independent way to enforce them.
+
+## Has an invited worker agreed to remain outside national politics?
+
+Someone who understands a two-year offer and can decline it can accept a job without a promise of citizenship. [Repeated renewals](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) create new circumstances. Parents cannot agree to their children's exclusion as adults. A local voice may still leave a national authority unaccountable to the people whose residence it controls.
+
+## Does long residence in the UAE lead to citizenship?
+
+Length of residence alone gives no guarantee. One route includes 30 years of lawful residence and other conditions, and a grant remains discretionary. Other routes differ. [The available evidence](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) describes rare grants without establishing a rate for long-serving workers. Citizenship and the electoral system require separate comparisons.
+
+## Could inherited differences affect how people learn a language?
+
+Inherited and environmental influences can both contribute to [individual variation in school language results](https://kclpure.kcl.ac.uk/portal/files/41169542/Rimfeld_Dale_Plomin_2015_Transl_Psychiatry.pdf#page=2). That finding [cannot establish the cause of a difference between groups](https://pubmed.ncbi.nlm.nih.gov/38470926/). Evidence about one skill cannot establish an inherited barrier to adopting a culture. [Compare access, practice and willingness](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md).
 
 ## Would existing citizens lose their citizenship?
 
-A proposal based on stronger ancestry elsewhere would put existing citizens at risk even if the state had to provide the evidence. Prefer preserving existing citizenship while communities pursue continuity through their institutions and local decisions. [Another passport and a family record](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md#would-stronger-ancestral-ties-elsewhere-be-enough) cannot by themselves justify withdrawal. Keep existing status while a decision is challenged.
+Keep citizenship and ordinary political rights secure. A revised ancestry estimate, a change of government or an assumed right to live elsewhere supplies no ground for withdrawal. [Protect against statelessness](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) even while states dispute responsibility.
 
 ## How are minorities and dissenters protected?
 
-Protecting a community from outside domination is different from protecting individuals within it, and both are needed. The argument for clearly defined rights, due process, appeals and limits on national powers is compelling because a community can itself suppress minorities or dissenters, and because people with deep ties to it should not simply be expected to leave. Communities with different priorities should also keep meaningful room within each model. See [oppression, internal dissent and minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
+Give everyone [basic protections](../immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md), access to essential services and an independent challenge that can change the outcome in time. Apply the same rule to [dissenters inside a self-governing people](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
 
 ## What if a nation cannot agree on one model?
 
-It doesn't need to. Local communities, devolution, federalism and special jurisdictions allow different models to coexist, be compared and change over time, so people can choose for themselves without universal agreement. The argument for this is compelling even where a nation does agree on one model, because people within it still differ and their preferences change. See [pluralism between and within political communities](../political-transitions-and-future-possibilities/pluralism-between-and-within-political-communities.md) and [local experimentation and evaluation](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md).
+Compare [voluntary communities](../territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations.md), [devolution](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) and [shared authority](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md). A boundary may work in separate valleys and divide households in a port. Specify who funds services and what continues during a disagreement.
 
 ## Should liberalism be rejected?
 
-No. Communities that prefer liberal arrangements should be free to keep them. The argument against imposing liberalism on people who want something else, as happens now, is compelling because majority support does not justify overriding communities that prioritise ancestral continuity, tradition or local self-government. The same standard applies to every form of nationalism. See [liberalism, nationalism and the critiques](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md).
+Liberal arguments can support national self-government and minority powers. They challenge both permanent rule over settled outsiders and restrictions on dissenters within a people. [Compare the strongest arguments](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md) before deciding which powers to protect.
 
 ## How would ancestry be verified?
 
-Under rooted ancestry, mainly through birth, census and residence records. Genetic ancestry inference would mainly be needed for bloodline thresholds and where records are missing. Each has limits on what it can establish, so such a process would need to account for error rates and provide appeals and privacy safeguards. See [proposed ancestry verification: assumptions, errors and review](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md) and [sensitive data, consent and privacy](../evidence-and-technical-reference/sensitive-data-consent-and-privacy.md).
+Start with the relationship the rule recognises. Records and testimony can address residence. A voluntary kinship comparison may help with a specific biological link. A population estimate cannot prove where someone lived. [Test errors and allow time for appeals](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md).
 
 ## Are tax and economic policy covered?
 
-Only how each model approaches them. The Tax, Land and Money documentation covers the detail. See [connections to related topics](../resources/connections-to-related-topics.md).
+Compare [the budget and service consequences](../governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity.md) of each choice. The [related topics](../resources/connections-to-related-topics.md) cover wider reforms that communities can consider separately.
 
 ## How does superintelligence help communities investigate ancestry and compare choices about national life?
 

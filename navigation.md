@@ -14,6 +14,7 @@
 
 * [Nations, states and nation-states](content/understanding-nations-and-nationalism/nations-states-and-nation-states.md)
 * [What nationalism seeks to preserve: institutions, culture and people](content/understanding-nations-and-nationalism/what-nationalism-seeks-to-preserve-institutions-culture-and-people.md)
+* [What does it mean for a people to continue?](content/understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md)
 * [Civic, cultural and ancestral nationalism: an overview](content/understanding-nations-and-nationalism/civic-cultural-and-ancestral-nationalism-an-overview.md)
 * [Related forms of nationalism and terminology](content/understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md)
 
@@ -44,6 +45,7 @@
 
 * [Immigration policy: scale, selection and duration](content/immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration.md)
 * [Residence, citizenship and national belonging](content/immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md)
+* [What happens when a temporary stay becomes a life?](content/immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md)
 * [Naturalisation and civic or cultural citizenship tests](content/immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md)
 * [Basic rights, public services and contribution-based benefits](content/immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md)
 * [Voting, representation and eligibility for public office](content/immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md)
@@ -53,6 +55,7 @@
 
 * [Constitutional authority and the distribution of political power](content/governance-cohesion-and-national-policy/constitutional-authority-and-the-distribution-of-political-power.md)
 * [Direct democracy and decisions about the nation](content/governance-cohesion-and-national-policy/direct-democracy-and-decisions-about-the-nation.md)
+* [What does a protected electorate protect?](content/governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md)
 * [Language, education, heritage and cultural policy](content/governance-cohesion-and-national-policy/language-education-heritage-and-cultural-policy.md)
 * [Social cohesion, conflict and institutional trust](content/governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md)
 * [Public resources, economic policy and service capacity](content/governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity.md)
@@ -61,6 +64,7 @@
 ## Territorial self-government and institutional alternatives
 
 * [Grounds for territorial self-government](content/territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government.md)
+* [Who decides when two peoples share a homeland?](content/territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md)
 * [Local communities and voluntary associations](content/territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations.md)
 * [Devolution, federalism and regional autonomy](content/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md)
 * [Special jurisdictions, free association and independent statehood](content/territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood.md)

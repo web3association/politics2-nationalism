@@ -1,40 +1,18 @@
 ---
-description: >-
-  Who should vote in national and local elections, how residents can be
-  represented and who may hold public office.
+description: "How to justify a public electorate, protect self-government and give residents an effective way to challenge decisions."
 ---
 
 # Voting, representation and eligibility for public office
 
-Political participation determines who can influence national leadership, laws and long-term priorities. Three related questions need to be considered:
+A resident denied medical care needs a way to challenge the decision today. Someone repeatedly denied a voice over the health budget may want to replace the council. A historical people may need a binding say before another authority can dismantle its institutions. A hearing, an election and a requirement for consent solve different problems.
 
-* Who can vote?
-* How are people's interests represented?
-* Who can hold public office?
+## Three questions for each decision
 
-These questions are connected to citizenship but can also be considered separately.
+1. Who has authority to decide? A people's assembly may decide its own membership without controlling the town budget.
+2. Who can vote, stand for office or otherwise take part? Membership, residence, being subject to a rule and bearing its consequences can support different claims.
+3. How much influence should each person have? Begin with equal votes for people living under common political power. Keep ordinary voting rights equal for adult citizens and examine the claims of settled non-citizens. Explain any additional power over a particular decision separately.
 
-## Voting rights
-
-Voting rights allow people to participate in elections or decide public questions. They provide a means of choosing leaders and influencing laws and policies. Granting migrants voting rights changes the composition of the electorate and the distribution of political influence.
-
-## Potential problems with extending national voting rights
-
-**Different political preferences**
-
-Existing citizens and prospective voters may differ over public spending, culture or membership. Test the claim with evidence of their own priorities, the variation within each group and how alliances change. [Group averages](../superintelligence-and-nations/interpreting-group-differences.md) cannot establish how a person will vote.
-
-**Free-riding**
-
-Both new and established voters can favour benefits financed by others. Compare who pays, who receives services and how far those positions reverse over a lifetime. If automation reduces the need for paid work, current earnings become an especially poor test of whose interests a government should consider.
-
-**External influence**
-
-Migrants may retain connections to their home countries or face external pressure intended to influence politics. For example, a foreign country or community may encourage support for admitting more migrants from that country.
-
-**Loss of self-determination**
-
-As the electorate changes, the historical population's relative influence may decline. If migrant-origin populations become a voting majority, it can become harder for the historical population to reverse demographic change or protect its preferred way of life. The underlying population mechanisms are discussed in **Demographic change: migration, births, deaths and intermarriage**.
+The [Governance documentation](https://governance.politics2.org) examines how to compare electorates and procedures. Excluding people before the count can matter more than the counting method.
 
 ## Are national voting rights necessary?
 
@@ -44,64 +22,26 @@ Compare a route to citizenship, local voting and consultation alone. A consultat
 
 A citizen who migrated is already a citizen. [Article 25 of the International Covenant on Civil and Political Rights](https://2covenants.ohchr.org/About-ICCPR.html) protects citizens' participation, voting and eligibility for election without the distinctions prohibited by Article 2 or unreasonable restrictions. For states parties, an ancestry condition on existing citizens' votes must be assessed against those obligations. A failed credential gives no evidence that a citizen lost a right.
 
-## Local participation
+[General Comment 25, paragraphs 3–6](https://hrlibrary.law.umn.edu/gencomm/hrcom25.htm) calls for objective and reasonable conditions and questions distinctions between citizens by birth and naturalisation. [Articles 1 and 5 of the racial discrimination convention](https://cambodia.ohchr.org/sites/default/files/book/ICERD_2009E_0.pdf) address descent and political rights, while distinguishing citizens from non-citizens and qualifying the treatment of nationality laws. Check the law binding the particular state. Restricting a national franchise to citizens and excluding some citizens on grounds of descent raise different questions.
 
-Restricting national voting does not require excluding migrants from every collective decision. They could participate in decisions involving:
+A country can choose a wider electorate. [New Zealand's Electoral Commission](https://vote.nz/enrolling/get-ready-to-enrol/are-you-eligible-to-enrol-and-vote) includes qualifying residents aged at least 18 who have lived there continuously for at least 12 months at some point. This illustrates an alternative based on a continuing stake. It does not resolve who should represent a particular people.
 
-* Local infrastructure.
-* Land use.
-* Extracurricular school activities.
-* Hospital priorities.
-* Transport changes.
-* The operation of essential services.
+## What changes when the electorate expands?
 
-They could also provide feedback directly influencing service design. This would give them a voice over daily life without granting the same influence over national sovereignty or membership policy. The distinction between national, local, technical and identity-forming decisions is developed further in **Governance, cohesion and national policy**.
+A historical population may fear that a government can use admission and naturalisation to change who elects it. Look at the actual discretion ministers have, the timetable, the number of people eligible and evidence about their views. Publish criteria, require reasons, allow an independent challenge and fix the register before campaigning. Apply the same scrutiny to officials who delay applications or exclude domestic opponents.
 
-## Representation
+A larger population can outvote an existing community on matters essential to its continued self-government. The loss can be real even if no group votes as a bloc. Define which powers are at risk. Compare ordinary majority rule with a guarantee and a [separate consent requirement](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md). A minority that controls an assembly can also silence other members of its own people. Let dissenters organise, stand for office and seek independent review.
 
-Representation concerns whether people's views, needs and interests are considered in government. Electing representatives is one route. Another question is whether migrants themselves should be eligible to become those representatives.
+## What should residents decide locally?
 
-## Potential problems with migrant office-holding
+Start with habitual residents for shared infrastructure, local taxation and services where the law allows. A commuter may have a stronger claim to help design the last bus than to decide the town's entire budget. A neighbouring council contributing to that bus needs a say in its contribution. For an [invited worker](what-happens-when-a-temporary-stay-becomes-a-life.md), ask which body can actually remedy a problem. Employers cannot represent workers in a complaint about unpaid wages.
 
-**Favouritism**
+Where a binding vote is unavailable, compare a right to propose items, a representative on the service board, a public duty to respond and an independent appeal. Record decisions changed, refusals explained and remedies delivered. If residents can be ignored indefinitely, reopen eligibility itself.
 
-An elected representative may favour their own community beyond what is considered fair. This could influence welfare, social housing, immigration or other resource-allocation decisions.
+## Who can stand for office?
 
-**External ties and control**
+Citizens should ordinarily have an equal opportunity to stand. Someone with overseas family could be pressured by a foreign government. A locally born minister might owe a domestic sponsor a favour. Examine obligations, threats, financial interests and conduct on the same terms. Disclosure, recusal, protection from coercion and investigation can address specific risks. Ancestry cannot establish an instruction or a conflict. Apply any extra requirements to the duties of a [security-sensitive office](../governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability.md).
 
-A public official might face pressure from a foreign government or a domestic sponsor. Investigate obligations, financial ties, threats and behaviour on the same terms for every candidate. Family connections alone establish neither a conflict nor a foreign instruction.
+## What if the rule itself is disputed?
 
-**Changes in political representation**
-
-As demographics and voting power change, more representatives may be elected who reflect the interests of growing communities. The historical population may consequently have less influence over national government.
-
-**Is direct office-holding necessary?**
-
-An independent advocate may secure a remedy for a resident denied a service. Where representatives repeatedly ignore the same community, compare that remedy with giving eligible residents the power to stand for election and replace the decision-makers. Apply any restrictions to the duties and risks of the office, within the protections for citizens described above.
-
-## Alternative forms of representation
-
-Governments could establish:
-
-* Feedback systems through which migrants suggest service improvements.
-* Prioritisation systems identifying their most serious problems.
-* Consultation on essential infrastructure.
-* Opportunities for self-organisation.
-* Community representatives dealing with local services.
-* Representatives organising cultural or religious events.
-
-These arrangements can communicate migrant interests without giving them the same authority over national political direction.
-
-## Security-sensitive office and employment
-
-Some public roles involve strategic decisions, sensitive information or national security. Citizenship requirements, security vetting and conflict-of-interest checks may be appropriate. These are different from ordinary employment opportunities, where equal treatment can help migrants participate productively.
-
-## Political participation under the three models
-
-**Civic nationalism** normally treats eligible citizens as political equals regardless of ancestry.
-
-**Cultural nationalism** generally provides equal political rights once a person has satisfied the requirements for cultural membership and citizenship.
-
-**Ancestral nationalism** may reserve national voting or office-holding for those meeting an ancestral boundary. It may also apply one boundary to citizenship and another to political participation.
-
-Those proposed distinctions are examined in **Descent-based membership: boundaries and contested cases**.
+Keep the existing lawful electorate for a proposed change. Publish who would gain or lose a vote, include objections from people already excluded and allow independent challenges to the rule and its application. If an existing exclusion violates a binding right, provide a remedy before the ballot. A consultation of those seeking autonomy can establish their wishes without deciding everyone else's status. See [constitutional change](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md), [the alternatives to an ancestry threshold](descent-based-membership-boundaries-and-contested-cases.md) and [eligibility when records fail](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md).

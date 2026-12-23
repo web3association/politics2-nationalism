@@ -1,80 +1,31 @@
 ---
-description: >-
-  What nationalism may seek to preserve, institutions, culture or people, and
-  the limits of preservation.
+description: "How a nation can keep its institutions, culture or historical community while losing another part of its identity."
 ---
 
 # What nationalism seeks to preserve: institutions, culture and people
 
-What nationalism seeks to preserve depends on how the nation is defined. Different forms of nationalism prioritise different kinds of continuity. These can be grouped into civic-state continuity, cultural continuity and people continuity.
+Suppose a people loses its homeland but keeps its language alive in families abroad. Its former neighbours continue to run its parliament and celebrate its festivals. Which parts of the nation have survived, and which could only its members restore?
 
-## Civic-state continuity
+## Institutions and shared citizenship
 
-Civic-state continuity prioritises preserving:
+A constitution can limit the power of ministers, provide a way to settle disputes and let successive generations change the law. A civic nationalist can see continuity in the fact that newcomers accept those institutions and help sustain them. The people elected, the laws and the electorate itself can change while that common political life continues.
 
-* State sovereignty.
-* Shared institutions.
-* Laws and citizenship.
-* Civic values.
-* Constitutional order.
-* Systems of governance.
-* Political identity.
+Check who can use the institutions. A parliament that meets regularly but cannot raise revenue, replace officials or enforce its decisions may have lost much of its power. Keeping the name and the building tells us little about self-government.
 
-In this approach, the nation's continuity is principally understood through the persistence of its political institutions and shared civic life.
+## Culture
 
-## Cultural continuity
+A language lives through conversation, teaching and work. Customs, faith, stories and historical memories can travel with families and be adopted by others. A cultural nationalist may welcome new speakers as evidence that the nation is flourishing. A minority within the same state may see its own language disappearing from public life.
 
-Cultural continuity prioritises preserving:
+Ask what people still practise and pass on, what they would like to change and where they lack a choice. A festival can thrive as a tourist attraction while fewer children learn the songs at home. [Cultural transmission](../national-identity-culture-and-population-change/cultural-continuity-transmission-and-change.md) needs a longer comparison.
 
-* Language.
-* Customs and traditions.
-* Beliefs.
-* Historical memory.
-* Social norms.
-* Public culture.
-* A shared way of life.
+## A historical people
 
-This approach is concerned with whether the nation's culture continues to be practised and passed between generations.
+An ancestral nationalist values the continued existence of a particular community across generations. If its descendants have to leave while newcomers sustain every institution, the original people have still lost their place in the homeland. A right to return, secure access to land and the power to choose their representatives can each help restore a different part of that loss.
 
-## People continuity
+The number of descendants, their share of the population and their control of public decisions can move independently. A people can also have a deep connection to more than one place. Ask members themselves about affiliation and [count overlapping claims](what-does-it-mean-for-a-people-to-continue.md) without assuming that every person must choose one identity.
 
-People continuity prioritises preserving the nation as a distinct historical people. This includes:
+## Can one priority secure the others?
 
-* Its long-established ancestral population.
-* The descendants of that population.
-* Its inherited group identity.
+Many families transmit a language, a political tradition and a sense of kinship together. Supporting them to stay may advance all three. But descendants can adopt another language or vote to replace the constitution. Newcomers can take up a tradition and defend institutions older residents want to change.
 
-This approach is concerned not only with whether institutions or cultural practices continue, but also with whether the historical population associated with them continues as a distinct group.
-
-## Combining these priorities
-
-These priorities can be combined. Some nationalists argue that preserving the continuity of a distinct people is also the best way to preserve that people's culture and civic-state. In this view, demographic continuity supports cultural and civic-state continuity. Others place greater emphasis on cultural continuity. They argue that a nation can endure even if its population changes, provided newcomers adopt its language, customs, values and way of life.
-
-Civic nationalists may instead see civic-state continuity as the core requirement. From this perspective, the nation-state persists as long as its laws, institutions, citizenship and shared political values remain intact.
-
-In this sense, civic-state continuity can be seen as the most minimal form of preservation, cultural continuity as a broader form, and people continuity as the most encompassing. People continuity aims to preserve not only the civic-state and culture, but also the historical population associated with them.
-
-## The limits of preservation
-
-Certain nationalist systems may be designed to promote particular forms of civic, cultural or demographic continuity, but no political system can prevent all forms of change. Even a highly homogeneous and self-governing population may substantially alter its:
-
-* Institutions.
-* Political values.
-* Language.
-* Religion.
-* Cultural traditions.
-* Way of life.
-
-Migration, emigration and intermarriage may also change its demographic composition.
-
-Culture is inherently one of the most difficult things to preserve because it commonly evolves with changing preferences, environments and technology.
-
-Civic-states can be easier to preserve when their institutions function as intended and their political values are easy to adopt and agree with.
-
-The level of preservation of a nation's distinct population can vary more drastically across different forms of nationalism.
-
-## Choosing what matters most
-
-Each nation needs to decide which aspects of its identity it wants to preserve. Those priorities help determine which form of nationalism, or combination of forms, is most suitable. The choice does not have to be the same at every level. People within a nation may want to preserve different things, and local and regional solutions allow them to do so without imposing one priority on everyone.
-
-A political system may prioritise institutional continuity, cultural continuity, people continuity or a combination of all three. The important distinction is between what the system seeks to preserve and how reliably its membership rules and institutions can achieve that outcome.
+If a people freely replaces an inherited constitution, its political agency may have survived even as that constitution disappears. If outsiders preserve the constitution while taking away the people's authority to amend it, the reverse may be true. Compare [what each membership model defines](civic-cultural-and-ancestral-nationalism-an-overview.md) with [what it can reliably protect](../comparative-evaluation-and-competing-arguments/comparing-continuity-inclusion-freedom-and-political-equality.md).

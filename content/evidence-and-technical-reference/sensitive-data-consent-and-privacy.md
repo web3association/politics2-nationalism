@@ -8,20 +8,11 @@ description: >-
 
 Genetic and genealogical information can reveal details not only about the person tested but also about relatives and wider family relationships. A verification system using such data therefore requires clear governance. Privacy protections affect public confidence, the risk of misuse and whether information gathered for one purpose is used for another.
 
-## What information is collected?
+## What information is necessary?
 
-The system needs to define the data required for its stated purpose. Potential material includes:
+If an existing entry establishes eligibility, record the finding and the date it was checked. Avoid copying underlying records. If records conflict, identify the narrow question that remains. Explain which office can see the answer, how to correct it, when supporting files will be deleted and what alternatives the family can use.
 
-* Genetic markers.
-* Sequence data.
-* Family trees.
-* Civil records.
-* Residence history.
-* Legal-status documents.
-* Test results.
-* Eligibility credentials.
-
-The rules should make clear what is collected and how it is used.
+Consent is hard to defend if declining means losing an established vote, a home or access to school. Provide another route and make refusal neutral. [Privacy in genomics](https://www.genome.gov/about-genomics/policy-issues/Privacy) explains how disclosure can also affect relatives.
 
 ## Access
 
@@ -37,15 +28,7 @@ Access to a credential need not automatically require access to all underlying i
 
 ## Storage and retention
 
-Rules are needed for:
-
-* Storage.
-* Retention periods.
-* Security.
-* Deletion.
-* Restrictions on further use.
-
-People should understand whether they can request deletion or limitations on processing.
+Set a deletion date for each kind of evidence and allow enough time to challenge a decision. Name the officer who can extend a deadline for a live dispute and require reasons. Publish what is retained after closure, including copies held by contractors. Check that the copies are deleted and record failures.
 
 ## Separation from other databases
 
@@ -64,11 +47,9 @@ Information gathered for ancestry verification may also be useful for healthcare
 
 Secondary use should require explicit legal authorisation and strong oversight. Without clear limits, a system created for one purpose could become a broader source of monitoring or discrimination.
 
-## Public health opportunities and governance
+## Can a public service reuse the records?
 
-Population testing could support health screening alongside ancestry analysis. Possible benefits include information about disease risk, medication response, carrier status and inherited conditions.
-
-Those opportunities do not remove the need for rules about how medical findings are handled or whether ancestry data are reused. The capabilities are described in **Genetic ancestry inference: capabilities and limitations**.
+An office that decides school membership has no general reason to screen relatives for health conditions. Separate the services, funding and consent. A person declining another use must receive the same decision on the same evidence. Where the original collection itself is unnecessary, the possibility of another use makes the intrusion harder to justify.
 
 ## Commercial collaboration
 
@@ -97,19 +78,11 @@ Genetic information can disclose relationships or characteristics involving rela
 
 ## Changing results
 
-Reference-panel updates can alter ancestry estimates. This creates questions about:
-
-* Whether historical data are retained.
-* Whether people are retested.
-* How credentials are updated.
-* Who can see previous results.
-* How changed outcomes are challenged.
-
-Stable administrative procedures are important because evidence changes may otherwise produce uncertainty about legal status.
+If a new reference panel changes an estimate, explain what changed and offer review to people affected. A revision can expose an earlier mistake. It cannot establish misconduct by the applicant or provide a fresh ground for stripping a person of status. Give the person a way to correct any downstream record without disclosing the family history again.
 
 ## Independent review
 
-Appeals and oversight should cover not only membership outcomes but also errors or misuse within the data system. The broader verification process requires transparency, reviewability and public confidence. People should have a way to challenge incorrect records, disputed results and administrative mistakes.
+Give an independent reviewer access to the decision history and power to stop further disclosure, correct records and order appropriate redress. Notify affected families of a breach and identify who received the information. A relative who never applied may need a route to complain as well.
 
 ## Privacy as part of feasibility
 

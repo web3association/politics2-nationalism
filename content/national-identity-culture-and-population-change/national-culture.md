@@ -18,10 +18,10 @@ These are underlying ideas that shape how people think and behave:
 * Religious traditions.
 * Ideas about right and wrong.
 * Views on individualism and collectivism.
-* Attitudes toward authority, fairness and justice.
-* Attitudes toward freedom, equality, duty and responsibility.
-* Attitudes toward time, change and tradition.
-* Attitudes toward risk, success, competition and meritocracy.
+* Attitudes towards authority, fairness and justice.
+* Attitudes towards freedom, equality, duty and responsibility.
+* Attitudes towards time, change and tradition.
+* Attitudes towards risk, success, competition and meritocracy.
 
 ## Identity and collective meaning
 
@@ -205,3 +205,9 @@ National culture is rarely uniform. Differences may exist between:
 * Generations.
 * Urban and rural communities.
 * Social classes.
+
+## Whose account of the culture counts?
+
+Suppose a fishing community proposes a regional festival. A museum wants the oldest documented songs. Working crews prefer a newer bilingual repertoire. People whose families left the port remember a third version. Each can document a connection. Choosing one for a state ceremony need not decide which the others can teach.
+
+Give each account a place in the archive, record who selected the public programme and make funding decisions open to challenge. Ask children which versions they still use. [Cultural continuity](cultural-continuity-transmission-and-change.md) can coexist with disagreement over which practices to carry forward.

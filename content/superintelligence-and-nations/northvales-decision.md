@@ -19,6 +19,10 @@ At a common budget, suppose a translation-led programme reaches 100 newcomers an
 
 The ranking reverses without a change in forecasts. Keep equal weights but reduce expected tutor retention to 40 and the translation-led option wins 130 to 120. Residents can reject both scoring rules. Essential access must hold under either.
 
+The tutor-led programme retains 30 more learners but reaches 20 fewer newcomers. At one point for each retained learner, the programmes tie when each newcomer reached is worth 1.5 points. Both score 180. Above that weight translation leads. Below it tutoring leads. This calculation assumes residents are willing to add the two benefits even where one person receives both.
+
+A third choice is to protect a minimum level of access first. If at least 90 newcomers must be reached through the programme, the current tutoring proposal falls short. Ask what it would cost to reach another ten and whether that would reduce the time tutors can spend with each learner. Check [volunteers' costs](comparing-communities.md) as well as the public budget.
+
 ## A reversible choice
 
 Let both districts invite learners, non-participants and speakers of smaller dialects to propose a voluntary teaching programme. Keep accessible translation throughout. Review after two terms, publish costs and minority objections, and follow home language use over a longer period. If teaching displaces essential access, pause expansion and restore the earlier service.

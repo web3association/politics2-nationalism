@@ -1,18 +1,10 @@
 ---
-description: >-
-  How to recognise outward and inward oppression, and how dissent and minorities
-  can be protected within communities.
+description: "How to distinguish a political defeat from oppression and protect minorities and dissenters inside self-governing communities."
 ---
 
 # Oppression, internal dissent and minority protection
 
-Oppression concerns the unjust or cruel use of authority and power. Different definitions emphasise unfair treatment, restricted freedom or the denial of opportunities. Examples include:
-
-* "The exercise of authority or power in a burdensome, cruel, or unjust manner."—[Dictionary.com](https://www.dictionary.com)
-* "Unjust or cruel exercise of authority or power."—[**Merriam-Webster**](https://www.merriam-webster.com/dictionary/oppression)
-* "A situation in which people are governed in an unfair and cruel way and prevented from having opportunities and freedom."—[**Cambridge Dictionary**](https://dictionary.cambridge.org/dictionary/english-portuguese/oppression)
-* "Oppression is the cruel or unfair treatment of a group of people."—[**Collins Dictionary**](https://www.collinsdictionary.com/dictionary/english/oppression)
-* "Cruel and unfair treatment of people, especially by not giving them the same freedom, rights, etc. as other people."—[**Oxford Learner's Dictionaries**](https://www.oxfordlearnersdictionaries.com/definition/english/oppression)
+A community can resist domination by another government and still deny its own members the freedom to disagree. Ask who can use power unjustly, who is subject to it and whether the people affected have a realistic means of defence.
 
 ## Outward oppression
 
@@ -34,13 +26,11 @@ For example, a majority may support large-scale immigration and expansive natura
 
 The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life. The same would be true if an ancestral or blood-and-soil majority left people who prefer civic or liberal arrangements with no such mechanism.
 
-## Why inward oppression may be difficult to recognise
+## When does a defeat become exclusion?
 
-Policies may be justified through universal principles such as equal human worth or economic arguments about migration. Those arguments do not necessarily resolve questions about membership, territorial attachment, demographic continuity or the distribution of political authority. Where liberalism is treated as the neutral baseline, imposing it may not be recognised as imposing a preference at all.
+Losing successive votes can reflect a durable disagreement. Ask whether the minority may organise, elect representatives, run its own institutions and trigger a review of the settlement. An authority that closes opposition schools, prevents a rival from standing or can revoke a region's powers whenever it objects to a decision has done more than win an argument.
 
-The burdens may also be uneven. Some historical populations retain substantially homogeneous homelands, while others experience rapid demographic change without clear or sustained consent.
-
-Persistent denial of meaningful control over settlement, cultural continuity and constitutional identity can be understood as national dispossession. Where a historical population has no practical means of implementing its collective preferences, this can be described as inward oppression.
+A community with guaranteed powers can itself oppress dissenters. A person who leaves a religious association may still rely on it for housing or schooling. Test whether that person can complain, obtain another place and remain in the town without declaring allegiance to a leader.
 
 ## Advocating different political arrangements
 
@@ -89,3 +79,9 @@ A national majority's support for one political model does not automatically jus
 Communities may disagree over resources, jurisdiction, national obligations and the limits of autonomy. Preferences can also change, requiring arrangements to be reviewed or renegotiated.
 
 The objective is to accommodate a plurality of preferences, so that nobody needs to be oppressed by someone else's, without giving either national or local majorities unchecked power over dissenters.
+
+## Where can someone turn?
+
+Suppose a village council excludes a critic's children from the only bus to school. Publish the criteria, keep the children travelling while the facts are checked and give a reviewer outside the council power to restore access. Protect witnesses and hear the complaint in a language the family understands. If the rule itself excludes dissenters, let other families challenge it together.
+
+Where no reviewer can order a remedy, make that limit public. A neighbouring authority might offer temporary transport while a court considers a claim. Lasting control over admission may need to move to a body answerable to every family served. Compare [ways to divide authority](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md) before withdrawing the community's other powers.

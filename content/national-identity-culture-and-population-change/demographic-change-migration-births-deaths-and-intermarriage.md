@@ -1,108 +1,38 @@
 ---
-description: >-
-  How immigration, emigration, births, deaths and intermarriage change a
-  nation's population, and why that change is hard to control.
+description: "How to distinguish changes in the resident population from changes in national membership and political influence."
 ---
 
 # Demographic change: migration, births, deaths and intermarriage
 
-Each nation-state may contain one or multiple ancestral groups. It may also include people from the same ancestral group who came from different countries and have different cultures.
+A population count changes through births, deaths, arrivals and departures. A count of members can also change because people gain or lose recognition, because the definition changes or because families describe themselves differently. Confusing the two counts makes it hard to tell what a policy achieved.
 
-Changes in the population's ancestral and cultural composition can affect how society is governed.
+## Follow a year in one district
 
-Understanding demographic change is important when considering how a nation's population, politics and culture may evolve following decisions about migration, citizenship and voting power.
+Suppose Northvale's port district starts with 10,000 residents. During the year 120 children are born, 90 residents die, 500 people move in and 450 leave. There are 10,080 residents at the end. Natural change accounts for 30 and net migration for 50. The 950 moves may affect schools and housing much more than the net figure suggests, especially if families arrive while students leave.
 
-Four main factors influence demographic change: immigration, emigration, reproduction and death.
+A work permit renewed five times can still refer to one person. A cross-border commuter can use services without becoming a resident. Set the date, area and definition of residence before comparing two places. Reconcile permits with actual arrivals and departures. State how uncertain returns, students and seasonal work are treated.
 
-## Immigration
+## Births, deaths and time
 
-Immigration occurs when people move into a country. A nation decides whom it wants to invite, and that decision directly affects its demographic composition. This is the easiest form of demographic change to control. A nation can decide to stop allowing further immigrants at any point and can change which countries it accepts immigration from.
+Two districts with the same average number of children per parent can have very different numbers of births. One may have twice as many residents starting families. The ages at which people have children affect how quickly a new generation reaches adulthood. [Population momentum](https://population.un.org/wpp/assets/Files/PopFacts_2017-4_Population-Momentum.pdf) explains why a young population can grow for some time even if each generation has fewer children. A fixed fertility assumption cannot establish a group's future size.
 
-## Emigration
+Compare deaths within age bands before attributing a higher overall death rate to conditions in one district. Examine occupation, conflict, housing and access to care. A family leaving because a maternity unit closed can change later births recorded locally. A change in access to care can therefore affect both migration and the numbers recorded at each age.
 
-Emigration occurs when people move out of a country. People can emigrate where other countries offer visas for which they qualify. A nation cannot easily force another country not to accept its people. Emigration is difficult to control because preventing people from moving elsewhere would be excessively authoritarian.
+## Emigration and return
 
-Problems caused by immigration could influence people's desire to emigrate. If incoming migrants commit crimes or exhibit behaviours the ancestral population dislikes, some members of that population may decide to leave.
+A people can lose its presence in its homeland even with no inward migration. Young adults might leave for training, affordable homes, safety or work and find it hard to return. Ask those who leave as well as those who stay. A change in public spending, safety or community relations is one possible explanation. Check the timing and compare places exposed to the same economic shock.
 
-Welfare usage can also be a factor. If incoming migrants rely more heavily on state welfare, higher taxes may be needed to pay for those costs. Some members of the ancestral population may then move to countries with lower tax rates.
+If departures matter more than arrivals, reducing new admissions may make little difference. Housing, opportunities to use the language at work and recognition of qualifications on return could matter more. A return programme can also raise housing costs for those who stayed. Count both effects.
 
-Even small amounts of immigration from certain groups could therefore contribute to the emigration of people who no longer want to remain.
+## Intermarriage and classification
 
-## Reproduction
+A child of two peoples may be accepted by both. Under a rule requiring every ancestor to belong, the same child might qualify for neither. A change of rule could therefore look like rapid demographic change even if nobody moved. Report overlaps and check how families themselves identify. Do not force people into exclusive categories to make a forecast add up. [Northvale's two counts](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md) illustrate the arithmetic.
 
-Two key variables affecting population growth are:
+## When does the electorate change?
 
-* The number of children each family has.
-* The average age of mothers when they conceive.
+A rise in residents can leave a citizen electorate unchanged. A change to naturalisation law can enlarge it without migration. Even if the composition of the roll changes, turnout, views and alliances can also change. A forecast of a new majority has to specify all those steps. Ancestry alone cannot tell us how any individual will vote.
 
-A higher number of children and a lower average maternal age can produce faster population growth. Even small differences in reproduction rates between distinct groups will eventually change their relative demographic shares.
-
-All groups may be having more or fewer children than required to reach replacement level. Exceeding replacement level means the overall population grows. However, differences in reproduction rates between groups determine how the composition of that population changes.
-
-## Death
-
-When someone dies, they are no longer part of the population's demographics. Average age at death and causes of death may differ between groups.
-
-Genetic factors can play a role through predispositions to diseases and different health risks.
-
-Cultural decisions can also influence lifestyle, including diet or the adoption of cousin marriage, which can result in inbred offspring.
-
-Behaviour, occupation and sleeping patterns are further examples of environmental and personal factors that may affect when someone dies.
-
-Other factors include involvement in dangerous crime or military operations during war. Internal conflict can cause deaths among particular groups and may also contribute to their emigration.
-
-A nation could provide additional support and public services to groups experiencing preventable deaths. It could also try to discourage behaviours that harm health.
-
-If sanitation, vaccination, healthcare access, medical screening and other health policies are already reasonable, however, the state has limited ability to influence mortality easily. Individuals make daily decisions that can affect whether they die sooner or later.
-
-## Intermarriage
-
-Another reproductive factor is whether people have children with members of their own ancestral group or other groups. Choices about whom to reproduce with change the ancestral demographics of the nation.
-
-A nation could try to protect a particular ancestral group through targeted incentives supporting its families. Beyond such incentives, however, it has little control over reproduction because those decisions are personal. Each couple decides whether and when to have children, how many to have and with whom.
-
-## The difficulty of controlling demographic change
-
-Immigration, emigration, reproduction and death all influence demographic change. Immigration is the only one of these factors that is easy to control. A nation can stop further immigration at any point.
-
-Emigration cannot easily be controlled because individuals have freedom to move if other countries will accept them.
-
-Reproduction can be influenced to some extent through incentives, but there is limited reason to place confidence in those incentives as a reliable means of substantially changing demographics.
-
-Mortality is also difficult to influence because genetics and personal choices affect when people die.
-
-These realities around demographics increase the importance of understanding group differences before making migration decisions.
-
-Demographics may change rapidly because of immigration policy, reproduction and emigration together.
-
-A nation accepting a moderate or large number of migrants needs to understand and accept the possibility that their group differences could become dominant if those migrants receive a path to permanent settlement.
-
-Over the long term, migration decisions could contribute to ancestral replacement, changing religious preferences or different social norms and behaviours becoming the dominant reality.
-
-## Citizenship and voting power
-
-The difficulty of controlling demographic change makes decisions about citizenship and voting power particularly important.
-
-If migrants receive these rights, reversing earlier decisions through the same political system becomes more difficult.
-
-It is not compelling to assume that migrants who receive citizenship would support policies that could result in their deportation. They have an incentive to protect their interests, including remaining in the country even if the ancestral population no longer wants them there.
-
-Demographic change can also produce feedback loops:
-
-* Migrant communities may develop networks that encourage further migration.
-* Native emigration may accelerate local demographic change.
-* Political changes may alter future immigration rules.
-* Fertility rates may converge or diverge across generations according to integration, education, religion and economic conditions.
-
-Ancestral populations do not need to give migrants citizenship. If they do, future conflict may arise over whether and how citizenship could be revoked if the ancestral population changes its preferences.
-
-Problems associated with group differences may not be apparent when small numbers of migrants first arrive. As demographics change, those differences may become more visible and prominent.
-
-This can create conditions for disputes and conflict if the ancestral population does not accept those differences at scale.
-
-The ancestral population may then need to reclaim its self-determination to better guarantee its continuity as a distinct group.
-
-A nation that wants more control over its future therefore benefits from understanding group differences before deciding whom to admit and who can become a citizen.
+To assess risks to self-government, compare a stable electorate losing its powers with a changing electorate bound by [an agreement that protects them](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md). If the goal is to remain a numerous people in the homeland, track departures and returns separately. If the goal is a continuing political majority, explain why that power is wanted and who would be excluded.
 
 ## Changing demand for paid work
 

@@ -1,210 +1,61 @@
 ---
-description: >-
-  The assumptions, sources of error and review processes behind any proposed
-  system for verifying ancestry.
+description: "How to check a claim of descent, count errors and provide a remedy before a disputed decision takes effect."
 ---
 
 # Proposed ancestry verification: assumptions, errors and review
 
-Once membership boundaries have been defined, a verification process would be needed to apply them. The proposed process would determine whether an individual has sufficient ancestral ties for:
-
-* Citizenship.
-* Political membership.
-* Eligibility for particular decisions.
-* Another legal status.
-
-It could be used during a transition from civic to ancestral membership and for later applications.
+A historical people wants to know who can elect the trustees of its school. One proposal would check descent from a person living in the region in 1920. Another would use a minimum proportion of ancestry estimated by a laboratory. Test both against the decision the trustees need to make. A highly accurate answer to the wrong question can still exclude the right person.
 
 ## Boundaries come before verification
 
-Verification applies a rule; it does not decide what the rule should be. The system must first establish:
+Ask the people concerned how they recognise membership, what authority the trustees will hold and who can challenge their rules. Include members who live elsewhere, mixed families, adoptees, displaced families and people the current leadership disputes. A body that also governs non-members needs a separate account of its [public authority](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md).
 
-* Which historical population is being protected.
-* What ancestral connection is required.
-* Whether citizenship and political rights use different thresholds.
-* What happens in uncertain cases.
+Publish the rule and the reasons for the date. Decide whether presence, legal parenthood, a biological connection, community recognition or a combination matters. A family missing from a register can dispute an entry. A family expelled in 1919 may have to [challenge the rule itself](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md). Give both a hearing.
 
-Those decisions are addressed in **Descent-based membership: boundaries and contested cases**.
+## Which evidence would settle the case?
 
-## Evidence sources
+1. **Start with what is already known.** A parent may already appear on an accepted register. A birth or adoption record might establish the link that the rule requires. Avoid collecting a whole family tree where one entry suffices.
+2. **Check missing and conflicting records.** Accept alternative spellings, school or household records and oral testimony. Establish which sources are independent. Help applicants obtain material held elsewhere. Record why an account was accepted or rejected.
+3. **Keep different relationships separate.** Where a specified biological relationship genuinely matters and relatives volunteer evidence, explain the [limits of kinship analysis](genetic-ancestry-inference-capabilities-and-limitations/genetic-analysis-approaches.md) and offer alternatives. Declining a test cannot establish the absence of a relationship. A legal or adopted relationship may itself satisfy the rule.
+4. **Decide only the question authorised.** Give reasons, record remaining uncertainty and tell the applicant how to appeal. A decision about trustees cannot determine citizenship, ordinary voting rights, a home or a child's nationality.
 
-A proposed system could use two broad forms of evidence. Documentary evidence can establish lineage, residence, family continuity and legal status. Genetic evidence can estimate biological ancestry and compare an individual with reference populations. Both could be used together.
+## Would a population panel resolve the dispute?
 
-Which evidence leads depends on the membership rule. Rooted ancestry asks whether a person descends from someone resident on a fixed date, which birth, census and residence records can usually show, so most people could be verified from records alone. Genetic evidence would mainly be needed for bloodline thresholds, such as a stricter rule for national voting or local and regional membership, and where records are missing or disputed. The genetic methods below apply to those cases.
+Consider the strongest version of the proposal. Researchers select volunteers with extensive [documentary records](documentary-genealogy-and-historical-records.md), include several regions, check for overrepresented families and compare the findings with independent samples, including nearby populations. They report uncertainty, disagreements and the effect of updating the panel. A commercial panel may be easier to obtain but its sampling and terms of reuse may serve a different purpose.
 
-## Defining the reference population
+Even a representative sample would compare inherited material. It could not show which side of a border an ancestor lived on in 1920. A 50% estimate of similarity to one source is a different quantity from two qualifying grandparents out of four. If the proposed rule really requires documented descent, expanding the panel or collecting more DNA cannot fix that mismatch. See [how estimates change](genetic-ancestry-inference-capabilities-and-limitations/README.md).
 
-Before constructing a genetic panel, the state would need to define the historical population forming the basis of membership. This would involve historical, legal, demographic and genealogical evidence. The definition cannot be produced by genetic analysis alone. If too narrow, it may exclude legitimate historical members. If too broad, it may weaken the intended membership boundary.
+A panel made entirely from families accepted by the current leadership may also reproduce disputed exclusions. Checking it against the same list would reward agreement with those decisions. Validate against independent evidence of the relationship in question, publish mistakes across different kinds of records and acknowledge cases where no reliable comparison is possible. For the school, use the existing register, corroborating evidence and a hearing. The case for mass genetic collection has not been made.
 
-## Constructing the reference panel
+## False refusals and mistaken admissions
 
-A reference panel is a selected dataset of DNA samples used as the comparison standard. Its quality affects every later result. The proposed panel would draw on individuals whose ancestry is supported by several forms of evidence, including:
+Suppose an independent review of 10,000 applications establishes that 8,000 meet an agreed rule and 2,000 do not. Assume the first assessment wrongly refuses 2% of those eligible and wrongly accepts 1% of those ineligible.
 
-* Official records.
-* Family trees.
-* Long-term regional rootedness.
-* Local population history.
-* Genetic lineage testing.
+| Independent finding | Accepted initially | Refused initially |
+| --- | --- | --- |
+| 8,000 eligible | 7,840 | 160 |
+| 2,000 ineligible | 20 | 1,980 |
 
-The objective is to avoid reliance on random or poorly documented samples.
+The initial assessment gets 98.2% right and still excludes 160 eligible people. If the 160 refusals all concern 800 eligible applicants from a displaced community, one in five of that community's eligible applicants is refused. Publish both rates. A different mix of applications changes the totals even if both error rates stay the same.
 
-## High-resolution reference data
+These figures are illustrative. In practice, checking only appealed cases misses people who could not afford to complain and mistaken admissions nobody noticed. Audit a sample of both decisions and report cases still unresolved separately. If reviewers disagree about what the rule means, refer the dispute over the rule to the competent body.
 
-Whole-genome sequencing may be particularly useful for building the panel because it provides detailed genetic information. Other methods could add supporting evidence:
+## Can an appeal finish in time?
 
-* Y-chromosome testing for direct paternal lines.
-* Mitochondrial testing for direct maternal lines.
-* STR testing for close kinship.
-* Genome-wide analysis for broader ancestry.
+Suppose 300 people request a hearing and reviewers can hear 15 cases per working day. Clearing the list takes 20 working days before any time for notice, translation or correction. An election in ten working days leaves at least 150 cases unheard at that rate.
 
-These methods would not independently define the population but could support the combined assessment.
+Publish a timetable before opening applications. Give an independent body authority to order corrections, appoint more reviewers or postpone the affected decision where necessary. Let the applicant see the evidence and respond privately. Correct connected records, issue replacement proof and notify those who relied on the mistake. A late apology cannot restore a lost chance to stand.
 
-## Understanding internal population structure
-
-After collecting suitable samples, modelling could investigate:
-
-* Regional subgroups.
-* Historical mixture.
-* Founder effects.
-* Relationships with neighbouring populations.
-* Shared ancestry within the historical population.
-
-Family trees connected to DNA matches could help triangulate ancestors and compare genetic patterns with documented lineage.
-
-## Existing commercial panels
-
-The state could create its own reference panel or collaborate with existing ancestry services. Building from scratch introduces costs and requires substantial data collection. Collaboration may reduce some duplication but raises questions about:
-
-* Access to proprietary datasets.
-* Privacy.
-* Consent.
-* Contractual restrictions.
-* Permitted secondary uses.
-
-## External comparison data
-
-A panel representing the national population may not be sufficient by itself. Comparisons with other populations can be necessary to distinguish overlapping or closely related ancestry. This may require reference data from other regions or countries. The quality of those external panels can affect confidence in the result.
-
-## Reviewing the reference panel
-
-A panel should not be treated as permanently complete. New evidence may reveal that it inadequately represents particular regions, families, classes or historical subgroups. Revision may therefore be necessary. However, panel changes can alter previous results. The system would need rules concerning:
-
-* Retesting.
-* Credential updates.
-* Existing status.
-* Grandfathering.
-* Appeals.
-
-Without such rules, changes in evidence could make citizenship or political participation unstable.
-
-## Routine individual testing
-
-Once the panel exists, people who need a bloodline result could be compared with it. Autosomal SNP genotyping is the most scalable routine method because it is cheaper and easier to apply broadly than whole-genome sequencing. Higher-resolution testing could be reserved for reference-panel construction, research or difficult cases.
-
-## Clear and uncertain results
-
-An estimate should not be treated as perfectly exact. Results depend on the panel, analytical methods and similarity between populations. A process will need to distinguish between clear inclusion, clear exclusion and borderline or uncertain cases. Uncertain cases would require further review rather than an immediate definitive outcome.
-
-## False positives and false negatives
-
-A false positive occurs where someone is recognised as qualifying when they should not. A false negative occurs where someone with genuine qualifying ties is rejected. Both are risks. Reducing them requires:
-
-* Better reference data.
-* Documentary support.
-* Retesting.
-* Clear standards.
-* Independent review.
-
-## Possible administrative outcomes
-
-The process could produce:
-
-* Verification for citizenship and political membership.
-* Verification for citizenship only.
-* Failure to meet a required threshold.
-* An unresolved result requiring additional evidence.
-
-A person meeting the citizenship standard would obtain or retain citizenship. A person meeting a higher political threshold could receive national voting rights, office eligibility or authority to participate in specified decisions.
-
-## Exclusion does not establish another nationality
-
-Failure to qualify for one historical population does not prove that another country will admit or recognise the person. A genetic connection is not automatically a legal citizenship entitlement.
-
-Where external ancestry is identified, diplomatic coordination may be needed to determine whether another state actually recognises a citizenship claim. If no clear comparison is available, the case should remain unresolved rather than be treated as evidence that the person belongs nowhere.
-
-## Status during review
-
-The proposed approach is to retain legal status until a secure alternative exists. Possible arrangements identified include:
-
-* Transitional citizenship.
-* Permanent residence.
-* Protected non-political citizenship.
-* Another legal category.
-
-The central intention is to avoid statelessness while evidence or alternative arrangements are considered. The wider citizenship implications are discussed in **Existing citizenship, denaturalisation and security of residence**.
-
-## Appeals
-
-Disputes may concern:
-
-* Exclusion from citizenship.
-* Exclusion from political participation.
-* Borderline estimates.
-* Documentary errors.
-* Test quality.
-* Reference-panel coverage.
-* Interpretation of the boundary.
-
-A dedicated appeal process would therefore be required.
-
-## Evidence during an appeal
-
-Individuals could be able to:
-
-* Submit additional records.
-* Provide family-tree evidence.
-* Request retesting.
-* Obtain higher-resolution testing.
-* Receive independent review.
-
-The reviewing body could correct administrative mistakes or identify weaknesses in the reference panel. Where new evidence shows systematic underrepresentation, it could recommend panel revision.
-
-## Protection while an appeal is unresolved
-
-People should retain existing or temporary protected status during review. This prevents errors, uncertainty or administrative delays from immediately removing rights. The same principle applies where a result changes because of an updated panel.
-
-## Credentials and updated results
-
-A verified person might receive a credential recording the result. If the reference panel changes, the credential may no longer reflect the current estimate. There could be a need for arrangements that allow credentials to be updated or revoked when the results change. Some individuals might need to resubmit markers or undergo another assessment. This creates an additional reason for clear rules about the relationship between a technical result and established legal status.
+Protect [existing status](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) throughout. A new applicant whose evidence remains disputed needs a written interim decision and a date for review. A failed application establishes no entitlement in another country. A changed estimate or expired [credential](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md) cannot by itself cancel an existing right.
 
 ## Illustrative costs
 
-A rough population-testing cost might be around $10 to $40 per person. For a population of ten million, testing everyone would amount to approximately $100 million to $400 million. Under rooted ancestry, testing could be limited to people whose records are incomplete or who seek a bloodline-based status, so the total would be lower. The wider cost would also depend on:
+Assume a laboratory charge of $10 to $40 per person solely to test the arithmetic. For ten million people that would be $100 million to $400 million. These are hypothetical prices. Testing 1% of that population at the same unit charge would cost $1 million to $4 million, but people with missing records may also be the people for whom the method is least informative.
 
-* Testing methods.
-* Population size.
-* Quality of existing records.
-* Dispute rates.
-* Reference-panel development.
-* Administration.
+Add records, outreach, consent, interpretation, staff, independent checks, hearings, storage, deletion and compensation for errors. Include applicants' time. Compare the whole cost with documentary review and with a rule that does not need the disputed evidence. [Privacy risks](sensitive-data-consent-and-privacy.md) can rule out a proposal even when its cash cost falls.
 
-Whole-genome sequencing is more expensive and is therefore proposed mainly for panel construction, research-grade analysis and difficult appeals.
+## What would justify proceeding?
 
-## Staged implementation
+Try the proposed procedure on agreed examples with no effect on rights. Include cases that defeat it. Stop if the evidence cannot establish the relationship, an affected group has no practical way to prove a claim or review cannot deliver a remedy in time. Publish the results and revise the rule or abandon the procedure.
 
-Testing the entire population immediately would be less realistic than a phased process. The proposed sequence is to:
-
-1. Define the reference population.
-2. Build the reference panel.
-3. Test a smaller sample.
-4. Resolve administrative problems.
-5. Establish appeals and oversight.
-6. Expand the process.
-
-The intention is to reduce large-scale error and allow the system to improve before broader use.
-
-## Verification and political legitimacy
-
-A technically functioning system does not eliminate disputes about the membership rule itself. People may challenge both the quality of the evidence and the legitimacy of using ancestry to determine rights. The constitutional and democratic issues are therefore separate from the laboratory and administrative process. They are addressed in **Constitutional change, consent and democratic legitimacy**.
-
-Give applicants the evidence, method and version behind a result. Offer independent review and alternative records. A later change in [the reference sample](../superintelligence-and-nations/evidence-of-ancestry.md) should reopen a disputed finding without jeopardising existing citizenship.
+Passing an administrative trial leaves [constitutional consent](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md) open. A people may choose a different way to recognise members. No test result can establish that a state should withhold a citizen's ordinary vote.

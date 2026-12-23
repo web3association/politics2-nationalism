@@ -1,150 +1,43 @@
 ---
-description: >-
-  How assimilation, integration and multiculturalism differ, and the assumptions
-  each makes about newcomers and the existing culture.
+description: "What shared participation requires, why language learning differs and how to test explanations for a gap."
 ---
 
 # Assimilation, integration and multiculturalism
 
-Countries take different approaches to how people from different backgrounds should live together. Some have been experimenting with becoming more multicultural. Others have preferred to remain more monocultural and homogeneous.
+A newcomer can learn the language, follow the law and help run a school while keeping a different faith. A neighbour who shares the historical population's ancestry might reject all three expectations. Decide which practices matter and why before judging whether someone has joined a culture.
 
-These approaches involve different expectations about whether newcomers should adopt the existing culture or retain a distinct cultural identity.
+## Three expectations
 
-## Monocultural and multicultural societies
+* **Assimilation** asks newcomers to adopt the prevailing culture. At its most demanding it asks them to give up much of their earlier way of life. A community may value a shared tradition enough to ask prospective members to learn it.
+* **Integration** asks people to participate in common institutions. Employers or schools may adapt as well. Families can keep separate traditions while accepting common duties.
+* **Multiculturalism** recognises several cultures in the same political community. It can mean private freedom to associate or public support for institutions, languages and representation. The second involves choices about funding and who represents whom.
 
-A monocultural society is one in which everyone adopts the same culture. A multicultural society contains multiple distinct cultural groups, each with its own culture.
+A society can maintain one working language in its courts, provide interpretation to secure a fair hearing and support schools in several languages. No single label resolves all three choices. Protecting a common language may need teaching. Preventing coercion within a family calls for protection of the person at risk regardless of background.
 
-There is nothing morally or ethically wrong with either approach. Both are viable ways to structure a society, and different groups may prefer one or the other.
+## What can differences in language learning tell us?
 
-People with different heritages and cultures may live together in peace and harmony. However, a monocultural society with a well-established dominant heritage and culture is also welcome to continue as it is. A monocultural nation-state does not need to invite anyone else into its society if it does not want to.
+Two families arrive in Northvale. By the end of the year, one uses the local language at work and speaks a different language at home. The other wants to use the local language at home too, but the only evening class starts before the parents finish work. Which family has struggled to learn? The answer depends on what each family has tried and had the opportunity to do.
 
-## Assimilation
+People differ in how readily they learn particular skills. Inherited differences may contribute to some of that variation. A [UK twin study](https://kclpure.kcl.ac.uk/portal/files/41169542/Rimfeld_Dale_Plomin_2015_Transl_Psychiatry.pdf#page=2) estimated that genetic and environmental factors both contributed to differences in foreign-language GCSE marks. Some of the estimated genetic influence overlapped with that on intelligence test scores. The pupils were native English speakers learning at school. The authors caution against generalising their results to learning outside the classroom.
 
-Assimilation occurs when migrants adopt the dominant culture, language, norms, values and behaviours of the host society to such an extent that their original cultural distinctiveness largely disappears.
+Could inherited differences account for part of an observed gap between groups? That is a separate hypothesis. [Knowing how much variation within each group is heritable](https://pubmed.ncbi.nlm.nih.gov/38470926/) cannot tell us how much of a difference between their averages has a genetic cause. Nor would an average tell us what an individual could learn. These studies give us no basis for concluding that a people is unable to adopt another culture.
 
-It is a one-way process: the immigrant group changes to fit the existing society. The responsibility to change lies almost entirely with the immigrant.
+Suppose Northvale adds a late class. Does attendance rise among shift workers? Does their spoken language improve? A [study of refugees in Denmark](https://publications.iadb.org/publications/english/document/Access-to-Language-Training-and-the-Local-Integration-of-Refugees.pdf) used differences in travel time to classes to investigate access. The researchers estimated that easier access increased attendance and additional instruction improved proficiency. Northvale would need to check whether travel or working hours were obstacles there too.
 
-Full assimilation is possible only on a cultural basis. Ancestry and genetics are fixed differences between groups and cannot be changed.
+If a gap persists, investigate prior schooling, age at arrival, the languages people already speak, time to practise and how the assessment works. A gap left unexplained is still unexplained. A person can also speak a language fluently and choose to keep a different religion, vote to change a law or pass on two languages to their children. Each tells us something different about the future of a culture.
 
-Cultural differences can potentially be adopted by immigrant groups, so assimilation may resolve many group differences in certain cases.
+A [meta-analysis of 66 studies](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/construct-validity-of-language-aptitude/E24E25596AC2988FEB7A2A0553CD3909) found that language aptitude and intelligence overlap but are distinguishable. Different tests also predicted different aspects of learning. Even a good predictor of success on one classroom task would be a poor substitute for observing whether a resident can use a service or participate in an institution.
 
-## The difficulty of full assimilation
+## Can the pace of arrival matter?
 
-In practice, assimilation can be extremely difficult because of the number of differences migrants would need to abandon to adopt the host culture fully.
+Suppose a district has 80 places a year for beginners and 100 residents seeking them. If everyone needs one year and demand repeats, the waiting list grows by 20 a year. After three years 60 people are still waiting. Adding 20 places stops the increase. Another 20 for three years would clear the backlog under those assumptions. Compare the cost with slower discretionary recruitment and the loss of the services recruits could have provided.
 
-Expecting someone to give up their own identity entirely may be considered extreme and is unlikely to happen in many cases. It would be difficult to expect anyone to assimilate fully even after many years in another country.
+Large groups may find it easier to maintain a language of their own. They may also sustain bilingual teachers, newspapers and routes into the host society that smaller groups cannot. A handful of newcomers can remain isolated if housing, hours or discrimination prevent contact. Compare actual use, waiting times and contact across groups before treating the arrival rate as a universal limit. Family protection and asylum claims require their own assessment.
 
-People may abandon some practices without stripping themselves of their historical identity. For many, doing so would not be desirable.
+## What does each approach risk?
 
-## Assimilation and immigration levels
+A common public culture can reduce the work of translation and make shared expectations easier to learn. Enforcing it at home would put private life under official supervision. A society may prefer limited future settlement even when assimilation is feasible. That choice needs its own justification. If it creates a shortage of carers, compare training, [temporary recruitment](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) and [automation](../superintelligence-and-nations/automation-and-migration.md) at the same standard of care.
 
-Assimilation becomes more difficult as immigration increases. When many migrants arrive during a similar period, they can more easily find others who share their background. This makes it easier to maintain their own culture and norms, or adopt those of other immigrant communities, without experiencing the host culture as extensively.
+Multiple cultures can broaden opportunities to learn, recruit and maintain family ties. Separate institutions can also leave people with little contact or give leaders power to speak for dissenters. Examine [trust and segregation](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md), protect the ability to leave a group and keep access to common services independent of affiliation.
 
-If assimilation is to occur without changing the host culture, it will likely require relatively small annual inflows. This allows newcomers time and exposure to adopt the existing culture.
-
-Even then, intermixing could change the country's genetic composition, including physical traits. The host population would need to accept that certain differences could become more dominant.
-
-If it wants to remain homogeneous to protect its ancestral group's way of life, it may prefer to prevent immigration from groups that do not share its ancestral background.
-
-## Assumptions about the ability to assimilate
-
-If Northvale wants newcomers to learn its language, compare people who had a place in class with people still on the waiting list. Ask which lessons were accessible, how often learners used the language outside class and whether each person wanted the same level of fluency. Someone who uses both languages at home may have met the stated public goal while keeping a different family tradition.
-
-A difference in average attainment leaves ability, opportunity and preference entangled. Inferring that ancestry prevents a group learning a culture would require ruling out these alternatives. [A model trained on group differences](../superintelligence-and-nations/interpreting-group-differences.md) could predict the old gap accurately even if a better timetable would close it. Test the change with the people previously unable to attend.
-
-Adopting another way of life can also involve changing practices learned while growing up. Language proficiency tells us little about which other changes people would choose.
-
-## Integration
-
-Integration occurs when migrants participate fully in the host country's social, economic and political life without being forced to abandon their cultural identity. The aim is mutual respect rather than complete cultural uniformity.
-
-Integration is a two-way process of adaptation. The host society must be open to cultural differences, while immigrants must find ways to contribute and connect with the host population.
-
-Integration is possible and much easier to achieve than assimilation. However, it also means the host culture is likely to change as it adapts to immigrants who are not expected to abandon their cultural identities. Understanding the differences between groups therefore becomes particularly important.
-
-## Uncertainty about integration
-
-It is difficult to understand the full range of differences between two groups before they live together in the same country.
-
-Differences that were initially unproblematic may become increasingly disliked or problematic over time. Integration is therefore more risky and potentially problematic because it is difficult to predict how cultures will coexist or which differences will produce disputes.
-
-Changing demographics may eventually make the incoming groups' cultural differences dominant. Because demographics are difficult to influence and control, integration can introduce permanent cultural changes that later become the predominant way of life.
-
-The host population needs to understand that possibility before inviting large numbers of immigrants where integration is the only expectation.
-
-## Choosing between assimilation and integration
-
-If a host population wants to protect its culture from being changed by immigration, it realistically wants assimilation rather than integration.
-
-If it accepts some cultural change but does not want incoming cultures to become dominant, it needs to consider which immigrants receive citizenship and voting power.
-
-The host population may need to revoke visas and denaturalise non-ancestral citizens if demographic change becomes problematic for maintaining its culture.
-
-Integration is easier to achieve, but it increases the importance of understanding group differences and retaining the ability to reverse changes that are no longer accepted.
-
-Sometimes an informed decision will only become possible after living with other groups and experiencing those differences in everyday life.
-
-## Advantages of monocultural societies
-
-Monocultural societies can increase the likelihood of maintaining cohesion.
-
-Fewer differences in ways of life can mean fewer opportunities for conflict. There is less concern about other cultural differences becoming prominent and replacing existing norms.
-
-A monocultural society does not need to worry as much about its culture being replaced. This could still occur slowly through demographic change, but such a society can be more proactive in preventing it.
-
-A shrinking population should not mean that its culture diminishes or that its people will be replaced. Greater commonality can also speed up decision-making because there are fewer matters over which people disagree. Shared heritage and culture may produce greater alignment on certain topics.
-
-Monocultural societies can maintain traditions with less disruption. Cultural evolution will generally be slower, more natural and influenced by the long-established ancestral group.
-
-## Disadvantages of monocultural societies
-
-The main risks concern changes in the working-age population. If there are insufficient young and economically active people, supporting a growing elderly population may become more difficult.
-
-This does not need to be solved by giving citizenship to other groups. Labour gaps could instead be filled through temporary migrant visas.
-
-Emerging AI and automation capabilities provide another possibility. Demographic problems may have several long-term solutions that do not require diluting the national culture.
-
-Monocultural societies may also lack skills that could improve prosperity. Bringing in external talent can be faster than educating people domestically or developing alternatives. Temporary visas could help fill these gaps when necessary.
-
-## Advantages of multicultural societies
-
-Multicultural societies may fill skill gaps more quickly if they are open to external talent that brings its own traditions and preferences. This openness can improve adaptability to sudden economic or demographic changes.
-
-Such societies may also offer more languages, arts, cuisines and perspectives, which some communities prefer.
-
-## Disadvantages of multicultural societies
-
-Rapid demographic change can reduce cohesion and trust as people become less familiar with one another and with the preferences, morals and values of different groups.
-
-This can make public goods harder to fund where some groups exploit welfare more than others because of cultural differences.
-
-Groups may segregate into distinct community enclaves that reinforce their own cultures and create parallel societies.
-
-Language differences can make communication and cohesion more difficult.
-
-Laws and policies may become more complex because they need to account for different languages, values and preferences, as well as anti-discrimination enforcement.
-
-Housing and public-service capacity can also become concerns, especially where demographics change quickly.
-
-Religious differences and differences in values and belief systems may produce ongoing disruption and conflict.
-
-Multicultural societies also introduce the possibility that the native and ancestral population is replaced by populations introduced into the society. This could mean replacing its historical genetics, ancestry, heritage and culture.
-
-These characteristics are not equal and can differ substantially. The long-established ancestral population therefore needs to consider whether it accepts the possibility of its genetics, ancestry, heritage and culture being replaced over time.
-
-## Differences, preferences and the decision to accept migration
-
-Although assimilation may reduce some differences, others can persist. Even where assimilation is possible, the ancestral population does not have to accept migration.
-
-Similarly, the absence of substantial differences does not mean a group cannot reject another group's settlement in its country. A nation's population can decide whom it wants to live with.
-
-Considering group differences is useful because it helps a population assess how those differences may affect its future. The relevant questions include:
-
-* What happens if demographics change?
-* Which differences could become more prominent?
-* Would the ancestral population accept those differences becoming a primary part of everyday life?
-* Does it prefer assimilation, integration or no additional settlement?
-
-The existence of potential economic benefits does not remove these questions about identity, culture and collective preferences.
-
-Where [demand for workers changes](../superintelligence-and-nations/automation-and-migration.md), compare participation outside employment too. A family may use [translation and local classes](../superintelligence-and-nations/language-and-culture.md) for different purposes.
+A person may learn the shared language and then campaign against the policy that required it. Decide whether the test was intended to establish competence or agreement with today's government. Changing future rules through peaceful participation can itself demonstrate integration. A cultural disagreement supplies no independent ground to [withdraw a citizen's status](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).

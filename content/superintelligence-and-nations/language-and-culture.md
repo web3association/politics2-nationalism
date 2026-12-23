@@ -17,3 +17,9 @@ A paid school can guarantee a rota if families can afford fees. Council provisio
 Suppose three translation services depend on the same overseas model. When support for a dialect ends, which lessons, recordings and dictionaries can teachers still use? Secure permission to keep and transfer material, respect contributors who restrict reuse and rehearse a term with local copies and an alternative provider.
 
 A public programme can sustain a small language where commercial demand is weak. Give minority speakers a way to challenge standardisation and run alternatives. Compare costs with a voluntary scheme that pays tutors for preparation. Keep translation for essential access while testing what sustains [voluntary learning](northvales-decision.md). Where classes lose their purpose, let participants redirect funds without surrendering unrelated rights.
+
+## Can families keep a dialect alive?
+
+Choose a story with local speakers. Compare the translation with how grandparents tell it and let speakers correct pronunciations, mark different versions and withhold material they do not want copied. Ask whether children later use the expressions without a tutor. A larger archive records more material even if fewer people speak the dialect.
+
+[UNESCO's language vitality framework](https://ich.unesco.org/doc/src/00120-EN.pdf?v=1268152629#page=9) gives reasons to track several settings and generations. [Evidence on reported ability in Wales](../governance-cohesion-and-national-policy/language-education-heritage-and-cultural-policy.md) illustrates the limits of a single measure. Give a local body the means to carry on teaching if a supplier stops maintaining the dialect.
