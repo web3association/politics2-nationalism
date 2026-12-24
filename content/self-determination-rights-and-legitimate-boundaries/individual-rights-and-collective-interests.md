@@ -34,21 +34,11 @@ Social ontology concerns the relationship between individuals, communities and s
 
 These are broad orientations rather than exact descriptions of every policy a political system adopts.
 
-## Political membership: civic and ancestral approaches
+## Political membership
 
-Political membership concerns who belongs to the political community and receives citizenship, voting rights and representation rights. The distinction between civic and ancestral approaches concerns whether the nation is principally constituted through citizenship and shared political membership or through descent and heritage.
+A citizen of a state may also belong to a historical people with its own assembly. One relationship can give a person an equal say in the government of a country and the other a say in the future of that people.
 
-**Civic nationalism** defines the nation mainly through citizenship, institutions, laws and civic commitment. Anyone can belong regardless of ancestry if they subscribe to the state's values.
-
-It often emphasises equal individual citizenship, universal civic rights and non-ancestral belonging. Citizens can generally vote or become elected representatives, and government primarily represents all citizens.
-
-Its risks include becoming too abstract, underestimating culture and historical identity, failing to preserve them, and failing to generate deep solidarity.
-
-**Ancestral nationalism** defines the nation mainly through ancestry and heritage. The state has a responsibility to protect that particular group.
-
-It emphasises collective identity, preference for the historic national group and preservation of historical identity and culture. In some arrangements, only members of the national ancestral group can vote or become elected representatives. Government primarily represents that group, although other residents may receive similar rights in other areas.
-
-Its risks include exclusion of minorities and immigrants.
+[Civic membership](../three-models-of-national-membership/civic-nationalism.md) offers people of different backgrounds a way to share political authority. [Ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) can preserve a particular people's ability to choose its own representatives across generations. [Cultural membership](../three-models-of-national-membership/cultural-nationalism.md) asks what people learn and practise together. Disagreement arises when two institutions claim authority over the same people or property. [Mixed arrangements](../three-models-of-national-membership/mixed-models.md) need a way to resolve that dispute.
 
 ## Why political membership matters
 
@@ -88,7 +78,7 @@ Legal rights allocate claims, powers, protections and duties to individuals, col
 
 Laws are universal and impersonal, and everyone is equal before the law. Citizenship is often civic, based on political principles and residence.
 
-Without group protections, its risks include weakened cohesion, inherited majorities, traditional identities or minority cultural continuity.
+Without group protections, an existing majority can weaken minority institutions.
 
 **A predominantly collective-rights model** recognises rights belonging at least partly to groups, whether ancestral, cultural, linguistic or religious. The state protects collective interests in identity, self-determination, cultural practices, language, land or institutions.
 
@@ -110,7 +100,7 @@ They may impose constitutional limits on majority power, while allowing groups t
 
 However, they may overlook the need for special recognition of historical populations or minorities, including their language, culture and political voice.
 
-Group protection can depend on the majority's willingness to support and enforce it. If demographic change produces a new majority, that majority may not share the historical majority's attitudes toward protecting other groups.
+Group protection can depend on the majority's willingness to support and enforce it. If demographic change produces a new majority, that majority may not share the historical majority's attitudes towards protecting other groups.
 
 **Collective approaches** commonly provide recognised group status, cultural rights, reserved representation or power-sharing.
 
@@ -122,21 +112,9 @@ Collective guarantees can prevent minorities from being absorbed or dominated. I
 
 ## Social trust
 
-**Individual approaches** generate trust through rights, rules and institutional neutrality.
+A neighbour may lend money because both families have helped each other for years. The same neighbour may lend to a stranger because a court will enforce the contract. If the court favours one family, the two kinds of trust can move in opposite directions.
 
-People trust predictable institutions when laws apply equally, contracts are enforced and rights are protected.
-
-Trust can erode when inequality becomes excessive, institutions serve only the powerful, individualism weakens solidarity or fragmentation produces isolation.
-
-Low-trust or diverse societies may need strong universal rules to prevent free-riding and conflict. Individual systems can scale trust through institutions rather than blood or culture.
-
-**Collective approaches** generate trust through identity, belonging, common purpose and mutual obligation.
-
-Trust grows when people feel part of the same community and institutions visibly promote the common good.
-
-It can erode when dissenters or minorities are excluded, conformity is pressured or disputes about belonging weaken shared identity.
-
-More homogeneous or communitarian high-trust societies may sustain collective arrangements with less formal enforcement. Such systems can generate intense in-group trust while risking out-group suspicion.
+Ask whom people trust, to do what and whether people outside the circle of mutual help can count on fair treatment. Compare [evidence on trust in neighbours](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md) with people's experience of public institutions before attributing either to common ancestry.
 
 ## Exit and voice
 
@@ -237,3 +215,9 @@ They offer continuity and cohesion while accepting risks of exclusion, conformit
 ## Combining approaches
 
 Political membership is one of the most important parts of a political system because it determines who influences national governance and change. A collective membership system such as ancestral nationalism does not prevent the adoption of individual-leaning policies elsewhere. Individual principles may protect rights, dissent, exit and equality. Collective principles may protect the identity, culture and continuity of distinct groups. In practice, political systems commonly combine both.
+
+## Who can challenge a decision made in the group's name?
+
+Suppose an assembly has the right to appoint the trustees of a historical school. The trustees want to close a village class. A parent who belongs to the same people objects. Giving the national government an unrestricted veto would expose the school to the loss of autonomy that the guarantee was meant to prevent. Allowing trustees to dismiss the complaint as disloyalty would leave families without a remedy.
+
+Let members replace trustees through their representatives. Require reasons for closure, a hearing for every family affected and independent review of access to schooling. A reviewer who finds a breach can require a new decision and interim provision while leaving the choice of teaching language with the assembly. [Separate consent](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) protects a power. The people who exercise it still have to answer for what they do.

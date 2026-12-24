@@ -31,7 +31,7 @@ A group seeking a more concentrated community could pursue priority arrangements
 
 A voluntary agreement with an owner is different from a priority right imposed through public authority. The duration, geographical scope and effects on sellers should be clear.
 
-Publicly recognised arrangements also need safeguards against groups forming primarily to obtain preferential property access. Those assessment safeguards are addressed in **Applying self-determination: powers, procedures and safeguards**.
+Publicly recognised arrangements also need safeguards against groups forming primarily to obtain preferential property access. Those assessment safeguards are addressed in [Applying self-determination: powers, procedures and safeguards](applying-self-determination-powers-procedures-and-safeguards.md).
 
 ## Protected communities
 
@@ -55,7 +55,7 @@ A new settlement could have considerable practical independence while remaining 
 
 ## Ancestral communities
 
-People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change. They may choose stricter standards than a nation-state would, including blood-and-soil nationalism, where the people taking part want that.
+People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change. They may choose stricter standards for their own association than a nation-state would, such as [both descent and roots in the homeland](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify), where the people taking part want that. Those standards cannot decide who may live, work or vote nearby.
 
 Ordinary association may be possible within existing arrangements. Special protections involving property, occupancy or public powers may require legal reform.
 
@@ -81,4 +81,10 @@ Local organisation can be more practical than national transformation. It allows
 
 However, ownership and association do not automatically provide taxation, public-service or settlement powers. Where further authority is needed, the community would require a separate justification and recognition process.
 
-The framework for seeking those powers is set out in **Applying self-determination: powers, procedures and safeguards**.
+The framework for seeking those powers is set out in [Applying self-determination: powers, procedures and safeguards](applying-self-determination-powers-procedures-and-safeguards.md).
+
+## What if the association owns the only road?
+
+Suppose residents buy land together to keep a language in everyday use. Volunteers can run classes and members can choose the language of meetings immediately. They also buy the only road to a neighbouring village. Excluding non-members from it would give the association control of people who never joined.
+
+Secure access before the purchase, agree how users share maintenance and provide a route to settle disputes outside the association. Record what happens to homes and savings when a member leaves or dies. If obligations cannot be enforced by contract, the community may need [a public settlement](applying-self-determination-powers-procedures-and-safeguards.md) or a different site.

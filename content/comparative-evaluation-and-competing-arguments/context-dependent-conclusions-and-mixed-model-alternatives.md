@@ -1,159 +1,59 @@
 ---
-description: >-
-  When each form of nationalism is most suitable, and how mixed models can
-  combine elements of more than one.
+description: "When to retain existing institutions, change a particular rule or negotiate a different distribution of authority."
 ---
 
 # Context-dependent conclusions and mixed-model alternatives
 
-No single nationalist model is presented as equally suitable for every society. The appropriate arrangement depends on historical circumstances, the population's priorities and the practical consequences of membership rules. The central distinction is between societies prioritising political openness, those prioritising culture and those prioritising ancestral continuity.
+Keep the current arrangement where people can already govern the institutions they care about, residents can contest decisions and future generations can revisit the compact. When one of those conditions fails, identify the lost power or practical obstacle. A change of national membership is among the hardest remedies to undo.
 
-The conclusions below apply at two levels. At the nation-state level, they identify which model may be the most pragmatic for a whole country. At the local and regional level, communities should be able to choose differently, including forms stricter or more open than the national one, so that nobody's preference is imposed on everyone else.
+## Which model fits which aim?
 
-## When civic nationalism is most suitable
+| Model | What it secures | It fits when | It fails when |
+| --- | --- | --- | --- |
+| Civic | One government that answers to every citizen. | People of different histories want to make the same laws and accept that the culture and population may change. | A people loses powers it needs because it is always outvoted. |
+| Cultural | A language and way of life, whoever carries them. | Newcomers want to learn and have enough teaching, contact and time to do so. | Arrivals outpace teaching, or people pass the test and never use the practices again. |
+| Ancestral | The self-government of a particular people and its descendants. | That people regards its own continuity as the point, even if others would keep its culture alive. | The rule reaches decisions that neighbours cannot escape, or divides mixed and displaced families. |
+| Mixed | Different powers for different bodies. | Peoples share a place and disagree about which of these losses matters most. | Nobody can tell who is responsible, or one side can starve another's institutions of money. |
 
-Civic nationalism is most suitable for newly formed, mixed or institution-based states that prioritise:
+The aim comes first because no evidence about one outcome can choose between them. A study of wages or trust can show whether a model works on its own terms. It cannot tell a people which loss it would mind.
 
-* Political inclusion.
-* Legal equality.
-* Administrative simplicity.
-* Institutional flexibility.
-* A more adaptable national identity.
+## When to favour civic membership
 
-It is particularly relevant where no historical ancestral population seeks to remain the defining core of the nation. Possible settings include:
+Use [common citizenship](../three-models-of-national-membership/civic-nationalism.md) for government shared by people of different histories who want to make the same laws and hold the same officials to account. This fits new political communities and long-established ones that accept new members on civic terms. Give settled residents a clear way to qualify and explain any continuing restriction on a particular vote.
 
-* New nation-states.
-* Settler societies.
-* Highly mixed populations.
-* Political unions.
-* Societies built around shared institutions rather than inherited culture.
+Common citizenship alone leaves a historical people exposed if parliament can withdraw its autonomy. Where that risk is real, compare [a larger majority, a territorial guarantee and separate consent](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md#would-a-larger-majority-do-the-same-job) before transferring the power. Where distrust stems from poor services or exclusion from a public office, remedy that first.
 
-**Civic nationalism and economic openness**
+## When to favour cultural membership
 
-Civic nationalism can be useful where labour mobility, economic integration, investment and international connections are major priorities. It may suit states intended to function as open economic environments.
+Use [cultural membership](../three-models-of-national-membership/cultural-nationalism.md) where people want a shared language or way of life that others can learn and choose to join. Define the public practices required, make learning accessible and test whether the practices continue beyond the examination. Give people room to question traditions and to keep another language or faith.
 
-However, it can still require strict immigration controls if the population wants to slow demographic or cultural change. Where citizenship is relatively easy to acquire, policymakers may need to consider welfare eligibility, free-riding and incentives for strategic naturalisation. Its principal advantage is flexibility rather than reliable preservation of a historical population or fixed culture.
+The model depends on numbers as well as willingness. A town with 30 teachers and room for 20 learners each can teach 600 people at a time. If learners need two years and 500 new adults settle each year, 1,000 need places at once. Expand teaching or slow discretionary recruitment until the two match. Everyday contact matters as much. People who work, study and live only among other learners have few occasions to use what they were taught. If fluent speakers stop using the language, investigate work, media, friendship and opportunities to pass it on. A stricter entry test may leave all those conditions unchanged.
 
-## When cultural nationalism is most suitable
+## When to favour ancestral membership
 
-Cultural nationalism is most suitable where the population wants a stable common culture but does not regard ancestry as the essential basis of membership. It allows outsiders to join if they adopt the language, customs, public norms and political framework. It therefore suits societies seeking some openness while placing more weight on cultural continuity than a purely civic approach.
+Use [ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) where a particular historical people wishes to remain a self-governing community in its homeland. Even perfect cultural transmission to others cannot give its descendants that relationship. Recognise the people's authority to choose its representatives, maintain its land and institutions and consent before protected powers are surrendered. Secure the revenue, legal standing and means to enforce the agreement.
 
-**The conditions for cultural preservation**
+[Rooted ancestry](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md) can fit a people that recognises descendants of several communities established by a historical date. Check who had already been displaced and what happens in mixed families. A lineage rule answers a narrower question. Requiring both lineage and historical residence, sometimes called [blood-and-soil nationalism](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md), may exclude a displaced descendant as well as a long-established neighbour. Neither an exact family tree nor a local majority justifies transferring every public power to that narrower group.
 
-Cultural nationalism works best where important aspects of culture can be defined with reasonable clarity. Its effectiveness also depends on immigration remaining limited enough for assimilation to be realistic. At higher levels, newcomers may influence the host culture faster than they can be absorbed into it. Language, religion, family life, values and social expectations can change despite formal assimilation requirements.
+Where control of future settlement is central, address that power directly. A [direct public vote](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md#should-separate-consent-cover-the-rules-on-settlement) can stop representatives from changing the rules against the wishes of voters. It cannot protect a people that has become a minority of those voters. Compare joint authority, regional powers, [free association and independence](../territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood.md). A teaching guarantee falls short of that aim. Independence may leave a new minority facing the same problem inside the boundary. Protect existing homes and citizenship, secure an agreement on shared obligations and test how the new minority could contest decisions.
 
-For this reason, the model is presented as most effective where only a relatively small amount of immigration is accepted. It is less suitable where a state pursues large-scale migration while expecting little change to its historical culture.
+## When to combine the models
 
-## When ancestral nationalism is most suitable
+Where peoples share the same streets, start with [a mixed settlement](../three-models-of-national-membership/mixed-models.md). At Northvale's port the common council can manage the school building, safety and transport. Each people can direct its own programme. Parents can choose and families in neither group can use the common provision. [The school budget](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) shows how equal spending per pupil might still close the smallest programme.
 
-Ancestral nationalism is most suitable for historical nation-states prioritising population continuity, self-determination, inherited identity, historical culture, heritage and long-term preservation.
+Reserve consent for the loss or transfer of a specified power. Set a deadline for negotiation, protect services during deadlock and give a court or agreed independent body authority to decide whether a proposal falls within the guarantee. If the authorities routinely block ordinary business, narrow the scope or move administration to an accountable common body. If the majority evades the agreement through budget cuts, strengthen its funding and enforcement.
 
-It is particularly relevant where the population regards descent, rather than civic commitment or cultural adaptation alone, as the defining basis of nationhood.
+## Where to draw the line on voting
 
-**Conditions for workable ancestral membership**
+In ordinary public elections, give citizens equal votes and equal opportunities to stand for office. A [general descent threshold](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md) could keep political power with a historical population despite extensive naturalisation. It would also give some citizens continuing authority over others who could never replace them. It raises [serious legal objections](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md) and would not ensure that descendants agreed, stayed in the homeland or passed on its traditions.
 
-The historical population needs to be definable in practical terms. This may involve:
+A time-limited invitation to work can leave national citizenship and voting outside the agreement. When a community repeatedly renews those invitations, compare [secure residence, a local vote and a route to citizenship](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md). Give people a means to challenge the government that determines their status. Protect children independently and leave nobody stateless.
 
-* Historical continuity.
-* Official records.
-* Legal descent rules.
-* Other membership evidence.
+## What can be done now?
 
-Clearer boundaries make consistent administration easier. The model is therefore presented as more viable in older states with strong historical identity than in newly formed or highly mixed societies.
+1. **Identify the failure.** Publish who decides today, whose consent matters, how the decision is funded and what happens to a complaint. Invite members, dissenters, non-members and neighbours to contest the account.
+2. **Compare a practical remedy.** A school can try a class, an association can maintain an archive and a council can change a contract within its powers. Compare the result with doing nothing and include costs to families. [A trial](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md) can test delivery without settling constitutional authority.
+3. **Obtain authority for lasting changes.** New taxation, a protected electorate or a change of territory needs the appropriate law, agreement or constitutional decision. [Hear challenges before the vote](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md). Leave existing rights intact during handover. If recognition is refused, describe exactly what a voluntary arrangement can still achieve.
+4. **Reconsider in public.** Set a review date, agree what would trigger an earlier hearing and give future members a peaceful route to amend the settlement. Check [actual use of the language, continuity and authority](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md), the position of mixed families and the cases where remedies failed. Publish what would change the recommendation.
 
-**Migration without full membership**
-
-Ancestral nationalism can permit temporary or long-term residence without granting national membership. This may allow labour migration while retaining stronger control over citizenship and political participation. It is attractive to those who want to preserve self-determination and minimise the difficulty of reversing migration-related changes after citizenship has been granted. Its priority is continuity rather than open membership.
-
-## Why ancestral nationalism is more pragmatic nationally than stricter variants
-
-At the nation-state level, ancestral nationalism in its rooted form is presented as the clearest way to preserve a historical population while retaining more flexibility than its strict blood and blood-and-soil forms.
-
-It occupies a middle position:
-
-* More descent-focused than civic or cultural nationalism.
-* Less biologically strict than blood nationalism.
-* Less necessarily tied to formative homeland residence than blood-and-soil nationalism.
-
-It can also incorporate cultural or territorial rootedness where these are considered important.
-
-**Historical complexity**
-
-Real nations do not always correspond to one biological bloodline. Founding populations may contain several groups. Long-settled minorities may have participated in national life for centuries and have no meaningful alternative homeland. Rooted ancestry can recognise these complexities while retaining a descent-based understanding of the nation.
-
-Blood nationalism is more precise where the objective is a particular biological lineage. Blood-and-soil nationalism is more precise where both descent and a formative connection to the homeland are essential.
-
-**Exclusion and alternative belonging**
-
-Applied to a whole country, stricter systems raise difficult questions about:
-
-* Mixed ancestry.
-* Minority status.
-* Existing citizenship.
-* Long-settled residents.
-* Statelessness.
-* Permanent political exclusion.
-
-Blood nationalism may be easier to envisage where those that will be excluded have another national home they can actually join. It is substantially harder where it leaves people without citizenship elsewhere and they are excluded from the only society with which they have meaningful ties. Some of these difficulties are smaller at a local or regional scale, where citizenship and a national home need not depend on the local boundary.
-
-## A pragmatic starting point
-
-For states previously organised on a civic basis, milder nativist approaches or rooted ancestry may be more practical than strict blood nationalism. They could begin addressing demographic change without requiring membership to depend entirely on common blood.
-
-A proposed ancestral approach would allow existing citizens to remain unless the state can establish that they have stronger ancestral ties to another nation. This places the burden on the state rather than requiring every individual to prove inclusion in a narrowly defined biological group.
-
-Under stricter blood or blood-and-soil approaches, that burden could instead fall on each person. Because civic citizenship is widespread, the ancestral approach is presented as more pragmatic for avoiding statelessness during a transition.
-
-For the same reason, it is impractical in the short term to change a whole country directly from a civic system to blood-and-soil nationalism, which is better suited to local and regional areas that choose it. If people-based forms of nationalism continue to gain support over time, it could become a nation-state solution. This is unlikely for many Western countries in the short term, and any national adoption would still need legitimate consent, protection against statelessness and room for communities that prefer other arrangements.
-
-## The overall case for ancestral nationalism
-
-Where preserving a historical population is the priority, the argument for ancestral nationalism as a pragmatic solution at the nation-state level is compelling because it balances protecting that population with accommodating practical complexity, and because it is more workable nationally than stricter alternatives, particularly in the short term. This does not imply that national adoption will be easy or that every state will choose it. Nor does it rank ancestral nationalism above the forms that local and regional communities may prefer for themselves.
-
-## Local and regional solutions alongside national ones
-
-Local and regional solutions are needed whichever model a nation-state adopts, because people within it have different preferences. A population seeking stronger continuity protections could pursue:
-
-* Protected cultural communities.
-* Local autonomy.
-* Devolved authority.
-* Regional self-government.
-* Recognised minority institutions.
-
-These may protect identity, traditions and demographic continuity without requiring the entire state to change its membership system. They can provide a practical starting point where national reform lacks support, and they remain valuable after national reform because no national model will suit everyone.
-
-Communities could choose stricter forms than a nation-state would, such as blood-and-soil nationalism, and this is a legitimate choice for the people who want it. Others might choose civic or cultural arrangements, including liberal ones.
-
-## Combining models within states
-
-An ancestral nationalist state could permit more civic participation in:
-
-* Special economic zones.
-* Charter cities.
-* Special administrative regions.
-* Autonomous territories.
-* New developments.
-
-An ancestral nationalist state could also permit stricter arrangements, such as blood-and-soil nationalism, in communities or regions that want them. A civic state could permit stronger ancestral or cultural protections, including stricter forms, through local communities, regional autonomy or federal arrangements. This allows different forms of membership and participation to coexist.
-
-## Preserving old societies and creating new ones
-
-The proposed broader combination is to protect historical populations and cultures while leaving room for new civic or cultural societies. Older nations may place greater value on inherited continuity. New communities may accept a fluid identity from their beginning. The world could therefore preserve existing diversity while creating additional ways for people to live together.
-
-## Why a single model is insufficient
-
-Communities remain uncertain about outcomes until they observe institutions in practice. They may also disagree about values even after outcomes are known.
-
-A system that produces greater prosperity may not satisfy those who prioritise continuity. A system that preserves identity may not satisfy those who prioritise openness.
-
-Local and regional alternatives can allow comparison and voluntary adoption without requiring universal agreement. They also let arrangements change as preferences change.
-
-## Pluralism within each model
-
-The same principle should apply whichever approach becomes dominant, including liberalism. Communities favouring civic openness should retain meaningful room within societies emphasising ancestry or culture. Communities favouring historical continuity, including those preferring stricter forms than the national one, should retain meaningful room within civic, cultural and ancestral societies.
-
-Private association and territorial government remain different, however. Where arrangements affect existing residents, essential services or political rights, they need proportionate and justifiable legal authority, accountability and protection for people who disagree.
-
-## From comparison to political change
-
-The conclusions above identify the settings in which each model is considered most suitable. They do not settle how an existing society can move from one arrangement to another. Changing citizenship, political participation or territorial authority creates additional questions of consent, constitutional procedure, existing rights, transition costs, international obligations and institutional legitimacy. Those questions are addressed in the next section.
+These choices can be made with existing councils, schools, courts and records. [Superintelligence](../superintelligence-and-nations/translation-or-teaching.md) may change the cost of translation or learning. It cannot supply the consent of the people whose powers would change.

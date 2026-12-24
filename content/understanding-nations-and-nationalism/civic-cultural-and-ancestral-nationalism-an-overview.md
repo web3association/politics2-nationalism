@@ -1,7 +1,7 @@
 ---
 description: >-
-  An overview of the three forms of nationalism used throughout, and how they
-  relate to multiracial and multicultural societies.
+  What makes a person a member under each model and which choices about
+  immigration and rights remain open.
 ---
 
 # Civic, cultural and ancestral nationalism: an overview
@@ -10,7 +10,7 @@ Three distinct forms of nationalism are used throughout this analysis: civic nat
 
 ## Civic nationalism
 
-Civic nationalism defines the nation through shared citizenship, laws, political institutions, civic values and participation in a common public life. It prioritises civic-state continuity, seeking to preserve:
+Civic nationalism defines the nation through shared citizenship, laws, political institutions, civic values and participation in a common public life. It gives priority to the following features of a common political life.
 
 * Sovereignty.
 * Institutions.
@@ -38,23 +38,15 @@ Its national identity is partially flexible. New members are generally expected 
 
 ## Ancestral nationalism
 
-Ancestral nationalism defines the nation through continuity with a distinct historical people, including shared ancestry and lineage. It is used here as an umbrella for rooted ancestry, blood nationalism and blood-and-soil nationalism, which differ in how strictly descent is defined.
+[Ancestral nationalism](../three-models-of-national-membership/ancestral-nationalism.md) gives national significance to descent from a historical people, sometimes from several peoples settled together. A rule may recognise all descendants of a historical population, a particular lineage or a combination of descent and connection to a place. A newcomer may join in every cultural practice yet fall outside the descent rule.
 
-It prioritises people continuity, seeking to preserve the long-established ancestral population associated with the nation. This is often understood as the basis for preserving its culture and political inheritance as well.
+What follows is a political question. A people can use that rule for its own institutions, a state can consider it for future citizenship or proponents can seek a separate electorate. Those arrangements exercise different powers over others.
 
-Membership is treated as something a person is born into rather than something they can fully acquire through legal citizenship, cultural adoption or political loyalty.
+## Overlapping identities
 
-Ancestral nationalism is exclusive in principle. People without the required ancestry may be allowed to live and work in the country, but they may not be recognised as full members of the nation. It places a strong emphasis on continuity, protecting the interests, identity and continued existence of the ancestral group.
+Cultural and ancestral membership can diverge even within a family. A child may inherit membership of two peoples, speak a third language at school and share citizenship with neighbours who belong to neither. A state can recognise several national communities and still offer common citizenship.
 
-## Multiracial and multicultural societies
-
-Nationalism does not necessarily require a nation-state to be ancestrally homogeneous or monocultural. Each nation-state may adopt different rules for membership, residence and cultural expectations.
-
-**Civic nationalism** can be multiracial and multicultural in principle because membership is based on citizenship and shared political institutions rather than ancestry. It may nevertheless require integration into a common civic culture.
-
-**Cultural nationalism** can be multiracial if people of different ancestries adopt the national culture. It is often not multicultural because it commonly gives priority to one national culture.
-
-**Ancestral nationalism** may tolerate cultural or racial diversity within the nation-state, but it defines full national membership through descent from the historic national population. Non-ancestral groups may be accepted as residents without being regarded as full members of the nation.
+[Mixed models](../three-models-of-national-membership/mixed-models.md) can combine citizenship for shared government, residence for a local decision, a common public language and membership of a particular people for its assembly. If the public majority can revoke an assembly's powers whenever it wishes, this may offer little lasting protection. If group leaders can veto every decision, shared government can stop working.
 
 ## Related but distinct policy choices
 

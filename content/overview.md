@@ -2,29 +2,31 @@
 
 ![](../assets/images/nationalism-header.png)
 
-Every nation has to decide who belongs to it, what it wants to preserve and how it governs its own future. Forms of nationalism answer these questions differently, and their answers shape immigration, citizenship, culture and self-government.
+A people can keep its language and lose control of its schools. A family can spend decades working in a country without a say in the laws that govern it. When several peoples share a homeland, whose consent should a change require?
 
-Three distinct forms are compared here. Civic nationalism defines the nation through shared citizenship, laws and political institutions, cultural nationalism through a shared language, customs and way of life, and ancestral nationalism through descent from a historical people. A nation-state can combine them rather than adopt just one.
-
-Different forms suit different societies, and people within any nation-state also want different things. No single national model can satisfy everyone, so local and regional solutions are needed alongside any national arrangement. The aim is that no one's preference, including liberalism, is imposed on anyone else.
+Civic nationalism defines a nation through citizenship and shared institutions, cultural nationalism through a way of life people can adopt and ancestral nationalism through descent from a historical people. A state can combine them. The choice turns on what each community wants to preserve, which decisions it needs to control and who else lives with the consequences.
 
 ## Desired outcomes
 
-* Each nation decides for itself who belongs to it, what it wants to preserve and how it is governed.
-* Historical peoples and cultures that want continuity can preserve it, and new societies can form around other ideas.
-* People with different preferences can live by them within the same country, and nobody is oppressed by someone else's.
-* Minorities and people who disagree have secure rights, ways to dissent and realistic alternatives.
-* Nobody is left stateless or without basic protections when a nation changes how it defines itself.
-* Arrangements stay open to change, so that one generation's choice does not bind the next.
+* Nations can decide who belongs, what they want to preserve and how they govern themselves.
+* Historical peoples can continue as self-governing communities in their ancestral homelands.
+* People can form new communities around shared values, cultures or institutions.
+* Peoples sharing a place can agree peacefully on what each decides and what they decide together.
+* Everyone, including non-citizens, minorities and dissenters, has basic protections and an effective way to challenge decisions.
+* Changes in membership leave nobody stateless.
+* People can overcome language barriers while passing on their languages, history and traditions.
+* Future generations can reconsider inherited arrangements peacefully.
 
 ## Recommendations
 
-* **Choose the model that fits the society:** Weigh the [trade-offs between the forms](comparative-evaluation-and-competing-arguments/comparing-continuity-inclusion-freedom-and-political-equality.md) against the society's own context, and [combine them](three-models-of-national-membership/mixed-models.md) where that serves it better.
-* **Civic nationalism for new or mixed societies:** Where a state is built around shared institutions and no historical population seeks to remain its defining core, base membership on [citizenship and shared laws](three-models-of-national-membership/civic-nationalism.md).
-* **Cultural nationalism for a stable common culture:** Where people want a common culture without making ancestry the basis of membership, base it on [language, customs and way of life](three-models-of-national-membership/cultural-nationalism.md), with immigration limited enough for assimilation to be realistic.
-* **Ancestral nationalism for population continuity:** Where a historical nation-state wants to preserve the continuity of its population, consider [rooted ancestry](three-models-of-national-membership/ancestral-nationalism.md), which can recognise several founding populations, long-settled minorities and mixed ancestry.
-* **Provide local and regional choice under every model:** Use [local communities](territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations.md) and [devolution, federalism and regional autonomy](territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) so that people can live by arrangements that differ from the national one.
-* **Decide membership, residence and citizenship separately:** Treat [residence, citizenship and national belonging](immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md) as related but distinct choices rather than one fixed package.
-* **Protect every resident and every dissenter:** Keep [a minimum floor of rights](immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md) for everyone within a state's jurisdiction, and room for [internal challenge and reform](self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md) in every community.
-* **Treat existing citizens differently from future applicants:** Keep [people's legal status](political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) while any case is reviewed, and never leave anyone stateless.
-* **Change by consent, and test locally first:** Make constitutional changes [openly, peacefully and with credible consent](political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md), and learn from [local experiments](political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md) before considering wider adoption.
+* **Use civic membership** where people of different histories want [one government that answers to all of them](three-models-of-national-membership/civic-nationalism.md) and accept that its culture and population may change.
+* **Use cultural membership** where a people wants its [language and way of life](three-models-of-national-membership/cultural-nationalism.md) to continue, newcomers can learn them and settlement stays within the pace that teaching and everyday contact can support.
+* **Use ancestral membership** where a [historical people](three-models-of-national-membership/ancestral-nationalism.md) wants its own descendants to continue governing themselves in their homeland, with [rooted ancestry](immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md) an option when several founding populations belong and displaced families can establish their claims.
+* **Combine the models** where [peoples share a homeland](territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md), assigning powers and funding to each people, a common government or [territorial authorities](territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) according to who needs to decide.
+* **Protect self-government** through [a larger majority or a territorial settlement](governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md#would-a-larger-majority-do-the-same-job) where either would secure the power at stake, a people's separate consent where neither would and direct negotiation over [settlement](comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) where that is the power in dispute.
+* **Hold a public vote** on [major changes to settlement, citizenship and voting rules](governance-cohesion-and-national-policy/direct-democracy-and-decisions-about-the-nation.md), leaving representatives to run policy within the approved limits.
+* **Justify each boundary** for [entry, settlement, citizenship and national belonging](immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md) separately and revisit [work invitations](immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) when a short stay becomes a lasting home.
+* **Keep equal ordinary political rights for citizens** and [justify who can vote or stand on each decision](immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md), including how settled residents can hold officials to account.
+* **Protect existing status** and [prevent statelessness](political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) while giving everyone [basic protections](immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md) and a timely, independent challenge to both the rule and the evidence.
+* **Use superintelligence to improve language access** while [testing translation, teaching and community archives](superintelligence-and-nations/language-and-culture.md) against everyday use and transmission to children.
+* **Change by consent** through [local trials](political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md) where the issue is practical and [a separate constitutional decision](political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md) where public powers or voting rights would change.

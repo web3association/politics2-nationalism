@@ -2,24 +2,24 @@
 
 ## What is covered
 
-* **Introduction:** The argument in brief, a simple worked example and answers to common questions.
-* **Understanding nations and nationalism:** The difference between nations, states and nation-states, what nationalism seeks to preserve, an overview of the three forms and related terminology.
-* **National identity, culture and population change:** How ancestry, heritage and culture relate to national identity, how cultures are passed on and change, the drivers of demographic change, and approaches to assimilation, integration and multiculturalism.
-* **Self-determination, rights and legitimate boundaries:** How individual rights relate to collective interests, the scope and limits of self-determination, membership boundaries, discrimination and equal treatment, and the protection of minorities and dissent.
-* **Three models of national membership:** Civic, cultural and ancestral nationalism in detail, and models that mix them.
-* **Immigration, citizenship and the rights of residents:** Immigration levels and selection, routes from residence to citizenship, citizenship tests, residents' rights and access to services, voting and public office, and the boundaries of descent-based membership.
-* **Governance, cohesion and national policy:** Constitutional authority, direct democracy, language and cultural policy, social cohesion and trust, public resources and economic policy, and security and foreign influence.
-* **Territorial self-government and institutional alternatives:** When territories have grounds for self-government, and the options ranging from local communities and devolution to federalism, special jurisdictions and independence.
-* **Comparative evaluation and competing arguments:** How the models compare on continuity, inclusion, freedom, equality, feasibility and cost, liberal critiques of nationalism, and the settings each model suits best, including mixed-model alternatives.
-* **Political transitions and future possibilities:** How changes could be made legitimately, protecting existing citizens and residents, local experimentation, digital identity and participation, and pluralism within and between communities.
-* **Evidence and technical reference:** Genealogical records, what genetic ancestry testing can and can't establish, how a proposed ancestry verification process would work and its risks of error, and the handling of sensitive data.
-* **Background:** A short history of the ideas behind nationalism and self-determination.
-* **Resources:** Connections to related topics, a glossary, and sources and further reading.
+* **Introduction:** The reasoning, [a fictional region called Northvale](introduction/a-simple-worked-example.md) and common questions.
+* **Understanding nations and nationalism:** Nations, states, forms of membership and [what continuity means](understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md) for a people, its institutions and its culture.
+* **National identity, culture and population change:** Descent, heritage, migration, births, deaths, intermarriage, [language learning](national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) and how people pass on a culture.
+* **Self-determination, rights and legitimate boundaries:** Individual and collective claims, freedom of association, discrimination, [minority protection and dissent](self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
+* **Three models of national membership:** Civic, cultural and ancestral nationalism and [ways to combine them](three-models-of-national-membership/mixed-models.md).
+* **Immigration, citizenship and the rights of residents:** Admission, [invited workers and their families](immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md), citizenship, services, eligibility to vote or stand and disputed descent rules.
+* **Governance, cohesion and national policy:** Constitutional powers, [protected electorates](governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md), public votes, education, trust, public spending and security.
+* **Territorial self-government and institutional alternatives:** Voluntary associations, autonomy, federalism, special jurisdictions, free association, independence and [overlapping homelands](territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md).
+* **Comparative evaluation and competing arguments:** Continuity, freedom, inclusion, equality, cost, liberal and nationalist arguments and [when each approach fits](comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md).
+* **Political transitions and future possibilities:** Constitutional consent, existing rights, [local experiments](political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md), participation and different arrangements within and between communities.
+* **Superintelligence:** Understanding ancestry, comparing communities, automation, [language and culture](superintelligence-and-nations/language-and-culture.md) and [a conditional scenario about trade and self-government](superintelligence-and-nations/p-versus-np-and-self-government.md).
+* **Evidence and technical reference:** Records, testimony, genetic comparisons, [errors and appeals](evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md), consent and privacy.
+* **Background:** [A short history](background/a-short-history-of-nationalism-and-self-determination.md) of national sovereignty, culture, independence and self-determination.
+* **Resources:** [Related topics](resources/connections-to-related-topics.md), a [glossary](resources/glossary.md) and [sources and further reading](resources/sources-and-further-reading.md).
 
 ## What is not covered
 
-* Assessments of individual countries. Real countries appear only as brief examples, because the aim is to identify which kinds of society each model suits rather than which model a named country should adopt.
-* Detailed histories of particular nations or nationalist movements.
-* Other forms of nationalism in as much depth, such as nativist, racial, blood and blood-and-soil nationalism, beyond short definitions, comparisons and the case for allowing stricter forms locally and regionally.
-* The detailed design of tax and economic policy. How each model approaches them is compared, while the [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) documentation covers the detail.
-* Legal advice on immigration or citizenship in any specific country.
+* A recommended constitution for any named country or a comprehensive history of its national movements. Real cases illustrate particular choices and constraints.
+* Legal advice about anyone's immigration status, nationality or voting rights. Applicable obligations depend on the jurisdiction.
+* A full account of every movement described as nationalist. [Related terms](understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md) are compared where they change who would belong.
+* The detailed design of voting systems, identity services, law or economic policy. [Related documentation](resources/connections-to-related-topics.md) examines those questions.

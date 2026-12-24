@@ -48,7 +48,7 @@ The argument for direct involvement is particularly strong here: if citizens are
 
 Delegating these questions entirely to representatives creates a potential conflict. Those exercising power also control important rules about who can grant that power in the future.
 
-Direct public approval can provide an additional check. It does not eliminate the need for fair procedures or protections against unjustified disenfranchisement. The underlying membership distinctions are examined in Immigration, citizenship and the rights of residents.
+Direct public approval can provide an additional check. It does not eliminate the need for fair procedures or protections against unjustified disenfranchisement. Compare [residence, citizenship and national belonging](../immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md).
 
 ## Major frameworks rather than every adjustment
 
@@ -61,6 +61,16 @@ Direct democracy need not mean holding a referendum on every visa category, admi
 * Significant transfers of authority over these matters.
 
 Representatives and administrators could then implement the approved framework within defined limits. The important distinction is between a substantial change in national direction and ordinary decisions made within an established policy.
+
+## What happened when Switzerland voted on immigration?
+
+In February 2014, [50.3% of Swiss voters](https://www.swissinfo.ch/eng/directdemocracy/explainer_swiss-immigration-quotas--where-do-we-stand-/42715214) approved an initiative requiring ceilings and annual quotas on immigration. Quotas on workers from the European Union would have broken an agreement on free movement that Switzerland wanted to keep. Parliament chose a preference for local jobseekers instead. The party behind the initiative said voters had been betrayed.
+
+In June 2026, voters considered a proposal to keep the permanent population below ten million until 2050. [About 55% rejected it](https://www.swissinfo.ch/eng/votes/six-takeaways-from-switzerlands-population-cap-vote/91583656).
+
+The votes suggest three things. A public asked directly can choose either way, so a referendum does not guarantee the restrictive or the open answer. A result can lose much of its force when it conflicts with a commitment the ballot left unresolved. A majority of a few tenths of a per cent also gives representatives a weak mandate for a lasting change. State on the ballot which agreements would have to end and who would carry out the result, and consider a larger majority for changes that are hard to reverse.
+
+A direct vote also measures the wishes of today's electorate as a whole. If the concern is that a historical people has become a minority within it, compare [the rules that could protect a specific power](what-does-a-protected-electorate-protect.md#would-a-larger-majority-do-the-same-job).
 
 ## Who should participate?
 
@@ -75,13 +85,13 @@ A vote demonstrating what a community wants does not automatically establish its
 
 ## The difficulty of voting on voting rights
 
-A proposal to change the electorate creates a particular problem: who should vote on that change?
+Suppose supporters of a referendum want to add a residence test that would exclude a quarter of current electors. Using that test for the referendum would grant part of their request before anyone voted. Using the existing register without hearing those it already excludes can preserve an earlier injustice.
 
-If the proposal excludes some existing voters, defining the referendum electorate according to the proposed new rules would already assume part of the outcome. The process therefore needs an independently justified basis for participation rather than allowing the proposal's supporters simply to define the electorate most likely to approve it.
+Start with the lawful rules in force. Publish both registers in a form that lets each person check their own entry without disclosing family histories. Hear challenges to the existing rule, correct mistakes before the vote and give affected non-voters a route to propose alternatives. If an unlawful exclusion could change the result, pause for a remedy. An accurate count cannot repair a wrongly constituted electorate.
 
-This does not prevent communities from conducting their own consultations. It distinguishes an expression of group preference from a binding decision about the wider political order. The broader issue is discussed in **Constitutional change, consent and democratic legitimacy**.
+Compare [the vote on a transfer of school powers](what-does-a-protected-electorate-protect.md), [the effect of missing credentials](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md) and [the authority to change constitutional rules](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
-## Evidence informs the choice; it cannot make the choice
+## What can evidence settle?
 
 There is no single answer to how open a nation should be, what citizenship should require or how much continuity it should prioritise.
 
@@ -144,7 +154,7 @@ Proposals affecting established status require separate consideration of their e
 * Deciding what authority they may legitimately exercise.
 * Implementing an authorised decision fairly.
 
-The community-level framework is developed in **Applying self-determination: powers, procedures and safeguards**.
+The community-level framework is developed in [Applying self-determination: powers, procedures and safeguards](../territorial-self-government-and-institutional-alternatives/applying-self-determination-powers-procedures-and-safeguards.md).
 
 ## Participation without constant voting
 
@@ -152,7 +162,7 @@ Direct involvement can include consultation and deliberation before a binding de
 
 Frequent ballots can create fatigue or repeatedly attract an unrepresentative portion of the population. The system should therefore reserve binding votes for decisions important enough to justify sustained attention.
 
-Digital tools may make participation easier, but lower administrative costs do not remove these concerns. The practical opportunities and limitations are discussed in **Digital identity, consultation and democratic participation**.
+Digital tools may make participation easier, but lower administrative costs do not remove these concerns. The practical opportunities and limitations are discussed in [Digital identity, consultation and democratic participation](../political-transitions-and-future-possibilities/digital-identity-consultation-and-democratic-participation.md).
 
 ## Start with the decisions that define the nation
 

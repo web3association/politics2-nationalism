@@ -51,38 +51,14 @@ Once accepted as citizens, people generally receive equal political rights. Cult
 
 Citizens may become representatives regardless of ancestry. Political leaders may be expected to support and promote the national language, traditions and cultural institutions. They may be judged partly on how well they defend the nation's cultural identity.
 
-## Summary of advantages and disadvantages
+## What would count as success?
 
-The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
+Imagine two routes into Northvale. One asks for conversational fluency before settlement. Another provides classes, time off and an assessment after arrival. The first may admit a higher proportion of fluent speakers. The second could produce more speakers in total and leave fewer families separated. Compare the same set of applicants, teaching costs and language use five years later, including who was deterred by each route.
 
-**Advantages**
+Giving people a route to membership through practice can sustain a common public life across family backgrounds. Continuing contact at work, in schools and in local groups can give people reasons to learn. An examination on its own offers no guarantee that families will speak the language or keep a particular practice.
 
-* **Stronger cultural preservation:** Explicit attention to language, traditions, historical memory and shared practices offers greater protection for inherited culture than civic membership alone.
-* **Cohesion and solidarity:** Where assimilation succeeds, shared culture can strengthen trust, belonging, mutual obligation and willingness to contribute to common institutions.
-* **Moderately manageable citizenship administration:** Cultural assessments require more judgement than civic tests but are presented as generally less demanding than ancestry-verification systems.
-* **Global talent attraction:** Membership through cultural integration rather than ancestry can attract global talent, although assimilation requirements may deter some.
-* **Migrant security and retention:** Secure membership can encourage migrants to integrate and settle, but that can also mean retaining those with lower economic contributions or limited integration.
+The strongest objection concerns who defines the culture. A standard language test can disadvantage a fluent dialect speaker. A test of beliefs rewards conformity, invites rehearsed answers and can impose costly intrusion into private life. A state can use a language requirement as a proxy for a closed membership rule by withholding teaching or repeatedly changing the standard. Publish criteria, provide accessible instruction and allow independent assessment. [What citizenship tests establish](../immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md) depends on the task and who attempts it.
 
-**Disadvantages and risks**
+## When does the model fit?
 
-* **No guarantee of ancestral continuity:** People from different backgrounds can become members, so the historical population's demographic position can change even where cultural adaptation succeeds.
-* **Incomplete cultural preservation:** Assimilation is not necessarily complete or one-directional; newcomers can reshape the culture they join, especially at higher migration levels.
-* **Difficult assessment and enforcement:** Knowledge tests do not prove genuine assimilation. Monitoring beliefs and everyday behaviour can become subjective, intrusive or administratively burdensome.
-* **Cultural rigidity and gatekeeping:** Preservation can become resistance to beneficial change or a dispute over who defines authentic national culture.
-* **Demographic change and political control:** New citizens gain influence over future cultural standards, migration policy and national direction, potentially weakening the historical population's self-determination.
-* **Unequal international effects and diversity loss:** Countries receiving larger inflows bear greater integration pressures, while historical cultures and identities may still diminish over time.
-* **Inherited-characteristic concerns:** Dysgenic effects on average population behaviours and intelligence could become a problem due to factors such as migration and intermixing.
-* **Political manipulation, foreign ties and crises:** Governments may alter cultural standards for political purposes, while assimilation may not eliminate external loyalties or tensions exposed during crises.
-
-## Questions for evaluation
-
-The model raises questions about:
-
-* What constitutes the national culture.
-* Who determines the required cultural standards.
-* Whether assimilation can be measured reliably.
-* Whether knowledge, participation and genuine identification can be distinguished.
-* How culture can be preserved without excessive surveillance or coercion.
-* Whether cultural membership preserves the historical ancestral population.
-
-The testing questions are considered in **Naturalisation and civic or cultural citizenship tests**. The broader trade-offs belong in **Comparative evaluation and competing arguments**.
+Use a cultural criterion when the practice itself matters to membership, people can learn it and the standard can be applied fairly. If the objective is more children using a language, compare [teaching and opportunities to speak](../national-identity-culture-and-population-change/cultural-continuity-transmission-and-change.md) under existing citizenship first. A shared culture can flourish in a growing population where institutions have the capacity to transmit it. Even a small influx may overwhelm a school without teachers. [Test the constraint directly](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md).

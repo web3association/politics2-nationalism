@@ -52,13 +52,11 @@ Evidence may include employment, schooling and participation in local life. Thes
 
 Civic tests can establish basic knowledge, language ability and some participation. They cannot reliably show that someone will remain aligned with the country's institutions, laws and public life. Nor do they guarantee that the applicant will not later seek changes reflecting different preferences or the interests of their own group.
 
-## Civic institutions and population differences
+## What can a result predict?
 
-A civic nationalist system assumes that individuals from different backgrounds can help preserve its institutions and laws. However, the same institutions and legal practices do not exist everywhere, and populations have not all created or sustained them to the same standard.
+A successful applicant can later vote to change the institutions they understand. A citizen by birth can do the same. A test of constitutional knowledge establishes neither lifelong agreement nor a duty to support the government. Compare applicants' actual experience with that of citizens taking the same test, including how wording, fees, language and disability affect results.
 
-These differences may arise from intellectual differences between groups or persistent cultural differences. As a civic society's demographics change, it is difficult to guarantee that its institutions and laws will remain the same. Genetic differences affecting intelligence, behaviours or cultural differences retained after migration, could influence future outcomes.
-
-A citizenship oath does not prove that someone fully agrees with the existing civic order or will refrain from changing it. Civic testing therefore does not reliably preserve institutions over the long term, nor does it preserve the historical culture or ancestral population.
+[Research on learning](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) distinguishes individual attainment from a claim about a population's capabilities. [The Swiss naturalisation comparison](when-should-temporary-workers-gain-a-right-to-stay.md) also raises a question about direction of cause. Participation may grow after citizenship. Requiring it all to come first can turn the effects of exclusion into a reason to continue it.
 
 ## Cultural naturalisation
 
@@ -82,36 +80,19 @@ None of these approaches reliably establishes that a person has adopted the cult
 
 ## Cultural change and testing standards
 
-Culture can change through technology, economic conditions and social preferences even within a homogeneous population. This makes it difficult to determine which version of the culture applicants should be expected to adopt. The relationship between culture, ancestry and genetic influences is discussed in **Cultural continuity, transmission and change**.
+Culture can change through technology, economic conditions and social preferences even within a homogeneous population. This makes it difficult to determine which version of the culture applicants should be expected to adopt. The relationship between culture, ancestry and genetic influences is discussed in [Ancestry, genetics, heritage and cultural identity](../national-identity-culture-and-population-change/ancestry-genetics-heritage-and-cultural-identity.md).
 
-## Prohibited cultural practices
+## Which practices may public authorities restrict?
 
-Some nation-states or communities may decide to prohibit practices considered incompatible with their culture. Examples include:
+A community might seek a common language at public meetings or the exclusion of a rival religion from all public venues. A working language can help people follow a debate, though some may need interpretation. A blanket prohibition on peaceful worship excludes people even when their practice leaves others free. Require a reason for each restriction and examine less intrusive alternatives.
 
-* Other languages.
-* Religious practices.
-* Particular forms of marriage.
-* Cultural events originating elsewhere.
+## What if a practice causes harm?
 
-The intended benefit is to make it harder for migrants to continue practices that conflict with the national culture. However, preventing public expression does not mean those affected agree with the restriction. If they later gain sufficient voting power, they may seek to reverse it.
+Separate coercion, violence or fraud from disagreement over custom. Apply protections to everyone, including members of the majority. The [International Covenant on Civil and Political Rights](https://www.ohchr.org/sites/default/files/ccpr.pdf) protects religion and expression and the cultural and linguistic life of minorities in states parties. Articles 18, 19 and 27 matter even where an applicant knows the majority's preferences.
 
-## Limits on cultural prohibition
+## Who reviews a restriction?
 
-Some cultural practices are publicly visible, but many are personal and difficult to prohibit. These include:
-
-* Values.
-* Social norms.
-* Communication styles.
-* Etiquette.
-* Family structures.
-* Dating norms.
-* Cuisine preferences.
-
-Trying to prevent every such difference would require excessive surveillance of everyday life. Prohibitions may therefore slow some visible forms of cultural change without preventing all differences from becoming more prominent. They may also be removed if demographic or cultural preferences change. Nationwide prohibitions also impose one group's preferences on people who do not share them. The argument for leaving such rules to local and regional communities, within individual protections, is compelling because communities can then choose the rules they want without imposing them across a whole country.
-
-## Deciding which practices are prohibited
-
-Where a community adopts such rules, a prohibited-practices list could be created through representatives or a democratic vote of its members, such as the long-established ancestral population. It could develop gradually as particular differences are identified as problematic. Opinion polling could indicate whether a formal vote is needed to remove a prohibition when preferences change. Alternatively, a representative could be responsible for gathering public sentiment and updating the list.
+Publish the reasons and the evidence for a proposed rule. Hear those who would have to abandon a practice, including dissenters within the group. Provide a route to independent review and a date to reconsider the restriction. A vote can reveal which custom a majority prefers. It cannot by itself establish harm or settle the rights of a minority.
 
 ## The practical limits of cultural citizenship tests
 
@@ -119,17 +100,12 @@ It is impossible to test every aspect of culture reliably. Language and basic hi
 
 Applicants can state that they share particular values without demonstrating that those values guide their lives. Determining this would require intrusive monitoring. Once applicants become citizens, they also gain influence over the tests and cultural rules themselves. They may campaign to remove prohibitions or reshape the culture through their behaviour and political preferences. No cultural citizenship test can therefore reliably guarantee meaningful assimilation across the full range of national culture.
 
-## Pragmatic cultural tests
+## A practical assessment
 
-The most workable criteria are those that are straightforward to verify. A practical assessment might include:
+Ask applicants to show they can understand a notice, contact a public service or explain how to challenge a decision. Offer an accessible equivalent where a format measures disability or unfamiliarity with a device. If a particular cultural community asks about visiting etiquette, ceremonies or language, explain why that practice matters for membership of that community. Requiring every citizen to follow it in private would need a much stronger argument.
 
-* **Basic cultural knowledge:** Examples include knowledge of greetings, gift-giving norms, visiting etiquette, table manners, formal dress expectations, wedding and funeral etiquette and appropriate ways to address older people or professionals.
-* **Knowledge of prohibited practices:** Applicants could be tested on practices prohibited in the country or community they are joining. For example, religions outside its historical traditions may have certain practices restricted or may be prohibited from using public infrastructure or holding public events. Passing such a test demonstrates that an applicant remembers the rules. It does not prove agreement with them or a desire to adopt the national culture fully.
+## Test the remedy against the objective
 
-## Other approaches to cultural preservation
+If applicants struggle to speak to a doctor, compare a language course and interpretation with a higher examination threshold. A higher pass rate among those who eventually apply can conceal a larger number unable to afford the test. Publish applications, withdrawals, repeat fees, appeals and later use of the language. Offer an accessible alternative assessment and a way to challenge marking.
 
-One alternative is to reduce immigration substantially. With fewer arrivals, newcomers are more likely to be surrounded by the host culture and have time to understand and adopt it. Higher immigration makes it easier to maintain separate cultural networks and influence the host culture instead of assimilating.
-
-Another proposed approach is to stop granting citizenship to migrants. This would slow demographic change in the political community and make it easier to reverse settlement arrangements or remove groups exhibiting cultural differences regarded as undesirable.
-
-These approaches concern migration and membership policy rather than the reliability of citizenship tests themselves.
+If a community wants more time to teach each cohort, compare teaching capacity with [the pace of admission](immigration-policy-scale-selection-and-duration.md). If it wants to govern its own institutions, compare [a protected authority](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md). Refusing citizenship may narrow the electorate while leaving families in the same schools and neighbourhoods. It does not make an existing right to remain revocable.

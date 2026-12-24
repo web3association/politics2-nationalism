@@ -47,9 +47,9 @@ Settlement can affect a community's everyday environment even when newcomers are
 
 Territorial self-government can provide a means for communities to express and practise their preferences in areas with which they have an established connection. Its purpose may include protecting ancestral continuity, language, culture, heritage or institutions while retaining the ability to decide how those things develop.
 
-Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission, including stricter ancestral or blood-and-soil membership. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
+Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission, including [stricter rules of descent](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify) for their own institutions. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
 
-However, authority over land use or public services does not automatically establish authority over entry, residence or settlement. Those powers require separate justification, particularly where other people already have homes, property or substantial connections within the territory. The broader importance of selective admission is discussed in **Membership boundaries and freedom of association**.
+However, authority over land use or public services does not automatically establish authority over entry, residence or settlement. Those powers require separate justification, particularly where other people already have homes, property or substantial connections within the territory. The broader importance of selective admission is discussed in [Membership boundaries and freedom of association](../self-determination-rights-and-legitimate-boundaries/membership-boundaries-and-freedom-of-association.md).
 
 ## Distinct ancestral populations
 
@@ -68,7 +68,7 @@ A territorial claim becomes stronger where it is supported by longstanding resid
 
 ## Settler populations and established societies
 
-Settler populations may develop distinct societies over generations. Their claims can concern both the society they created and continuity of its founding population. Relevant interests include Infrastructure and land development, institutions, historical contributions, cultural traditions or a shared way of life.
+Settler populations may develop distinct societies over generations. Their claims can concern both the society they created and continuity of its founding population. Relevant interests include infrastructure and land development, institutions, historical contributions, cultural traditions or a shared way of life.
 
 A society may have been established by one ancestral population or several. Its members may also have ancestral homelands elsewhere. These circumstances distinguish a claim based on an established society from a claim concerning an ancestral population in its original homeland.
 
@@ -92,7 +92,7 @@ The significance of the location matters. Stewardship of a historic building, re
 
 Newly formed religions would need to establish sustained traditions and meaningful local roots before making comparable territorial claims.
 
-A community's religious identity is also different from compulsory religious conformity. The protection of converts, non-believers and internal dissenters is discussed in **Oppression, internal dissent and minority protection**.
+A community's religious identity is also different from compulsory religious conformity. The protection of converts, non-believers and internal dissenters is discussed in [Oppression, internal dissent and minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
 
 ## Cultural communities
 
@@ -114,13 +114,11 @@ On their own, preferences provide a weaker initial basis for territorial powers 
 
 Over time, enduring cultural or historical characteristics might strengthen a territorial claim. Duration alone would not establish entitlement. The group would still need to explain what requires protection and why less extensive arrangements are inadequate. In exceptional circumstances, a sufficiently developed claim could eventually support separate statehood.
 
-## Characteristics that do not ordinarily establish territorial claims
+## When is a shared characteristic insufficient?
 
-Groups can form around characteristics such as aesthetics, height, athleticism, intelligence, personality, interests and hobbies. These may provide reasons for voluntary association, but they do not ordinarily establish a shared homeland or a need for public authority over territory.
+A sports association may need a field. Members might want to live near it and elect their own committee. None of that establishes why they should control the whole village. Compare a lease, shared facilities and land owned by members with the additional authority they claim over neighbours.
 
-For example, a friendship group whose members share a specific trait like high intelligence may prefer to live together. That preference alone does not explain why it should receive exclusive political control over local resources or other residents.
-
-Using such characteristics to determine citizenship or political rights could create unnecessary exclusion within an established historical community.
+Apply the same question to a historical people. The loss of a unique homeland and a history of governing it can give a people reasons for seeking authority that a sports association lacks. The scope of each power and its effect on other residents still need to be justified.
 
 ## Access to a secure home and access to every territory
 
@@ -142,39 +140,28 @@ The starting point should be the least extensive authority capable of meeting th
 
 ## Competing historical claims
 
-Several populations can have credible connections to the same territory. This is particularly difficult where an ancestral population and a longstanding settler society occupy the same country. Particular weight is given to ancestral populations in their own homelands as they have nowhere else to go.
+The case for a particular people to govern its homeland is especially strong where others took that power by force and members still seek its return. Treating today's distribution of property and votes as decisive can perpetuate the effects of the original exclusion. Ask who lost which power, what evidence survives, who has maintained a connection and what restoration would involve.
 
-However, that priority does not eliminate the interests of people who have built institutions, infrastructure and a distinct society over generations.
+A second people may have developed institutions in the same place and have nowhere else to live. Examine the claims together. A prior claim to a burial ground and a current claim to use the only road across it may both be valid.
 
 ## Australia as an example
 
-British settlers colonised Australia and developed a distinct society, while Aboriginal peoples inhabited the land before colonisation. Suppose Aboriginal peoples sought self-determination and custody over land taken historically.
+The [National Museum of Australia's account of the Mabo decision](https://www.nma.gov.au/defining-moments/resources/mabo-decision) describes the Meriam people's claim in the Torres Strait. In 1992 the High Court recognised native title in Australian law and rejected the premise that the land had belonged to nobody before British possession.
 
-Requiring all descendants of the settler population to leave immediately would involve different considerations from removing settlers who had arrived only ten or twenty years earlier. Recent settlers would be less likely to have developed a distinct society or substantial infrastructure. After centuries, the social and material interests are more extensive.
-
-Indigenous claims should take priority over other groups because of their deeper ancestral connection and the absence of another homeland. But there is also a need to recognise and consider the contributions of the populations that built the subsequent society.
+That recognition concerned rights to land. It did not give one population authority to decide who may vote in ordinary Australian elections. A proposal for political self-government needs to identify which powers would move, who could exercise them and what happens to the people who share the territory.
 
 ## Compensation and reparations
 
-Offering compensation to settler populations for the infrastructure that has been built could be one possible element of a negotiated settlement. Any calculation would also need to consider warranted reparations for historical losses of land, infrastructure and life.
+Suppose a displaced community wants a fishing ground restored. A one-off payment might cover lost income while leaving members unable to return, teach younger people to fish or decide how the stock is conserved. Compare return of the site, guaranteed access, a share of revenue and authority over conservation. Include displaced people in the negotiation even if their absence means they have few votes in the district.
 
-However, purchasing all infrastructure developed over generations could be financially impractical. A more limited or gradual arrangement might involve particular areas being purchased, transferred through reparations or placed under a negotiated form of self-government. Support could be provided through one-off or continuing arrangements.
-
-Compensation addresses some material consequences. It does not, by itself, establish that compulsory displacement is justified. That requires the separate assessment described in **Applying self-determination: powers, procedures and safeguards**.
+A neighbouring town may depend on the harbour. Price continued access and the cost of changing routes. Agree who pays, whose consent is needed and how a dispute is heard. Compensation cannot turn forced displacement into a voluntary settlement.
 
 ## Negotiated and shared arrangements
 
-Historical disputes may require compromise rather than a single exclusive territorial outcome. Possible arrangements include:
-
-* Shared institutions.
-* Joint stewardship.
-* Authority divided by subject.
-* Negotiated boundaries.
-* Regional autonomy.
-* Gradual transfers of responsibility.
-
-The powers actually needed should be examined before assuming that one group must govern every aspect of the territory.
+When the groups live side by side, consider joint stewardship of land and separate authority over cultural institutions. People who belong to both or neither need access and representation. [Two peoples sharing a homeland](who-decides-when-two-peoples-share-a-homeland.md) compares a common school with separate programmes and shows how funding can undo a formal promise of control.
 
 ## From a claim to an arrangement
 
-Recognising a community's interest is different from deciding which powers it should exercise. The following pages describe the available institutional forms. The application, assessment and safeguarding framework is set out in **Applying self-determination: powers, procedures and safeguards**.
+Recognising a community's interest is different from deciding which powers it should exercise. The following pages describe the available institutional forms. The application, assessment and safeguarding framework is set out in [Applying self-determination: powers, procedures and safeguards](applying-self-determination-powers-procedures-and-safeguards.md).
+
+Lower costs can let [a small district](../superintelligence-and-nations/automation-and-migration.md) do its own analysis. Check that it can retain records and replace a shared supplier, and agree how to handle costs imposed on neighbours.

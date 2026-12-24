@@ -6,192 +6,22 @@ description: >-
 
 # National culture
 
-National culture covers a wide range of beliefs, practices, institutions and forms of expression. The following catalogue is not exhaustive. Its purpose is to show the different cultural aspects that a population may want to preserve and protect.
+National culture covers a wide range of beliefs, practices, institutions and forms of expression. The following table is not exhaustive. It shows what a population may want to preserve and protect, and helps to separate things that are often bundled together. A people might agree on its language and music and disagree about family roles or religion.
 
-## Core beliefs and values
+| Area | What it includes |
+| --- | --- |
+| Core beliefs and values | Shared values, moral norms, belief systems, religious traditions and ideas about right and wrong. Views on individualism and collectivism. Attitudes towards authority, fairness and justice; freedom, equality, duty and responsibility; time, change and tradition; and risk, success, competition and meritocracy. |
+| Identity and collective meaning | National identity, shared history, collective memory, national narratives, patriotism and symbols of belonging. Ideas about "who we are" as a people and stereotypes about national character. Mythologies, rituals, taboos and afterlife beliefs. Founding figures, national heroes and martyrs. National achievements, shared victories and traumas. "Golden age" narratives and stories of survival, sacrifice or resistance. Monuments and memorials, national mottos, historical anniversaries and public remembrance practices. |
+| Social organisation and everyday life | Family structures, kinship patterns, the role of extended family and expectations of parents, children and siblings. Marriage expectations, dating norms, child-rearing practices and household division of labour. Gender roles, class and social hierarchy. Community expectations and obligations, neighbour relations, and friendship and relationship patterns. Expectations around ageing and respect for elders. Social etiquette, manners, hospitality norms, gift-giving customs, visiting customs and rules around punctuality. Social distance and personal space. |
+| Language and communication | National language or languages, regional dialects, minority languages, slang and idioms. Communication styles, greeting styles, formal and informal speech, and ways of expressing emotion or disagreement. Nonverbal communication, including gestures, eye contact, facial expressions, touch and personal space. Storytelling traditions, humour, and proverbs and sayings. |
+| Traditions, customs and ritual life | Customs, rituals, ceremonies and everyday routines with symbolic importance. Life-cycle events such as birth, marriage and funerals. Religious observances, seasonal traditions, seasonal feasts, festivals and New Year rituals. National holidays, national day celebrations and commemorations. Ritual clothing. |
+| Arts and symbolic expression | Literature, poetry, music, dance, theatre and film. Visual arts, sculpture, crafts and folk art. Architecture, design styles, fashion and traditional dress. |
+| Food and material culture | Cuisine, eating habits, food taboos, meal structure, cooking methods, traditional dishes and shared dining practices. Clothing, housing styles, interior decoration, tools and technologies, and everyday objects with cultural significance. |
+| Institutions and public life | Education systems, government institutions, media institutions and religious institutions. Political culture, legal traditions, military traditions, civic values and public ceremonies. Volunteerism and civic participation. Economic culture, work ethic and business norms. |
+| Historical and geographic influences | Geography, climate and relationships to land and the environment. Migration history, colonial history and historical turning points. Wars and conflicts. Trade and outside influences. Urban and rural life and regional variation. |
+| Popular and contemporary culture | Popular music, television, and film and streaming culture. Social media behaviour, internet culture, celebrity culture and youth culture. Sports, fashion trends, consumer habits and contemporary public debates. |
 
-These are underlying ideas that shape how people think and behave:
-
-* Shared values.
-* Moral norms.
-* Belief systems.
-* Religious traditions.
-* Ideas about right and wrong.
-* Views on individualism and collectivism.
-* Attitudes toward authority, fairness and justice.
-* Attitudes toward freedom, equality, duty and responsibility.
-* Attitudes toward time, change and tradition.
-* Attitudes toward risk, success, competition and meritocracy.
-
-## Identity and collective meaning
-
-These give people a sense of belonging to the nation:
-
-* National identity.
-* Shared history.
-* Collective memory.
-* Mythologies, rituals, taboos and afterlife beliefs.
-* National narratives.
-* Patriotism.
-* Symbols of belonging.
-* Ideas about "who we are" as a people.
-* Founding figures, national heroes and martyrs.
-* National achievements, shared victories and traumas.
-* Monuments and memorials.
-* National mottos.
-* Historical anniversaries.
-* Stereotypes about national character.
-* "Golden age" narratives.
-* Stories of survival, sacrifice or resistance.
-* Public remembrance practices.
-
-## Social organisation and everyday life
-
-These shape daily behaviour and social relationships:
-
-* Family structures.
-* Kinship patterns.
-* Gender roles.
-* Class and social hierarchy.
-* Community expectations and obligations.
-* Social etiquette.
-* Manners.
-* Hospitality norms.
-* Friendship and relationship patterns.
-* Child-rearing practices.
-* Expectations around ageing and respect for elders.
-* Marriage expectations.
-* Dating norms.
-* Household division of labour.
-* Expectations of parents, children and siblings.
-* The role of extended family.
-* Neighbour relations.
-* Social distance and personal space.
-* Gift-giving customs.
-* Visiting customs.
-* Rules around punctuality.
-
-## Language and communication
-
-Culture can be strongly expressed through communication:
-
-* National language or languages.
-* Regional dialects.
-* Minority languages.
-* Communication styles.
-* Greeting styles.
-* Gestures, eye contact, facial expressions, touch and personal space.
-* Formal and informal speech.
-* Nonverbal communication.
-* Storytelling traditions.
-* Humour.
-* Proverbs and sayings.
-* Ways of expressing emotion or disagreement.
-* Slang.
-* Idioms.
-
-## Traditions, customs and ritual life
-
-These are repeated practices that express cultural meaning:
-
-* Customs.
-* Rituals.
-* Ceremonies.
-* Life-cycle events such as birth, marriage and funerals.
-* Religious observances.
-* Seasonal traditions.
-* National holidays.
-* Festivals.
-* Commemorations.
-* Everyday routines with symbolic importance.
-* New Year rituals.
-* Seasonal feasts.
-* National day celebrations.
-* Ritual clothing.
-
-## Arts and symbolic expression
-
-These reflect how a nation expresses beauty, meaning and identity:
-
-* Literature.
-* Poetry.
-* Music.
-* Dance.
-* Theatre.
-* Film.
-* Visual arts.
-* Sculpture.
-* Crafts.
-* Folk art.
-* Fashion and traditional dress.
-* Architecture.
-* Design styles.
-
-## Food and material culture
-
-These include physical objects and practical expressions of culture:
-
-* Cuisine.
-* Eating habits.
-* Food taboos.
-* Meal structure.
-* Cooking methods.
-* Traditional dishes.
-* Shared dining practices.
-* Clothing.
-* Housing styles.
-* Tools and technologies.
-* Interior decoration.
-* Everyday objects with cultural significance.
-
-## Institutions and public life
-
-National culture is also shaped by formal structures:
-
-* Education systems.
-* Political culture.
-* Legal traditions.
-* Civic values.
-* Government institutions.
-* Military traditions.
-* Public ceremonies.
-* Media institutions.
-* Religious institutions.
-* Economic culture.
-* Work ethic.
-* Business norms.
-* Volunteerism and civic participation.
-
-## Historical and geographic influences
-
-Culture develops in relation to place and past experience:
-
-* Geography.
-* Climate.
-* Relationships to land and the environment.
-* Migration history.
-* Colonial history.
-* Wars and conflicts.
-* Trade and outside influences.
-* Urban and rural life.
-* Regional variation.
-* Historical turning points.
-
-## Popular and contemporary culture
-
-These include modern and changing forms of shared culture:
-
-* Popular music.
-* Television.
-* Film and streaming culture.
-* Social media behaviour.
-* Internet culture.
-* Celebrity culture.
-* Sports.
-* Youth culture.
-* Fashion trends.
-* Consumer habits.
-* Contemporary public debates.
+Many of these change within a generation and few belong to one nation alone. Before protecting any of them, ask who still practises it, who wants it to continue and whether [people are passing it on](cultural-continuity-transmission-and-change.md).
 
 ## Diversity within national culture
 
@@ -205,3 +35,9 @@ National culture is rarely uniform. Differences may exist between:
 * Generations.
 * Urban and rural communities.
 * Social classes.
+
+## Whose account of the culture counts?
+
+Suppose a fishing community proposes a regional festival. A museum wants the oldest documented songs. Working crews prefer a newer bilingual repertoire. People whose families left the port remember a third version. Each can document a connection. Choosing one for a state ceremony need not decide which the others can teach.
+
+Give each account a place in the archive, record who selected the public programme and make funding decisions open to challenge. Ask children which versions they still use. [Cultural continuity](cultural-continuity-transmission-and-change.md) can coexist with disagreement over which practices to carry forward.

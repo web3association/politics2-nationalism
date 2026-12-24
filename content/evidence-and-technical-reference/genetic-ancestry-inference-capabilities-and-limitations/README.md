@@ -1,152 +1,41 @@
 ---
-description: >-
-  What genetic testing can and cannot establish about ancestry, including the
-  role and accuracy of reference panels.
+description: "How family relationships differ from population estimates and why a reference panel can change the answer."
 ---
 
 # Genetic ancestry inference: capabilities and limitations
 
-Genetic testing has two principal proposed roles in ancestral verification. The first is examining direct lineage and family relationships. This can help verify descent and compare genetic findings with documentary evidence. The second is comparing an individual's genetic markers with a reference population to estimate ancestral connections. These are related but distinct tasks.
+A family wants to know whether a named grandparent lived in Northvale when the port was founded. A laboratory can sometimes help establish a biological relationship between relatives who agree to a comparison. A population estimate can tell the family something about similarities to sampled people. Neither result puts the grandparent at the port on that date.
 
-## Genetic data and genetic analysis
+## Three different questions
 
-Genetic testing can be divided into:
+| Question | Relevant evidence | What remains open |
+| --- | --- | --- |
+| Who was recorded as a parent? | Birth, adoption and other [family records](../documentary-genealogy-and-historical-records.md) | Some records are incomplete or refer to a different person with the same name. |
+| How closely are these people biologically related? | Patterns of DNA shared by consenting relatives | More than one relationship can fit a pattern. Legal parenthood and upbringing can follow a different path. |
+| Which sampled populations do parts of a person's DNA resemble? | Comparison with a reference panel | A source population may be missing. Similarity cannot establish citizenship, culture or residence. |
 
-1. **Data collection:** Laboratory methods producing markers or sequences.
-2. **Analysis:** Statistical and comparative methods interpreting those data.
-
-A laboratory test does not by itself determine the final ancestry conclusion. The result depends on the analytical method and the populations used for comparison. The collection methods are described in **Genetic data collection methods**. The interpretive methods are described in **Genetic analysis approaches**.
+[MedlinePlus explains the different kinds of ancestry test](https://medlineplus.gov/genetics/understanding/dtcgenetictesting/ancestrytesting/). The data collected limit what can be asked. The analysis determines how the comparison is made.
 
 [genetic-data-collection-methods.md](genetic-data-collection-methods.md)
 
 [genetic-analysis-approaches.md](genetic-analysis-approaches.md)
 
-## Direct lineage
+## What goes into a reference panel?
 
-Direct lineage methods can help establish relationships between particular people. They may support:
+A reference population is the group a researcher wants to study. A reference panel consists of the samples used to represent it. A panel of present-day volunteers whose grandparents all lived near one another can help answer a question about local historical patterns. It leaves out many mobile families and may underrepresent displaced people.
 
-* Parent-child relationships.
-* Close kinship.
-* Paternal-line connections.
-* Maternal-line connections.
-* Family-tree reconstruction.
+[Leslie and colleagues' study of Britain](https://doi.org/10.1038/nature14230) illustrates how selecting people by their grandparents' birthplaces can reveal regional patterns. The criteria for that study served a research purpose. They would exclude many members of a contemporary public electorate.
 
-This can help evaluate documented genealogy and identify samples suitable for a reference panel. However, a single paternal or maternal line represents only one pathway within a person's wider ancestry.
+Reference groups are chosen by people. The [National Human Genome Research Institute](https://www.genome.gov/about-genomics/policy-issues/population-descriptors-in-genomics) explains why geography, ethnicity, race and genetic ancestry answer different questions. A historical people can include several lineages, adopted members and families living elsewhere.
 
-## Population comparison
+## Why can an estimate change?
 
-Population-level methods compare genetic patterns with reference groups. They can examine:
+Suppose the panel covers only the coast and an inland district. A family from a neighbouring island resembles the coastal sample more closely. Adding island families could shift the estimated shares substantially. Nobody acquired a new grandparent when the panel changed.
 
-* Genetic similarity.
-* Population structure.
-* Shared ancestry.
-* Admixture.
-* Historical relationships.
-* Regional subgroups.
+Ask which groups were available, how the samples were chosen, which relationships among volunteers were allowed and how the estimate changed under other reasonable choices. [Guidelines on ancestry inference](https://pmc.ncbi.nlm.nih.gov/articles/PMC9926022/) recommend reporting the method, assumptions, uncertainty and limitations. [A review of the evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12336972/) explains why the closest available match can still be distant from a person's ancestors.
 
-In the proposed membership system, these comparisons would help estimate an individual's connection to the historical population.
+## Which result could affect a decision?
 
-## Reference populations and reference panels
+Where a legal relationship is what counts, start with the record of that relationship. If a particular biological link matters and a family asks for help, explain the limits and the [privacy consequences for relatives](../sensitive-data-consent-and-privacy.md). A percentage reported by a supplier cannot be substituted for a percentage of qualifying ancestors in a family tree.
 
-A reference population is the historical population being used as the basis for comparison. A reference panel is the dataset of genetic samples intended to represent that population. The population must be defined before the panel is built. That definition cannot be established through genetics alone. Historical, legal, demographic and genealogical evidence would also be required.
-
-## Establishing a panel
-
-Commercial ancestry services already maintain reference panels, but their datasets are generally not publicly available. A proposed public system would therefore need either:
-
-* A new panel.
-* Collaboration with an existing provider.
-* Some combination of existing data and new collection.
-
-Building a panel introduces costs and practical difficulties. Using commercial data raises privacy issues and questions about the agreements governing its use.
-
-## Coverage and accuracy
-
-A panel intended to represent an entire historical population needs sufficient coverage. It may otherwise underrepresent regions, families, social classes and historical subgroups. Knowledge of external populations also matters. A person's connection to one group is easier to interpret where the system can compare that group with relevant neighbouring and more distant populations.
-
-## Uncertainty
-
-Genetic ancestry estimates are not perfectly exact measurements. Their reliability depends on:
-
-* The reference panel.
-* The analytical method.
-* Sample quality.
-* Population coverage.
-* Similarity between neighbouring populations.
-
-Some cases may be relatively clear. Others may be borderline or unresolved. The proposed system therefore distinguishes between inclusion, exclusion and cases requiring further evidence.
-
-## Updating evidence
-
-Reference panels may need revision as new samples and historical evidence become available. Adding or removing reference samples can change previous estimates. If results are used to issue credentials, panel changes may also require:
-
-* Retesting.
-* Updated results.
-* Credential changes.
-* Rules about existing status.
-* Appeals.
-
-These administrative questions are addressed in **Proposed ancestry verification: assumptions, errors and review**.
-
-## Additional information from genetic testing
-
-The source also identifies opportunities to obtain information beyond ancestry. A broader testing service could potentially provide information about health, traits, family origins and inherited conditions.
-
-## Health risks
-
-Testing may identify variants associated with increased risks of:
-
-* Some cancers.
-* Heart conditions.
-* Alzheimer's disease.
-* Cholesterol-related conditions.
-* Blood-clotting conditions.
-* Iron-processing conditions.
-
-It may also identify inherited conditions that could be passed to children, such as cystic fibrosis or sickle cell disease.
-
-## Medication response
-
-Genetic information may indicate:
-
-* Whether a person processes particular drugs quickly or slowly.
-* Increased risk of certain side effects.
-* Whether medication choice or dosing requires special consideration.
-
-Examples include some antidepressants, pain medicines, blood thinners and anaesthesia-related drugs.
-
-## Traits
-
-Testing may provide information about traits such as:
-
-* Lactose intolerance.
-* Caffeine sensitivity.
-* Alcohol-flushing tendencies.
-* Ability to detect particular tastes.
-
-## Family origins
-
-Beyond broad population membership, testing can help investigate family origins and construct family trees.
-
-## Reproductive information
-
-Testing may identify:
-
-* Carrier status for recessive conditions.
-* Whether both partners carry variants associated with the same condition.
-* Some information relevant to fertility.
-* Inherited reproductive disorders.
-
-## Rare but consequential findings
-
-Some results may concern conditions where early action matters. Examples include:
-
-* BRCA1 and BRCA2 variants associated with breast and ovarian cancer risks.
-* Lynch syndrome risks.
-* Certain inherited heart-rhythm disorders.
-
-## An expanded public screening service
-
-The infrastructure developed for ancestry verification could also support a wider public health screening service. This could provide information about ancestral history, family relationships, traits and health risks.
-
-However, the governance of additional uses is a separate question from the original ancestry assessment. The relevant privacy and consent considerations are addressed in **Sensitive data, consent and privacy**.
+If an updated result casts doubt on a finding, invite the family to correct it. [Review the specific evidence](../proposed-ancestry-verification-assumptions-errors-and-review.md) without jeopardising existing rights. A population comparison supplies no test of [someone's capacity to take part in a culture](../../superintelligence-and-nations/interpreting-group-differences.md).

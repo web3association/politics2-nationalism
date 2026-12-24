@@ -123,16 +123,10 @@ Some facilities are tied to citizen-specific political rights, nationality proce
 
 Some infrastructure is privately owned and may not be required to provide universal access. A state may choose to extend access beyond what migrants need for ordinary life, but this is a separate policy decision.
 
-## A practical migrant-rights framework
+## When can a service depend on contributions?
 
-A workable framework should distinguish:
+Suppose a nurse invited to Northvale needs urgent care in her first month. A rule based on last year's local taxes records no contribution. Apply a minimum of protection, emergency treatment and access to a remedy immediately. Apply published rules for insurance or reimbursement afterwards. A dispute over who pays should not prevent necessary treatment. Compare the cost of coverage from arrival, an employer premium and a waiting period for an optional contributory benefit.
 
-1. Basic human protections.
-2. Work-related rights.
-3. Contribution-based benefits.
-4. Status-based entitlements.
-5. Citizen-only political rights.
+Now assume the clinic has 1,000 routine appointments and demand for 1,050 each month. The nurse enables 120 more appointments. New households add demand for 90. The shortage falls from 50 to 20. If there is no room or interpreter for half the additional sessions, capacity rises by only 60 and the shortage grows to 80. Count people who could not get an appointment as well as those treated. Compare with adding rooms or training staff already in the district.
 
-Migrants should be protected from exploitation and able to live lawfully and productively. Capacity-constrained reciprocal equal treatment is proposed here as a basis for access to essential services and infrastructure. Fair opportunities in non-security-sensitive employment provide another important foundation.
-
-Beyond these rights, the population and government can decide which additional services, subsidies or accommodations to provide. The appropriate arrangement depends on capacity, cost, contribution and public support.
+Separate the minimum owed to everyone, workplace rights, benefits earned through contributions and political membership. Match waiting periods to the benefit in question, recognise care outside paid work and publish how a household challenges an error. Fund urgent provision from the existing service budget with a named authority responsible for shortfalls. [Service capacity](../governance-cohesion-and-national-policy/public-resources-economic-policy-and-service-capacity.md) can justify changes to future recruitment. It cannot settle [who should be a citizen](residence-citizenship-and-national-belonging.md).

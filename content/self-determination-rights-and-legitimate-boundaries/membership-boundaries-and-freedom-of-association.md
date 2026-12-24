@@ -20,95 +20,23 @@ This is not necessarily a judgement that outsiders are bad or incapable. A group
 
 Financial gain, greater output or additional talent therefore does not automatically outweigh privacy, shared history, compatibility, founding principles or continuity.
 
-## Couples and households
+## Couples, households and friendships
 
-Imagine a couple living in a two-bedroom home. A sociable friend offers to rent the spare room, pay good rent and share household work. The couple declines. They value privacy, intimacy and having a home together more than the additional income or assistance. Their spare room is not an invitation, and the friend's suitability does not create a vacancy they are obliged to fill.
+A couple can decline to share their home even if a lodger offers enough to pay the mortgage. A group of friends may stop inviting a person to dinner. Intimacy and a choice of companions are part of what makes these relationships valuable. A duty to accept every willing participant would change the relationship itself.
 
-**Boundaries**
-
-The boundary protects a particular relationship and domestic environment. The couple can speak privately, establish routines and spend time together without accommodating another resident. Even an excellent housemate would change those conditions.
-
-Their preference does not require them to dislike the friend. Enjoying someone's company is different from wanting to share a household with them. A boundary would provide little protection if every beneficial offer created an obligation to reconsider it.
-
-**Association and disassociation**
-
-Each partner freely chooses the relationship and can end it. They may associate with other people as friends without making those people members of their household or romantic relationship. An outsider cannot join simply by wanting to participate or demonstrating that they would be a good partner or housemate.
-
-The couple may be entirely happy as they are. They do not need to create an application process, a waiting period or a set of conditions through which someone can eventually become a partner. Ending an existing relationship can nevertheless create responsibilities involving property, tenancy or children. Disassociation does not erase those obligations.
-
-**Exclusion**
-
-A monogamous relationship excludes additional romantic partners by definition. A household can also remain closed to additional residents. Exclusion is not an accidental feature of these arrangements. It protects the intimacy, privacy and shared life for which they exist.
-
-The couple can be selective about friendship and even more selective about cohabitation. They may decide that no additional resident, however agreeable, fits what they want.
-
-Other relationship structures are possible, but they also depend on boundaries and consent. The relevant principle is that membership is not something an outsider can earn unilaterally by satisfying their own idea of reasonable conditions.
-
-## Private friendship groups
-
-Imagine friends who met at university and have held fortnightly games nights for years. They share memories, routines and jokes. They recently befriended someone they all like and invite that person to parties, but keep certain games nights for the original group. They are not looking to expand every part of their shared social life.
-
-**Boundaries**
-
-Their boundary protects a particular relationship and shared history. They may want to revisit familiar experiences without explaining every reference, changing the group's dynamics or accommodating another person's preferences.
-
-Different occasions can have different boundaries. A large party may welcome newcomers while an annual reunion or regular games night remains restricted. The group can value new friendships without turning every established gathering into an open invitation.
-
-**Association and disassociation**
-
-Members can form new friendships, invite newcomers to some activities or gradually include them in the wider group. They can also withdraw, stop attending or end friendships. The group may stop inviting someone whose conduct repeatedly undermines trust or enjoyment.
-
-These changes often happen through mutual willingness rather than formal membership procedures. A person may be friendly, reliable and enjoyable company without becoming part of every friendship circle. There need not be a reasonable pathway into a particular gathering if its participants want to keep it as it is.
-
-**Exclusion**
-
-Most people are excluded from a private friendship group's activities by default. Its members do not need to assess everyone who might enjoy joining. Selectivity protects familiarity, trust, manageable group size and the character of particular occasions. Adding another person can change the experience even when that person has no objectionable qualities.
-
-A newcomer can become a genuine member of the present-day group if the friendship develops. They cannot retroactively share the original members' university experience, and becoming a friend does not automatically confer access to every private event. Exclusion can therefore preserve an existing relationship without preventing all future relationships.
+The position changes if the lodger has already signed a lease, a child depends on the household or the friends control access to the only road into the village. A duty towards someone can survive the end of a personal association.
 
 ## Professional sports teams
 
-Imagine a successful professional football team with a settled squad, strong coordination and clearly defined roles. Several talented players would like to join. Some could improve particular aspects of performance, attract publicity or increase commercial revenue. The club nevertheless decides not to recruit them because it is satisfied with its squad and does not want to disrupt its balance. The existence of available talent does not mean the team needs more players.
+A team with one vacancy may choose a goalkeeper over a more accomplished forward. Selection serves a purpose. A transfer policy that favours local trainees might encourage investment in coaching but also limit the team's choice. Ask whether the aim is to win next season or develop a local team over a decade.
 
-**Boundaries**
-
-The team's boundary protects a specific competitive purpose. Its effectiveness depends not only on individual ability, but also on a workable squad size, complementary roles, tactical understanding, fitness and reliability, discipline, trust, cooperation and shared expectations.
-
-A team is not simply a collection of the greatest possible number of talented individuals. An excellent player may still be unsuitable for its tactics, undermine its balance or duplicate a role already filled. Its boundary allows it to preserve the combination that makes the team function.
-
-**Association and disassociation**
-
-Players may seek trials or contracts, and the club can decide whether it wants to recruit. Neither side must agree merely because a relationship could offer some benefit. The club may recruit for a specific need, decline further recruitment or maintain a settled squad for an extended period.
-
-Players can leave and contracts can end, subject to their terms and applicable rules. A team can also reconsider an association when performance, conduct or its requirements change. However, existing commitments matter. Selectivity does not allow the club to disregard contracts or fair procedures.
-
-**Exclusion**
-
-Exclusion is the normal starting point: almost everyone is outside the squad, including many capable athletes. The team may be extremely selective because admission affects the whole group. Ability is necessary for many roles, but it is not sufficient. Timing, fit, teamwork and an actual vacancy may matter just as much.
-
-The club does not need to offer every interested player a route to membership. It can reject even reasonable proposals because it is already satisfied with its arrangement. Without exclusion, it could not preserve a manageable squad, maintain standards or coordinate its members effectively.
+A league that controls every route into paid sport has more power over an excluded player than one club among many. The availability of a real alternative matters when assessing exclusion.
 
 ## Organisations
 
-Imagine an organic farm founded around organic production. Skilled farmers offer to increase output, but only if it adopts synthetic fertilisers and methods inconsistent with its standards. The farm refuses. Higher profits do not outweigh its founding purpose. It may also decline additional workers who accept its standards if it has no need to expand.
+An association formed to keep a language in use can ask members to conduct meetings in it. Imagine it wins the contract to run the town's only school. A family asking for a place now depends on the association for a public service. The town can protect its teaching mission, fund language support and require fair admission and an appeal. The conditions for joining its committee need a separate defence.
 
-**Boundaries**
-
-Organisational boundaries protect missions, standards and ways of working. Organic production is part of the farm's identity and its promise to customers, not merely an incidental practice. The founders may value environmental stewardship, particular methods or certification.
-
-Abandoning those commitments changes the organisation rather than simply making it more efficient. Boundaries also protect the organisation's ability to determine its size, structure and direction. Growth is not automatically preferable to maintaining an arrangement that already works.
-
-**Association and disassociation**
-
-People can apply, and the farm can assess whether their skills, approach and availability fit its needs. Applicants can accept or reject an offer. The organisation can also decide that it is not hiring. A capable applicant does not create an obligation to invent a role, expand the business or establish a future pathway into employment.
-
-Employees can resign, and employers can end employment subject to contracts, employment law and fair procedures. Partnerships can also be declined or ended under agreed terms. Protecting a mission does not eliminate obligations concerning discrimination, notice, wages or other legal protections.
-
-**Exclusion**
-
-An interested person cannot declare themselves an employee, manager or director. Membership requires an authorised decision. Organisations exclude most people from internal roles by default because unrestricted access would undermine competence, coordination, accountability and confidential information.
-
-Highly functioning organisations may be particularly selective. They need not accept every capable person, and they may prefer not to change their membership at all. Unlike participation in a historical event, organisational membership can ordinarily be acquired in full: someone who is hired becomes a genuine employee. But the possibility of joining does not mean every outsider must be offered an opportunity to do so.
+A business can also choose whom to recruit, subject to employment law. Once it sponsors a worker's permit it may influence that person's ability to stay in the country. Give [invited workers](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) a way to contest dismissal independent of the sponsor.
 
 ## Nation-states
 
@@ -144,7 +72,7 @@ Entry, settlement and citizenship are distinct arrangements. Permission for one 
 
 In this sense, non-membership is the starting point. Admission occurs through the country's rules, permission or an applicable entitlement.
 
-The argument made here is that a nation should not face an open-ended obligation to create settlement or citizenship pathways for every willing outsider. Subject to its existing obligations, it should be able to decide that it wants fewer new associations or no additional discretionary settlement.
+A nation should not face an open-ended obligation to create settlement or citizenship pathways for every willing outsider. Subject to its existing obligations, it should be able to decide that it wants fewer new associations or no additional discretionary settlement.
 
 A population may be satisfied with its existing community. It need not regard every shortage or economic opportunity as a reason to redefine that community.
 
@@ -172,7 +100,7 @@ Political communities need some ability to reconsider associations rather than t
 
 Allowing governments to discard citizens whenever preferences change would make everyone's status insecure. Disassociation therefore requires meaningful justification and attention to existing commitments.
 
-A distinct ancestral population may argue that reclaiming sovereignty and self-determination justifies changing a previous political association. Indigenous status or stronger historical ties may also be advanced as grounds for priority. These claims require separate consideration of the rights and circumstances of everyone affected. The detailed questions are addressed in **Existing citizenship, denaturalisation and security of residence**.
+A distinct ancestral population may argue that reclaiming sovereignty and self-determination justifies changing a previous political association. Indigenous status or stronger historical ties may also be advanced as grounds for priority. These claims require separate consideration of the rights and circumstances of everyone affected. The detailed questions are addressed in [Existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 **National exclusion**
 
@@ -215,10 +143,6 @@ Immigration policy, local variation, regional arrangements and voluntary associa
 
 ## Boundaries and liberalism
 
-A criticism of liberalism is that its emphasis on equality can overlook differences and their effects on groups. Differences in identity, culture and capabilities may affect cohesion and productivity. Giving those differences insufficient attention does not remove their consequences.
+A population should be able to debate lower discretionary immigration openly and weigh continuity alongside prospective gains from recruitment. A serious objection is that a rule protecting insiders' freedom to associate may leave outsiders with little choice over where they can be safe, work or live with family. Consider the effect if every neighbouring state adopted the rule.
 
-The argument here is that an electorate opposing large-scale immigration should be able to express that preference and pursue selective admission policies within its governing obligations. Prospective economic gains or outsiders' desire to join should not automatically override the existing population's interest in continuity. Otherwise, membership can become an open-ended duty to associate rather than a decision the political community meaningfully controls.
-
-At the same time, groups can make mistakes, preferences can change and existing associations create responsibilities.
-
-The objective is therefore not unrestricted exclusion. It is a balance in which communities can maintain meaningful boundaries and decline unwanted expansion while respecting established rights and avoiding unnecessary exclusion or statelessness.
+The strongest disagreement often concerns people already invited. A community that has relied on [the same workers for decades](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) has continuing obligations to them. Compare [liberal arguments for national discretion and for a route to citizenship](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md).

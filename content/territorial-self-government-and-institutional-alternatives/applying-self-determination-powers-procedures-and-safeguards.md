@@ -21,7 +21,7 @@ This is a proposed framework rather than a description of what existing laws per
 
 **Community self-organisation**
 
-Community self-organisation concerns private and shared assets, activities and collaboration. Participants remain within existing political arrangements and have no general authority over surrounding residents. The available forms are described in **Local communities and voluntary associations**.
+Community self-organisation concerns private and shared assets, activities and collaboration. Participants remain within existing political arrangements and have no general authority over surrounding residents. The available forms are described in [Local communities and voluntary associations](local-communities-and-voluntary-associations.md).
 
 **Political self-determination**
 
@@ -171,16 +171,11 @@ Mutually agreed arrangements should be pursued first. A community could offer to
 
 An independent process should address intimidation or harassment. This includes efforts to drive residents out and deliberate misconduct intended to undermine the community. Ordinary disagreement should be distinguished from threats, obstruction and unlawful conduct. Neither support for autonomy nor opposition to it should excuse misconduct.
 
-## Situational coercive powers
+## When can an authority compel someone to move?
 
-Coercive authority should be considered separately from ordinary community development. It may be proposed where serious threats, persistent conflict or particular preservation claims cannot reasonably be addressed through voluntary or less restrictive measures. Different situations require different justifications. The following should not be treated as interchangeable:
+Separate an emergency evacuation from permanent acquisition of land for essential infrastructure. Each needs lawful authority, evidence of necessity, a way to challenge the decision and a remedy for harm. An evacuation should end as soon as safe return is possible. A permanent acquisition needs a case for that site, assessment of other routes and fair arrangements for people losing homes or livelihoods.
 
-* Emergency evacuation.
-* Acquisition for essential infrastructure.
-* Restrictions following individual misconduct.
-* Compulsory relocation intended to protect a community.
-
-Recognising autonomy does not automatically authorise any of these measures.
+Neither power follows from a community's wish to choose its members.
 
 ## Restrictions following individual misconduct
 
@@ -190,14 +185,7 @@ Any removal power would require a specific legal basis rather than being exercis
 
 ## Relocation of people who have caused no harm
 
-Compulsory relocation of people who have caused no harm requires a particularly strong justification. A preservation claim should identify:
-
-* The specific threat.
-* Why voluntary arrangements are insufficient.
-* Why other forms of autonomy would not address the problem.
-* Why the proposed measure is proportionate.
-
-A preference for greater exclusivity does not, by itself, complete that justification.
+Do not force families to move to achieve a preferred ancestry mix or give one side a majority. A compensation offer gives them a choice only if they can refuse and continue to live safely with ordinary access to work, schooling and public services. A disputed historical title needs adjudication and a remedy suited to the loss. A vote to exclude neighbours cannot decide that title.
 
 ## Authorisation and review
 
@@ -214,14 +202,14 @@ Any authorisation should specify its scope. Emergency measures require prompt in
 
 ## Compensation and responsibility for costs
 
-Where relocation is authorised for a community's benefit, that community should ordinarily bear the associated costs. Compensation could include:
+Where land is acquired for essential infrastructure, the authorities that benefit should ordinarily bear the costs. The same applies to a community that offers to help willing residents move. Compensation could include:
 
 * An above-market purchase price.
 * Moving expenses.
 * Replacement accommodation.
 * Support for future rent.
 
-Compensation can address losses and discourage unnecessary applications. It does not independently establish that displacement is justified. Questions involving national citizenship deprivation or international departure are addressed separately in **Existing citizenship, denaturalisation and security of residence**.
+Compensation can address losses and discourage unnecessary applications. It cannot justify a move intended to change who lives in an area. Questions involving national citizenship deprivation or international departure are addressed separately in [Existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 ## Competing claims
 
@@ -231,9 +219,7 @@ A strong connection to a place may justify protecting or managing it without est
 
 ## Long-term change
 
-Autonomy arrangements need procedures for amendment, leadership disputes, community divisions, institutional failure and changes in responsibility. These procedures should explain when external intervention is justified.
-
-Where possible, remedies should address the particular failure rather than automatically withdraw the entire autonomy arrangement.
+Put a review date in the agreement. Allow members, other residents and neighbouring authorities to propose amendments. Record decisions requiring separate consent and how to resolve disputes about whether a proposal touches a protected power. If consent fails, maintain the existing guarantee, fund essential services and publish the unresolved alternatives. Give the next generation a peaceful way to reopen them.
 
 ## Accountability and security of recognition
 
@@ -253,7 +239,7 @@ There should be a clear route for communities to seek recognition and additional
 * Territorial jurisdiction.
 * Sovereignty.
 
-A strong claim in one category does not automatically establish a claim in the others. The general constitutional and legislative context is discussed in **Constitutional change, consent and democratic legitimacy**.
+A strong claim in one category does not automatically establish a claim in the others. The general constitutional and legislative context is discussed in [Constitutional change, consent and democratic legitimacy](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
 ## Overall objective
 

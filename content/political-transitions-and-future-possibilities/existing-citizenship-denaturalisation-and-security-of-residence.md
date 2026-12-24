@@ -1,67 +1,56 @@
 ---
-description: >-
-  Whether and when existing citizenship could change, the case against
-  denaturalisation and the security of current residents.
+description: "How to protect existing citizens and residents, handle disputed evidence and keep a change of rules from leaving anyone stateless."
 ---
 
 # Existing citizenship, denaturalisation and security of residence
 
-Changing future admission rules is different from changing the status of people already living in a country. Existing citizens and long-term residents have established legal positions, family relationships and expectations. A transition between political systems therefore needs to consider not only the preferred future membership rule but also how existing arrangements will be handled.
+A decision about whom to invite next year can change future settlement. Cancelling the status of someone who came under earlier rules changes the terms on which that person has already built a life. Require the authority seeking that change to explain and establish its justification.
 
-## When can existing citizenship change?
+## Why reopen a past decision?
 
-Groups have the right to associate with one another and to end an association. A nation seeking ancestral self-determination may therefore reconsider whom it recognises as a citizen. That choice matters when groups no longer wish to share a government.
+A historical people may consider earlier recruitment and naturalisation policies an exercise of power without its consent. If those decisions changed the electorate, the people most opposed to them may never again command a majority. A rule that leaves every earlier decision untouched can therefore preserve a serious loss of self-government.
 
-Revising the rules for future citizens is one decision. Applying those rules to people who already hold citizenship is another. Existing citizens rely on their status for political rights, legal protection and a secure place to live. Under the proposal, any decision to withdraw a person's citizenship would require an individual review and confirmation that the person already holds another secure nationality.
+Investigate who authorised the policy, what was promised and what powers the community lost. Put future recruitment under accountable control. Restore a wrongfully removed institution, recognise a claim to land or negotiate [protection against further transfers](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) where appropriate. These remedies do not restore a past demographic majority. But withdrawing status from lawfully admitted families would make them bear the cost of decisions by previous governments. A lack of consultation then cannot establish wrongdoing by those families.
 
-## Why a population might seek change
+## Would stronger ancestral ties elsewhere be enough?
 
-A historically homogeneous population may become substantially more diverse after an extended period of immigration and naturalisation. Arrangements initially accepted may later become disputed because of:
+Suppose a more capable service finds a citizen's grandparents in another country's records. The citizen has a second passport but has always lived and voted here. The result might help establish a family connection. It cannot show that the citizen consented to give up their nationality or that the state may take it away.
 
-* Cultural differences.
-* Institutional pressures.
-* Changes in political influence.
-* Cumulative demographic effects.
-* Changing preferences.
+For states bound by the [1961 Convention on the Reduction of Statelessness](https://www.unhcr.org/rs/sites/rs/files/legacy-pdf/UNStatelessnessConvention1961eng.pdf#page=5), Article 9 prohibits deprivation of nationality on racial, ethnic, religious or political grounds. Holding another nationality does not remove that prohibition. Examine what the proposed criterion actually does, including whether a rule described as ancestral operates on ethnic grounds. Check the applicable constitution, law and treaty obligations before considering any change.
 
-A historical population may then seek a different political or demographic direction. Sustained support for such a change should be able to find political expression.
+A state could instead recognise historical communities, support their language and devolve decisions while preserving existing citizenship. That leaves the historical population without exclusive power over national decisions. It also lets people whose status is at stake help decide the rules. Prefer that approach to reopening citizenship on ancestry alone. Require a separate lawful basis and independent hearing for any proposed deprivation. The authority making the proposal must be open to challenge without using the records in dispute.
 
-## Denaturalisation
+## What is the ground for changing status?
 
-Denaturalisation is the revocation of citizenship previously granted through naturalisation. Most states already permit citizenship revocation in limited circumstances.
+| Case | Decision needed |
+| --- | --- |
+| Future application | Publish the new criteria, deal explicitly with pending applications and honour commitments already made. |
+| A missing record or a new ancestry estimate | Correct the evidence. Maintain existing citizenship, ordinary voting rights and residence during review. |
+| Suspected fraud when status was obtained | Identify the material statement and evidence, the applicable law and who was responsible. Hear a reply and appeal. Treat affected relatives' claims separately. |
+| A citizen convicted of a crime | Apply the law to the offence. A shorter family history supplies no further ground for punishment. |
+| Voluntary renunciation or assisted departure | Confirm informed choice without pressure and a secure nationality and destination before giving up existing status. |
 
-The broader proposal considered here is that a historical population may need to reconsider earlier citizenship grants to recover self-determination. From this perspective, treating every grant as permanently irreversible could prevent the community from withdrawing membership from people it no longer considers entitled to participate in its institutions.
+Denaturalisation means withdrawing citizenship previously granted by naturalisation. A power to investigate fraud is especially open to abuse when the government chooses which families to investigate. Publish selection criteria, require independent review, compare correction rates and reopen similarly affected cases. Give the reviewing body authority to restore lost pay, benefits and timely access to elections where feasible.
 
-This would change some peoples established legal status and can lead to risks around conflict, exclusion and insecurity.
+## How can a child avoid statelessness?
 
-## Existing citizens are not merely applicants
+A birth certificate can establish parentage and place of birth while two states still dispute nationality. [UNHCR explains how statelessness arises](https://www.unhcr.org/what-we-do/protect-human-rights/ending-statelessness/about-statelessness). Article 24 of the [International Covenant on Civil and Political Rights](https://www.ohchr.org/sites/default/files/ccpr.pdf) protects birth registration and the child's right to acquire a nationality. Under [Article 1 of the 1961 Convention](https://www.unhcr.org/sites/default/files/2025-02/1961-convention-reduction-statelessness.pdf#page=9), contracting states must provide nationality to a child born on their territory who would otherwise be stateless, at birth or on application under the permitted conditions. Article 8 limits deprivation causing statelessness, with specified exceptions. Article 9 applies independently.
 
-People already recognised as citizens are members under the current legal order. They possess rights and generally have voting power. They are therefore likely to resist reforms that reduce their status, and other citizens may support them on grounds of civic equality. This is one reason a transition from civic to ancestral membership is more difficult than the simpler decision around deciding who may naturalise in the future.
+Adopt a stronger practical safeguard. Make a named registrar responsible at birth, check both parents' nationality laws and obtain written decisions. Where the child would otherwise be stateless, provide nationality in the country of birth from birth. If the facts are disputed, provide immediate documents for residence, schooling and care, a deadline for a reasoned decision and an independent appeal with power to recognise status from birth. A temporary document is no substitute for resolving nationality. Where the law lacks a fallback, legislation and co-operation with the other state may be necessary. Provide support and review in the meantime.
 
-## Historical records and recent naturalisation
+## What if a national credential stops working abroad?
 
-Where a state seeks to reconsider naturalisation from recent decades, existing administrative records may provide broad or near-complete coverage. The task would focus on identifying people for exclusion rather than verifying the ancestry of every person in the country.
+A citizen living abroad cannot renew a travel document after the national identity service suspends a group of digital credentials. A long-term resident using the same service cannot show an employer that their permission to work continues. Neither person has applied for a change of status.
 
-This may be simpler and faster than population-wide ancestral verification. However, reversing recent naturalisation would not by itself establish an enduring ancestry-based membership system.
+Keep existing recognition in place while the evidence is checked. Give the citizen a consular hearing and the resident a local one, with an independent appeal. Consider earlier documents, independently retained decisions and testimony where displacement has destroyed records. Cover the period of review with temporary evidence limited to the purpose at hand. A missing entry by itself should settle neither citizenship nor residence.
 
-It would move the system back toward an earlier population position while leaving future demographic change possible under the remaining civic rules. The documentary methods are examined in **Documentary genealogy and historical records**.
+Test the result with the people who must accept it. Will the receiving authority recognise the document? Can the resident continue working while the office checks? Agree how to resolve a refusal across borders before relying on a single [credential service](digital-identity-consultation-and-democratic-participation.md). A decision to change membership rules requires its own justification and procedure.
 
-## Preserving status while cases are reviewed
+If the difficulty lasts for years, repeated short extensions can leave the same person unable to sign a lease or take a job. Offer durable evidence of the existing decision, fund local and consular review and set a deadline for either office to give reasons for a refusal. [Recognition of a qualification](../superintelligence-and-nations/p-versus-np-and-self-government.md), permission to work and recognition of nationality need separate answers. Keep current status in force while a refusal is challenged.
 
-A transition may encounter people whose ancestral position is unclear. Reasons may include:
+## What if an invitation expires?
 
-* Missing records.
-* Adoption.
-* Historical displacement.
-* Incomplete reference data.
-* Mixed ancestry.
-* Uncertain links to another country.
-
-The proposed approach is that people retain legal status while evidence is reviewed. Possible arrangements include transitional citizenship, permanent residence or another protected legal category. Uncertainty should not be treated as proof that a person belongs nowhere.
-
-## Statelessness
-
-Citizenship deprivation may leave someone without any nationality if no other state recognises them. To avoid this, citizenship should not be revoked unless another secure nationality has already been obtained or is guaranteed through an enforceable arrangement. A connection by ancestry is not the same as an existing legal right to citizenship.
+A published end date, refusal of renewal, revocation during the agreed period and removal of a permanent resident each need a separate decision. [Ten temporary contracts](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) can create reliance that a single visit does not. Do not cancel an indefinite status because preferences change. Preserve independent access to wages, legal advice and review. A grace period, payment of moving expenses or an offer of other accommodation may reduce disruption but cannot supply a lawful ground for removal.
 
 ## Refusal by a receiving state
 
@@ -74,53 +63,8 @@ A state is not automatically required to admit someone merely because their ance
 
 A proposed receiving state may refuse admission or nationality. The state seeking to change membership therefore cannot assume that an ancestral destination is available.
 
-## Alternative receiving arrangements
+Voluntary return requires genuine choice. An agreement with another state to admit someone cannot justify expulsion or compulsory population transfer. Check family unity, safety, lawful grounds, the right to appeal and obligations against [return to serious danger](https://www.unhcr.org/about-unhcr/overview/1951-refugee-convention). Never treat another state's willingness to consider an application as citizenship already held. Preserve an existing nationality even where a treaty would allow a narrower exception that risks statelessness.
 
-When an ancestral state refuses admission, agreements might be negotiated with another state willing to provide secure residence and citizenship. Financial assistance or other compensation could form part of such an agreement.
+## If a territory changes hands
 
-The proposed safeguards are that citizenship be genuine and durable, and admission secured before existing citizenship is removed. Without those guarantees, the arrangement could leave a person stateless or without a secure place to live.
-
-## Repatriation and departure
-
-A historical population may seek the voluntary or compulsory departure of residents it does not regard as members of the ancestral nation. Different measures need to be distinguished:
-
-* Voluntary assisted return.
-* Denaturalisation.
-* Deportation.
-* Compulsory population transfer.
-
-These are not interchangeable arrangements. Any proposed departure requires consideration of the person's legal destination and whether secure residence or citizenship is actually available.
-
-## Residence without citizenship
-
-Long-term or perpetual visas are proposed elsewhere in the analysis as an alternative to naturalisation. They can allow people to live and work in a country without acquiring citizenship.
-
-The potential advantage of this is that visa conditions can be changed, or residence ended, where the historical population's preferences or circumstances change.
-
-However, people may build families and substantial connections while living under such arrangements. The security offered by the visa therefore matters to whether migrants will choose to settle.
-
-## Grace periods
-
-The proposed response to disruption from visa revocation is to provide sufficient time to leave. A grace period could be fixed, variable or related to historical contribution. The purpose would be to reduce sudden disruption to employment, children and family life. The residence arrangements themselves are set out in **Residence, citizenship and national belonging**.
-
-## Political rights and legal residence
-
-A transition might distinguish citizenship from political membership. Some people could retain legal belonging while having more limited national voting or office-holding rights. Such an arrangement may reduce statelessness but create unequal political status. The stricter the national participation rules, the more important that local autonomy, clearly defined rights, appeals, due process and limits on national power become. The proposed boundaries are examined in **Descent-based membership: boundaries and contested cases**.
-
-## Territorial separation
-
-Not every membership dispute needs to be addressed through individual citizenship changes. Where populations have deeply incompatible identities or constitutional aspirations, national separation may be considered. This requires decisions about boundaries, consent, citizenship, property and institutions and minorities remaining within each new jurisdiction. Territorial alternatives are discussed in **Special jurisdictions, free association and independent statehood**.
-
-## Transitional principles
-
-Reclaiming ancestral self-determination could come with several practical requirements:
-
-* Avoid abrupt changes where possible.
-* Define rules and timelines.
-* Provide opportunities to challenge decisions.
-* Retain status during unresolved proceedings.
-* Avoid statelessness.
-* Confirm receiving arrangements rather than assume them.
-* Address legal and international constraints before implementation.
-
-These requirements do not eliminate disagreement about the transition. They form part of the attempt to make a proposed change more stable and administratively workable.
+Agree nationality options, residence, electoral rights, pensions, property, family reunion and recognition of documents before transfer. Include absent and displaced people. Obtain confirmation from each successor authority and keep existing status until guarantees actually operate. Give residents outside both recognised peoples the same way to claim protection. If agreement fails, keep essential services and recognition in force and seek [shared arrangements](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) while the dispute continues.

@@ -6,7 +6,7 @@ description: >-
 
 # Pluralism between and within political communities
 
-The future of nation-states need not involve one form of nationalism replacing all others. Different societies may prefer different combinations of civic institutions, cultural identity and ancestral continuity. A wider range of arrangements could allow people and communities to govern themselves according to their priorities. The principle is that nobody needs to be oppressed by someone else's preference about how the nation is defined.
+The future of nation-states need not involve one form of nationalism replacing all others. Different societies may prefer different combinations of civic institutions, cultural identity and ancestral continuity. A wider range of arrangements could allow people and communities to govern themselves according to their priorities. The test comes when the same decision binds people who prefer different arrangements.
 
 ## Different foundations of national life
 
@@ -14,21 +14,17 @@ Civic nationalism emphasises citizenship, institutions and participation in a sh
 
 ## Different priorities
 
-A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. Some communities may prefer a stricter form, such as blood-and-soil nationalism. These principles can also be combined rather than treated as mutually exclusive.
+A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. Some communities may prefer [a rule that requires both descent and roots in the homeland](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify). These principles can also be combined rather than treated as mutually exclusive.
 
 ## The difficulty of replacing an established model
 
-Changing a civic system into a more restrictive ancestral one can be especially difficult. People who gained citizenship and voting rights under the civic system are likely to oppose reforms that reduce those rights. Revocation of citizenship or political participation can therefore create substantial disputes.
-
-This makes it important to consider alternatives to relying solely on a general election to produce a complete national transition. Local autonomy, constitutional reform, community organisation and other legally recognised processes may provide different routes for expressing preferences.
+A family may have arranged its life around a right of residence or a promise of autonomy. Count the loss of security created by reopening either promise. A new majority can propose a different arrangement for the future. It should [protect existing citizenship](existing-citizenship-denaturalisation-and-security-of-residence.md) and seek agreement before transferring powers guaranteed to a people.
 
 ## The problem with one compulsory solution
 
-Different communities may prefer different arrangements even when they share a country. They may also remain uncertain until they see how those arrangements work. One national model may therefore fail to accommodate the full range of desired ways of life.
+A law treating every community alike can prevent a minority from keeping its own institutions. A law giving every recognised community complete authority over its members can leave a dissenter nowhere to turn. Compare [liberal and nationalist responses](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md) by asking which choices a person or community can actually exercise.
 
-Even where one system produces greater prosperity or stability, some may choose another because they value continuity, openness or autonomy differently. Where alternatives are practical, requiring universal participation in one model limits agency unnecessarily and can become oppressive.
-
-This applies to liberalism as it does to any form of nationalism. Where liberal assumptions about membership are built into law and every community must follow them, people who would define the nation differently have little room to live as they prefer. Communities that want liberal arrangements should keep them, without requiring everyone else to do the same.
+For example, a parent may want the local language school but reject the religious organisation that runs it. Can the school admit the child without demanding a profession of faith? Can families set up another class? Which authority can ensure access if no other school is within reach?
 
 ## Learning between communities
 
@@ -38,9 +34,7 @@ An approach that becomes popular should not automatically eliminate the possibil
 
 ## Protecting historical nations
 
-One long-term objective is to preserve existing historical nations and their distinctive cultures, identities and ways of life. These represent centuries, and sometimes millennia, of inherited memory and social development.
-
-Their disappearance would reduce global human diversity. Ancestral and cultural protections are proposed as ways to preserve that inheritance. At the nation-state level, ancestral nationalism could be a pragmatic way to provide them.
+The loss of a people's only homeland or institutions may be impossible to repair. Secure the powers, land access or teaching provision that members need to continue there. A [shared settlement](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md) may work where families overlap. A territorial arrangement can offer stronger control where a clear boundary has support.
 
 ## Creating room for new societies
 
@@ -55,16 +49,9 @@ They can exist alongside established nations rather than replace them. This crea
 
 ## Pluralism within ancestral societies
 
-If ancestral or cultural continuity becomes the dominant national priority, communities preferring greater openness should still have meaningful room. They may favour:
+Members of a historical people can favour wider migration, civic communities or a new common language. Protect the right to campaign for each, start an association and seek office. A lineage association can set demanding conditions for its own membership. If it also provides the only jobs or housing, examine the [real cost of declining to join](../territorial-self-government-and-institutional-alternatives/local-communities-and-voluntary-associations.md).
 
-* Civic local institutions.
-* More diverse communities.
-* Greater mobility.
-* Experimental forms of participation.
-
-The same commitment to pluralism can also apply to them.
-
-Communities preferring a stricter form than the national one should have room as well. A local or regional area might adopt blood-and-soil nationalism, requiring both descent and rootedness in that place. That is a legitimate choice for the people who want it, provided it is not imposed on those who do not.
+Ask what happens when someone joins more than one people or leaves every association. Retain ordinary rights and access to public services under either choice.
 
 ## Pluralism within civic societies
 
@@ -103,11 +90,7 @@ These arrangements can provide evidence about benefits, limitations and public s
 
 ## Wider adoption
 
-If communities emphasising ancestral continuity prove attractive, more people may choose to participate. That could encourage national debate about changing the balance between civic, cultural and ancestral principles.
-
-The same could happen with stricter forms, such as blood-and-soil nationalism.
-
-Any broader transition would still require legitimate constitutional procedures and safeguards for those preferring another arrangement. Popularity alone does not resolve the status of existing citizens or international obligations.
+Evidence that a settlement attracts families can justify another community examining it. It cannot establish the wishes of residents who stayed away, the feasibility of the same arrangement in a poorer district or the consent of a national electorate. Compare the [results of local trials](local-experimentation-and-evaluation.md) before considering a separate constitutional decision.
 
 ## A collective objective
 

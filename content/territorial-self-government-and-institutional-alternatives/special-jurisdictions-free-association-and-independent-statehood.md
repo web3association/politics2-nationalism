@@ -82,20 +82,29 @@ The powers available depend on the legal arrangement and the wider state's const
 
 ## Freely associated states
 
-A freely associated state is a self-governing political entity maintaining a voluntary formal relationship with another sovereign state. The relationship is normally established through a compact or agreement. The associated state governs its internal affairs while delegating or sharing functions such as:
+In free association, a self-governing community agrees with another state how they will share or delegate particular functions. The [Republic of the Marshall Islands and the United States](https://www.doi.gov/oia/islands/marshallislands) have a Compact of Free Association. The duties depend on the compact. Agree how to fund each service, which decisions require both parties and what survives a termination.
 
-* Defence.
-* Foreign affairs.
-* Citizenship arrangements.
-* Economic support.
+A community may prefer this to devolution if it wants to negotiate as a party to an agreement and retain control over its own institutions. The other state can decline. Without an acceptable offer, test what the community could afford independently.
 
-The Republic of the Marshall Islands is an example of a state with a Compact of Free Association with the United States. Free association allows a political community to retain substantial self-government while maintaining a structured relationship with another state.
+## Independent statehood
 
-## Fully sovereign states
+Independence can give a people final domestic authority over its constitution, citizenship and future admission rules. That matters when control of settlement itself is the disputed power. A small state may still depend on its neighbours for transport, defence or access to work. Cost those dependencies and establish who would be entitled to citizenship before asking people to decide.
 
-There are around 193 widely recognised sovereign states. Some have existed for hundreds of years, and the populations associated with them may have much longer histories.
+## When may a people leave a state?
 
-Sovereignty provides the broadest form of political authority available to a territorial community. However, creating a new sovereign state remains difficult.
+[Theories of secession](https://plato.stanford.edu/entries/secession/) give three main answers.
+
+| View | A people may leave when | Hardest question |
+| --- | --- | --- |
+| Remedy for injustice | The state has done it serious and lasting wrong and nothing less would end it. | Must a people governed fairly stay for ever against its will? |
+| Choice | Most people in a territory want to leave and both states could still govern themselves well. | Could a district inside the new state leave on the same grounds? |
+| National self-determination | It is a nation, or a distinct people, with a claim to its own state. | What happens where two nations claim the same place? |
+
+The answers agree more than they seem to. Each allows a separation both sides accept. Each gives the strongest claim to a people that has suffered lasting injustice, wants to go and has a homeland it can govern. They divide over a people treated fairly that still wants to leave.
+
+Canada offers a way to handle that case. In 1998 its Supreme Court held that [Quebec could not leave unilaterally](https://www.constitutionalstudies.ca/2019/07/reference-re-quebec-secession-2/). It also held that a clear majority on a clear question would oblige the rest of the country to negotiate. The vote opens a process that must then settle debt, borders and the position of minorities.
+
+Prefer that route. It respects a lasting wish to leave without letting one vote decide what happens to everyone else. First test whether a [binding autonomy](devolution-federalism-and-regional-autonomy.md#can-the-centre-take-the-power-back) would secure the powers sought. A state that refuses to negotiate, or repeatedly withdraws agreed powers, strengthens the case for leaving without its consent. The new state should offer its own minorities the protections its founders asked for.
 
 ## Recognition and territorial integrity
 
@@ -112,7 +121,7 @@ Existing states sometimes contain populations whose political identities or cons
 * Citizenship.
 * The status of minorities remaining on each side.
 
-The legitimacy and transition questions are considered further in **Political transitions and future possibilities**.
+The legitimacy and transition questions are considered further in [Political transitions and future possibilities](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md).
 
 ## New civic societies
 
@@ -122,13 +131,13 @@ This can make a more fluid civic identity acceptable from the beginning. Civic n
 
 ## Preserving older nations while creating new ones
 
-The proposed broader approach is to protect historical populations and cultures while allowing room for new societies. Ancestral nationalism is presented as more compelling for preserving established historical nations. Civic and cultural nationalism may be more suitable for new developments or communities willing to adopt a more flexible identity. The combination could preserve inherited diversity while also creating opportunities for innovation and new forms of cooperation.
+A historical people may choose to keep authority over a particular site while supporting a new civic community on adjacent land. Agree access, revenue and responsibility for water and schools before offering homes or jobs. The sponsoring government must explain what residents can decide, whether the charter can be withdrawn and which court hears disputes.
 
 ## Other experimental possibilities
 
 Voluntary communities, charter cities, special economic zones, autonomous regions, seasteading projects and negotiated political settlements represent different possibilities for experimentation. They involve very different levels of autonomy.
 
-Some can begin through ordinary private organisation, while others require legislation or specific political agreements. Their experimental uses are considered in **Local experimentation and evaluation**.
+Some can begin through ordinary private organisation, while others require legislation or specific political agreements. Their experimental uses are considered in [Local experimentation and evaluation](../political-transitions-and-future-possibilities/local-experimentation-and-evaluation.md).
 
 ## Selecting an appropriate territorial arrangement
 
@@ -143,6 +152,10 @@ The available options form a range rather than a single solution:
 * Free association combines self-government with a formal external relationship.
 * Sovereign states provide independent national authority.
 
-Local and protected communities, together with autonomous regions and federal units, are presented here as particularly compelling practical options. They can allow historical populations to preserve their preferred way of life without relying entirely on a successful national transition.
+Start with the smallest arrangement that can deliver the authority sought. A lease can secure rooms for classes. A charter can give a city power to set a budget. Neither can guarantee control of national citizenship law. Compare a binding regional settlement with independence when the disputed power cannot be secured locally.
 
-Special jurisdictions can create additional room for development and experimentation. Independent statehood remains a possible but comparatively difficult outcome.
+## Which choices would independence actually change?
+
+Before a vote on statehood, compare the same service under the best available offer of greater autonomy, a shared agreement and independence. In [Northvale's example](../superintelligence-and-nations/p-versus-np-and-self-government.md), local planners can schedule the ferries under any arrangement that gives them the power. None can guarantee that a neighbouring port will accept a worker's certificate.
+
+Ask each side to show what it can decide alone, what another government has agreed and what still depends on negotiation. Include the terms for people already living or working across the boundary and the cost of keeping their rights usable if talks fail. Residents may value the power to negotiate in their own name even where the two arrangements would cost the same.

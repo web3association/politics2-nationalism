@@ -49,37 +49,16 @@ Voting power is given equally to citizens who meet the applicable eligibility re
 
 Representation is based on citizenship rather than ancestry. Citizens may become representatives if they meet requirements such as age, residence or electoral eligibility. Representatives derive legitimacy from the support of citizens, not membership of a particular ancestral group.
 
-## Summary of advantages and disadvantages
+## What can equal citizenship achieve?
 
-The following summarises the advantages and disadvantages identified in this analysis. Detailed comparisons appear in the **Comparative evaluation and competing arguments** section.
+In a port where residents have several histories, one public citizenship gives people a reason to accept a loss today. They keep the same standing to organise and win tomorrow. A clear residence rule may be cheaper to administer than reconstructing missing family histories. If the state demands years of costly certificates, this advantage can disappear.
 
-**Advantages**
+A common status can also help attract people who want their children to have a secure home. It offers less to someone wanting only a short assignment. Compare the [actual routes to settlement](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md), including those who decline an offer.
 
-* **Adaptability in mixed societies:** Provides a shared political identity where no single ancestral or cultural identity dominates.
-* **Simple membership principles:** Citizenship can be based on laws, institutions and civic responsibilities without requiring ancestry verification or a comprehensive assessment of cultural assimilation.
-* **Comparatively inexpensive administration:** Standardised language and civic-knowledge tests can make naturalisation relatively predictable and cost-effective.
-* **Global talent attraction:** Broadly inclusive membership and a path to equal citizenship can attract global talent seeking lasting belonging.
-* **Migrant security and retention:** Secure residence and citizenship can encourage migrants to stay and invest, but that can also mean retaining those with lower economic contributions or limited integration.
+The strongest objection comes from a smaller people that loses the same question at every election. Its members may be equals individually while the majority decides whether their assembly exists, whether its language can be used in a school and who moves into the region. Winning a different election later might come too late to restore the institution.
 
-**Disadvantages and risks**
+A civic government can recognise historical powers, adopt a common public language and limit discretionary admissions. These choices need their own justification. If the authority survives a hostile government and the people themselves choose their representatives, shared citizenship can support self-government. If the majority retains a unilateral power of repeal, compare [constitutional protection](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) and [regional autonomy](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md).
 
-* **Limited protection for ancestral continuity:** Open membership can reduce the historical population's demographic share and over the long-term this could contribute to the loss of distinct populations and global diversity.
-* **Cultural change and parallel societies:** Equal legal membership does not guarantee cultural assimilation. Communities may remain socially separate or gradually reshape the historical culture.
-* **Demographic change and self-determination:** Once newcomers become citizens and voters, the historical population may find it harder to retain political control or reverse earlier membership decisions.
-* **Unequal effects between countries:** States receiving substantial migration may experience greater changes to identity and culture than states receiving little migration.
-* **Inherited-characteristic concerns:** Dysgenic effects on average population behaviours and intelligence could become a problem due to factors such as migration and intermixing.
-* **Government incentives and strategic naturalisation:** Governments may reshape the electorate through admission policy, while applicants may seek citizenship mainly for passports, benefits, security or political influence.
-* **Foreign influence and crisis resilience:** Transnational loyalties or weak cohesion may become more consequential during economic, diplomatic or security crises.
-* **Weaker emotional attachment:** A nation defined mainly through institutions and political values may generate less attachment than one grounded in shared culture or ancestry.
+## When does the model fit?
 
-## Questions for evaluation
-
-The model raises questions about:
-
-* How civic commitment can be assessed.
-* Whether citizenship tests reliably establish integration.
-* How institutions and shared public culture are sustained.
-* How equal citizenship relates to historical-group continuity.
-* Whether civic identity generates sufficient emotional attachment and solidarity.
-
-The testing questions are considered in **Naturalisation and civic or cultural citizenship tests**. The wider trade-offs belong in **Comparative evaluation and competing arguments**.
+Prefer civic membership for the common government when people want a shared political identity open to new members. A long national history is compatible with that choice. Compare [naturalisation tests](../immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md), especially where cultural expectations enter through a civic examination. If descent itself defines a people's membership, a civic register alone cannot record that relationship.

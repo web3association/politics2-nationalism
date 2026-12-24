@@ -186,9 +186,9 @@ These arise when someone participates in a legal or administrative process. Many
 
 ## Recent naturalisation decisions
 
-Records may be especially useful where a state seeks to reconsider naturalisation from recent decades. Administrative coverage may be complete or nearly complete for that period. The task would involve identifying people for exclusion rather than verifying the ancestry of every person in the country. This can be simpler than a population-wide process.
+An administrative file can establish the date a person became a citizen. It cannot show that a later parliament was entitled to withdraw citizenship, or that an applicant misled the original decision-maker. A change of political preference differs from evidence of fraud in a particular case. [Protect existing status](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) while disputes are heard.
 
-However, reversing recent naturalisation would not itself create a durable ancestry-based membership system. It would return the population closer to an earlier position while allowing demographic change to continue under the remaining rules. The political and legal transition questions are discussed in **Existing citizenship, denaturalisation and security of residence**.
+A parent's file may help a child prove an entitlement the administration overlooked. Check omissions as carefully as mistaken inclusions, inform affected people and correct related registers when a decision changes.
 
 ## Supporting lineage evidence
 
@@ -199,3 +199,11 @@ For example, strong historical documentation combined with a genetic match could
 ## Limits as a primary verification method
 
 Documents may establish a lineage without proving that the lineage belongs to the same broader genetic ancestral population. For this reason, records alone are likely not a sufficiently reliable primary method for verifying every individual's inclusion in a genetically defined historical population. Their principal value is establishing relationships, residence, historical rootedness and supporting evidence.
+
+Where [several lines of descent](../superintelligence-and-nations/evidence-of-ancestry.md) cross a border or include adoption, preserve competing readings of the documents. Keep uncertainty in the record when the original cannot be recovered.
+
+## When the archive is incomplete
+
+Suppose a family left before the census after being driven from its village. A land record bears an earlier spelling of the surname. An elder recalls the household and a school register lists the children. Record who supplied each account, whether two accounts relied on the same source and what alternative explanations fit. A transcription and the document it copied are one source.
+
+An adoption order may settle a legal parent-child link even when another record names a biological parent. Let the applicant answer conflicting evidence in private. If the gap comes from an archive the state destroyed, provide help finding substitutes and a [review of the evidence requirement itself](proposed-ancestry-verification-assumptions-errors-and-review.md). Absence from a surviving list cannot by itself establish absence from the village.

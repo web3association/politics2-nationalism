@@ -1,7 +1,5 @@
 ---
-description: >-
-  How residence, citizenship and national belonging differ, and what each form
-  of membership would grant.
+description: "What people can rely on as visitors, workers, settled residents, citizens and members of a historical people."
 ---
 
 # Residence, citizenship and national belonging
@@ -47,43 +45,23 @@ Residence-based arrangements allow migrants to live and work in the country with
 
 National voting, some public offices and security-sensitive employment may remain reserved for citizens. The longer someone resides and contributes, the stronger the argument may become for permanent residence.
 
-## Potential problems with granting citizenship
+## What does naturalisation change?
 
-**Permanence and reversibility**
+Suppose a permanent resident becomes a citizen on Monday. On Tuesday the household still occupies the same home, uses the same school and pays the same payroll taxes. Under a citizen franchise an eligible adult can now help replace the national government. A right of return may be more secure. Some benefits or duties may change. Count only what the change in status actually alters.
 
-People make decisions about where to live, work and raise a family in the expectation that their citizenship will continue. Groups have the right to associate with one another and to end an association. If a community reconsiders its membership rules, it must decide whether the new rules apply to future applicants, to existing citizens, or to both. Applying them to existing citizens raises questions about their rights, residence and nationality during the transition.
-
-**Costs and capacity**
-
-Public services cost money, and infrastructure supports a limited population. Growth in the citizen population can increase service costs and require additional infrastructure.
-
-**Free-riding**
-
-Citizens can be a net cost to the state if they receive more in welfare and services than they contribute in taxes. Migrants who become citizens may therefore contribute to an increasing fiscal burden.
-
-**Ancestral replacement**
-
-Citizenship permits permanent residence. Immigration may be easier to control than emigration, reproduction or death. If substantial migrant populations become citizens, their demographic growth can eventually contribute to replacing the historical population as the dominant group. The underlying demographic processes are discussed in **Demographic change: migration, births, deaths and intermarriage**.
-
-**Persistent group differences**
-
-New citizens may come from backgrounds with differences in culture, preferences or behaviour. As their demographic share grows, those differences could become increasingly prominent or dominant. The historical population would need to accept that the incoming groups' way of life could eventually become the predominant national pattern.
+A long-established people might reasonably care about the cumulative effect of invitations that lead to settlement and a new electorate. The same concern can motivate a decision to limit new invitations. It cannot establish that everyone admitted will vote together, that every new citizen is a net cost or that a past grant can fairly be undone. Compare [the effects of migration, births and departures](../national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage.md) and [the powers a people can secure directly](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md).
 
 ## Is citizenship necessary for a fulfilling life?
 
-The position presented here is that migrants do not require citizenship to live productive and fulfilling lives in another country. Equal treatment when using essential services and infrastructure, together with opportunities in non-security-sensitive employment, can often be sufficient. A state can grant residents access to services and employment without granting citizenship.
+Someone with secure citizenship elsewhere, a home to return to and a clearly limited job may value the chance to work abroad without seeking membership. Someone raising a family under renewable permits may need confidence that a child can finish school or that challenging an employer will not lead to removal. A permanent resident may have all those guarantees yet remain unable to replace the minister who controls them.
 
 ## Long-term and perpetual visas
 
-One alternative is to offer long-term visas, such as visas lasting ten years. Another is a perpetual visa allowing migrants to remain for as long as they wish, subject to the conditions of that arrangement. Either could allow people to live and work throughout the country and access essential services. Access to publicly funded services does not need to depend solely on citizenship. For example, migrants who have made sufficient tax contributions could receive free healthcare or education. Eligibility in one year could depend on contributions made during the previous year.
+A ten-year permit, an indefinitely renewable permit and a settled right of residence distribute risk differently. State the grounds for termination, the authority deciding, what happens after losing work and whether a family member has an independent claim. A status described as perpetual but cancellable whenever popular preferences change offers no reliable promise of permanence. A grace period reduces disruption without answering whether withdrawal is justified.
 
-## Why a visa-based approach may be preferred
+For genuinely temporary work, give each side clear terms and an enforceable remedy. Where the community relies on continuing settlement, offer a secure status, local participation and a fair way to seek citizenship. If citizenship remains closed, explain how settled people can challenge national policy and how their children can secure a nationality and a say in the only society they know. Reconsider a restriction when it makes exclusion hereditary.
 
-A perpetual or long-term visa retains a distinction between residence and citizenship. If group differences become problematic, or the ancestral population no longer wants particular migrants to remain, their visas could be revoked. If service costs are excessive or free-riding emerges, the conditions governing access could be changed. If demographic change becomes a concern, the state could stop issuing visas and revoke some existing ones. This is presented as a way to address the difficulty of revising citizenship decisions once people have built their lives around them while retaining opportunities for migrants to live and work in the country.
-
-## Stability for migrants and their families
-
-Some migrants will be reluctant to settle where they can be required to leave. This is especially important where they have children and departure would disrupt schooling, family life or employment. The proposed response is to provide a sufficient grace period following revocation. That could be a fixed number of years or a variable period reflecting historical contributions. The wider questions concerning changes to legal status and departure arrangements are considered in **Existing citizenship, denaturalisation and security of residence**.
+[Follow one household through repeated renewals](when-should-temporary-workers-gain-a-right-to-stay.md) and compare [the commitments that survive a change of government](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 ## Membership and informed policy choices
 

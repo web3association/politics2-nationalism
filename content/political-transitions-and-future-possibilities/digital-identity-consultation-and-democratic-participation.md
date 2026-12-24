@@ -49,6 +49,20 @@ A functioning credential system also needs rules covering:
 
 Credentials may become outdated or need correction. People need to understand how decisions are made and how to challenge them.
 
+## Who can participate in a decision about membership?
+
+Suppose the authority that proposes new membership rules also controls the only service that can recognise current voters. A suspension affecting one district could change the electorate before anyone votes. Check who was entitled to participate under the rules in force when the consultation opened. Compare independently held records, hear urgent objections elsewhere and provide a private route to take part before closing.
+
+Report how many eligible people in each district could take part, protecting small groups from identification. If the missing voices could change the decision, reopen participation under rules agreed in advance. Preserve [existing citizenship and residence](existing-citizenship-denaturalisation-and-security-of-residence.md) while individuals challenge their exclusion.
+
+In the [example of 1,000 people unable to vote](constitutional-change-consent-and-democratic-legitimacy.md), there are 4,600 votes in favour and 4,400 against among the 9,000 able to vote. A requirement for support from at least half of all 10,000 eligible citizens still takes 5,000 votes. The missing voters are entitled to a remedy however they might have voted. In [a separate vote on schools](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) the disagreement concerns which bodies must consent even when everyone can vote.
+
+Publish a deadline for an independent registrar to hear claims. Offer an in-person alternative, prevent duplicate votes and keep proof of eligibility separate from the ballot. If the timetable leaves no meaningful chance of correction, extend it or rerun the affected vote under the agreed procedure.
+
+## What if digital participation remains unreliable?
+
+If [P = NP made it cheaper to compare constitutional arrangements](../superintelligence-and-nations/p-versus-np-and-self-government.md), offer the same planning assistance to critics and supporters. Keep a separate route for the binding decision. A public meeting can expose a missing option while making it hard to disagree privately. Provide accessible, supervised secret ballots and a count observers can check. If the electorate itself is disputed, hear eligibility challenges independently before a vote can change anyone's status.
+
 ## Privacy
 
 Privacy benefits depend on design and governance. They do not follow automatically from using decentralised or self-sovereign technology. A system needs to determine what information is disclosed, which organisations can access it and how different uses are connected. Reducing centralised storage can have advantages, but those advantages depend on practical implementation.
@@ -63,20 +77,11 @@ Capturing majority preferences is not the same as inclusive democratic decision-
 
 ## Ancestry-related credentials
 
-Proposals for certifying ancestry raise additional questions concerning:
-
-* The definition of the ancestral population.
-* Historical cutoffs.
-* Mixed ancestry.
-* Evidence standards.
-* Incomplete records.
-* Changes in reference information.
-
-The underlying verification problem remains even if the result is stored in a digital credential.
+A people's assembly may need to confirm that a person appears on its register. A polling official should receive the decision needed for that ballot without receiving a family tree. A credential can expire or be lost while the underlying right continues. Provide a way to [correct the record](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md), replace proof and contest the rule itself.
 
 ## Sensitive information
 
-Genealogical and genetic data can create risks of surveillance, profiling, unauthorised reuse and disclosure of family information. Any digital arrangement handling such information needs additional safeguards. The detailed evidence and data-governance questions are addressed in **Evidence and technical reference**.
+Genealogical and genetic data can create risks of surveillance, profiling, unauthorised reuse and disclosure of family information. Any digital arrangement handling such information needs additional safeguards. The detailed evidence and data-governance questions are addressed in [Evidence and technical reference](../evidence-and-technical-reference/proposed-ancestry-verification-assumptions-errors-and-review.md).
 
 ## A gradual approach
 
@@ -89,4 +94,4 @@ Local trials could begin with limited consultations or eligibility checks. This 
 * Privacy.
 * Dispute handling.
 
-Successful systems could then be considered for broader use. Digital participation is therefore an opportunity for experimentation, not a substitute for legitimate political institutions.
+Repeat the trial without relying on the original service to decide who qualifies. Before any binding use, check whether excluded residents can take part in time and whether an observer can verify the result while choices remain private.

@@ -1,368 +1,52 @@
 ---
-description: >-
-  How budgets, taxation, economic, housing and labour policy distribute public
-  resources and service capacity.
+description: "How housing, work, taxes and services affect different households and why a national gain can leave a council short."
 ---
 
 # Public resources, economic policy and service capacity
 
-Distributional decisions determine how wealth, land, employment, housing and public services are allocated. They can create disputes because they determine:
+Suppose a port wants to recruit a hundred workers. The hospital needs staff, rents are rising and the local school has one spare classroom. A national estimate of tax paid per worker leaves the council without the two figures it needs most. How many places will be needed, and when can it pay for them?
 
-* Who contributes.
-* Who receives support.
-* Which groups benefit.
-* Which institutions are funded.
-* How the costs of government are shared.
+## Who gains and who pays?
 
-Technical and administrative decisions also matter, although they are often less directly connected to national identity than citizenship, culture or constitutional law.
+The worker may earn more. The employer gains a filled post. A landlord may receive higher rent while an existing tenant pays more. The government collecting additional tax may have no duty to fund the classroom. A town that trained the incoming nurses may lose cover on its own wards.
 
-## National budgets and public spending
+Prepare separate accounts for households, providers, councils and the national government. Count taxes, charges and transfers consistently. A payment from the treasury to a council appears as spending for one and income for the other. Counting it as new income for the country would count the same money twice.
 
-National budgets may fund:
+## Who pays before the next grant arrives?
 
-* Welfare.
-* Housing.
-* Healthcare.
-* Education.
-* Infrastructure.
-* Defence.
-* Culture.
-* Public investment.
-* Debt and borrowing commitments.
+Suppose the national government collects £600,000 in additional tax from recruitment and the council must spend £400,000 immediately on classrooms. If the council receives a quarter of those receipts a year later, it has to find the full £400,000 now and is still £250,000 short after the transfer. A national surplus on these two items leaves a local shortfall. This example leaves out other revenue and costs.
 
-**Civic nationalism**
+Compare an advance from the national budget, a contribution from employers and spreading recruitment over two years. Check who ultimately pays if employers reduce wages or raise rents. Delaying recruitment can also delay the opening of a clinic. Count [the appointments new workers provide](../immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md) and the effect on districts losing staff. Protect essential access while authorities dispute reimbursement.
 
-Civic nationalists generally support spending that benefits citizens as a whole and promotes equal opportunity. This can include redistribution between more and less successful communities.
+Apply the same calculation to a returning diaspora and to residents moving from another region. If the bottleneck is land or trained teachers, a larger grant alone will not create a classroom this term.
 
-**Cultural nationalism**
+## What different priorities change
 
-Cultural nationalists may support broad public provision while seeking sufficient funding for heritage, language, arts, cultural initiatives or historical institutions.
+Consider a government with room to fund one additional service.
 
-**Ancestral nationalism**
+* A civic priority might favour an accessible clinic for residents who share the same public institutions. Check travel times and who can actually get an appointment.
+* A cultural priority might favour training bilingual staff. Compare their cost and availability with interpretation, including in emergencies.
+* A historical people might prioritise homes for families who otherwise have to leave their homeland. Compare a land trust, new homes and support for returning families. Examine [who has a claim to land](../territorial-self-government-and-institutional-alternatives/grounds-for-territorial-self-government.md), including families already living there.
+* A mixed government might guarantee a minimum service and let communities direct a share of spending. Check whether the guarantee consumes all the money or leaves the smallest community [unable to employ staff](../territorial-self-government-and-institutional-alternatives/who-decides-when-two-peoples-share-a-homeland.md).
 
-Ancestral nationalists may prioritise the historical population. This is particularly relevant where they believe that population disproportionately subsidises other communities or loses access to housing, education or services.
+Each can choose another priority. Protect [essential access and fair treatment](../immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md) in every case. Requiring contributions for an additional benefit raises a different question from refusing urgent care or schooling.
 
-## Taxation
+## Housing, work and family life
 
-Tax policy determines how revenue is raised, who contributes, which activities are taxed and who receives relief. Taxes can include:
+A limit on future recruitment can slow demand for housing. It may also remove builders from a waiting project. Compare time to completion under each option. Ask who owns the available sites, how much housing is held empty, what planning rules allow and whether adding transport would put existing homes within reach.
 
-* Income tax.
-* Land tax.
-* Consumption tax.
-* Corporate tax.
-* Capital gains tax.
-* Inheritance tax.
-* Tariffs.
-* Wealth tax.
-* Corrective taxes.
-* Other levies.
+Before reserving jobs for one group, ask whether a shortage reflects wages, skills, working hours or recognition of qualifications. A paid apprenticeship may help families stay without excluding neighbours from applying. Check who can afford to complete it. In family policy, compare childcare, stable housing and parental leave with what people say prevents them from raising the families they want. Keep choices about partners and children with the people concerned.
 
-Although technically complex, taxation also reflects judgements about fairness, ownership, contribution, productivity, redistribution and national priorities.
+Record births, departures, return and household size separately. [Demographic change](../national-identity-culture-and-population-change/demographic-change-migration-births-deaths-and-intermarriage.md) affects demand even with no migration. Voluntary questions about language can help plan a service without compiling family trees. Where very small groups could be identified, report less detail.
 
-**Civic nationalism**
+## Local control and shared infrastructure
 
-A civic approach generally applies common legal rules and funds public goods for the political community. Fairness may involve:
+A council can choose a bus route. Neighbouring councils need an agreement where one district pays for a bridge and another gains access to jobs. Compare user charges, shared revenue and an agreed contribution to fixed costs. A local preference for traditional design can inform a project while an independent inspection checks safety.
 
-* Ability to pay.
-* Equal opportunity.
-* Universal services.
-* Social mobility.
-* Poverty reduction.
+A government seeking strategic independence might favour local production, public ownership or restrictions on control of a port. Compare continuity of supply, cost and who can actually refuse access. Public ownership may still leave a district reliant on a [single contractor](security-foreign-influence-and-public-accountability.md). Compare the price of a reserve or a second supplier with the losses during an interruption.
 
-It would generally avoid ancestry-based distinctions and fund shared institutions, infrastructure, education, healthcare, security and civic participation.
+A region could own a port and still rely on a single foreign service to settle every freight bill. If [P = NP undermined ordinary digital payments](../superintelligence-and-nations/p-versus-np-and-self-government.md), compare the cost of domestic settlement with the terms offered by a service shared with trading partners. Include the wages advanced while invoices are disputed, the cost of imported parts and the time small firms can afford to wait. A fall in the port's administrative costs could coincide with suppliers having to borrow more.
 
-**Cultural nationalism**
+## What evidence would change the decision?
 
-A cultural approach may accept many of the same fairness principles while asking whether taxation supports the national way of life. It may favour relief, grants or spending for:
-
-* Culturally important families and institutions.
-* Historic towns.
-* Religious or cultural sites.
-* Traditional industries.
-* National media.
-* Language preservation.
-* Heritage.
-* Local businesses.
-
-Fairness is understood not only through equal individual treatment but also through maintaining inherited cultural life.
-
-**Ancestral nationalism**
-
-An ancestral approach assesses taxation according to its effects on the historical population. Concerns may include whether:
-
-* That population is disproportionately taxed to support newer communities.
-* Public benefits flow away from it.
-* Foreign owners, migrants or external investors accumulate wealth while it bears the tax burden.
-
-Preferred policies may protect access to housing, land, family formation, ownership and intergenerational wealth. In this view, a fair system protects the material continuity and self-determination of the ancestral population rather than treating every resident or group as equally entitled to accumulated national resources.
-
-## Economic and industrial policy
-
-Economic policy shapes growth, innovation, ownership and labour demand. Relevant decisions include:
-
-* Growth strategy.
-* Industrial policy.
-* Competition law.
-* Business regulation.
-* Foreign ownership.
-* Innovation.
-* Labour demand.
-
-**Civic nationalists** prioritise benefits for citizens as a whole and cohesion through opportunity.
-
-**Cultural nationalists** may support culturally important industries and resist forms of globalisation or consumer capitalism that weaken local traditions.
-
-**Ancestral nationalists** may seek to retain wealth, land, jobs and assets under historical-population control. They may accept migrant labour while prioritising the ancestral population for employment, ownership and leadership.
-
-## Housing, settlement and regional development
-
-Housing and planning decisions influence:
-
-* Access to homes.
-* Demographic concentration.
-* Assimilation.
-* Segregation.
-* Local identity.
-
-Relevant policies include social housing, urban planning, refugee settlement and regional development.
-
-**Civic nationalists** may allocate housing according to need and equal citizenship.
-
-**Cultural nationalists** may be concerned about settlement patterns creating parallel societies and weakening assimilation.
-
-**Ancestral nationalists** may be concerned that the historical population is priced out of important areas or that migration changes the demographic character of towns, cities and regions.
-
-## Land use and zoning
-
-Land-use decisions may involve:
-
-* Housing density.
-* Commercial areas.
-* Religious buildings.
-* Heritage.
-* Parks.
-* Industrial land.
-* Agriculture.
-* Urban expansion.
-
-Although commonly local, they can have national implications.
-
-**Civic nationalists** may focus on supply, public need and equal treatment.
-
-**Cultural nationalists** may prioritise historic architecture, landscapes and cultural sites.
-
-**Ancestral nationalists** may be concerned about changes to the demographic or cultural character of ancestral towns and regions.
-
-## Labour markets and employment
-
-Employment policy concerns:
-
-* Worker protection.
-* Workplace safety.
-* Labour relations.
-* Wages.
-* Unions.
-* Migrant labour.
-* Occupational licensing.
-* Anti-discrimination rules.
-
-**Civic nationalists** generally support fair protection for workers and equal opportunity among citizens.
-
-**Cultural nationalists** may support local industries, traditional skills and community stability.
-
-**Ancestral nationalists** may prioritise the historical population for jobs, apprenticeships, ownership and leadership before opportunities are offered externally.
-
-## Healthcare and public health
-
-Public health policy may cover:
-
-* Access to treatment.
-* Vaccination.
-* Elderly care.
-* Disability support.
-* Pandemic responses.
-* Genetic screening.
-* Mental health.
-* Chronic disease prevention.
-* General health rules.
-
-**Civic nationalists** generally favour systems serving citizens equally.
-
-**Cultural nationalists** may focus on health practices affecting family structures, social norms or cultural continuity.
-
-**Ancestral nationalists** may want healthcare and family policy to support the long-term wellbeing of the historical population.
-
-The specific rights of migrant residents are considered in **Basic rights, public services and contribution-based benefits**.
-
-## Family and demographic policy
-
-Family policy can influence both everyday welfare and long-term population continuity. Relevant decisions include:
-
-* Marriage.
-* Divorce.
-* Inheritance.
-* Adoption.
-* Child benefits.
-* Parental leave.
-* Childcare.
-* Reproductive technology.
-* Abortion.
-* Family reunification.
-
-**Civic nationalists** may prioritise equal rights, child welfare, gender equality and stable family support.
-
-**Cultural nationalists** may assess whether family norms sustain the nation's culture.
-
-**Ancestral nationalists** may be particularly concerned with fertility, intermarriage and family formation because of their effects on ancestral continuity.
-
-## Census categories and demographic information
-
-The categories used by the state shape its understanding of:
-
-* Ancestry.
-* Ethnicity.
-* Religion.
-* Language.
-* Nationality.
-* Citizenship.
-
-**Civic nationalists** may prefer categories centred on citizenship, residence and equal legal status.
-
-**Cultural nationalists** may seek information about language, religion and cultural practices.
-
-**Ancestral nationalists** may seek detailed information about ancestry, fertility, migration, intermarriage and citizenship to track continuity of the historical population.
-
-## Infrastructure standards and engineering
-
-Many infrastructure decisions can be evaluated through technical expertise and common standards. Examples include:
-
-* Sewage.
-* Water.
-* Drainage.
-* Aviation.
-* Power generation.
-* Construction.
-* Transport safety.
-* Agricultural systems.
-* Food systems.
-* Utilities.
-
-**Civic nationalists** may prioritise safety, efficiency and equal access.
-
-**Cultural nationalists** may be less concerned with technical standards when designs detrimentally affect heritage, architecture or public culture.
-
-**Ancestral nationalists** may accept non-ancestral participation where the work is transparent, technical and aligned with public need.
-
-## National infrastructure
-
-Major infrastructure includes:
-
-* Highways.
-* Rail networks.
-* Airports.
-* Ports.
-* Bridges.
-* Water systems.
-* Energy grids.
-* Telecommunications.
-
-It can be assessed through engineering expertise, economic evidence and public need. However, infrastructure can become security-sensitive where it affects sovereignty or external control.
-
-**Civic nationalists** prioritise national benefit and equal access.
-
-**Cultural nationalists** may consider effects on historical towns, landscapes and cultural sites.
-
-**Ancestral nationalists** may accept expert technical management while retaining strategic oversight to ensure that any new pieces of infrastructure are aligned with the historical population's interests.
-
-## Standards, regulation and consumer protection
-
-Technical regulation can include:
-
-* Food safety.
-* Product standards.
-* Aviation rules.
-* Consumer protection.
-* Environmental standards.
-* Workplace safety.
-* Business regulation.
-
-**Civic nationalists** generally favour universal standards for citizens and residents.
-
-**Cultural nationalists** may seek protection for traditional industries, food practices or customs where relevant.
-
-**Ancestral nationalists** may be less concerned about ancestry in these roles where rules are transparent, accountable and applied equally.
-
-## Science, technology and innovation
-
-Scientific and technological investment often requires specialist knowledge. Areas include:
-
-* Medicine.
-* Engineering.
-* Artificial intelligence.
-* Defence technology.
-* Energy.
-* Agriculture.
-* Biotechnology.
-* Computing.
-
-**Civic nationalists** may support research improving welfare and competitiveness.
-
-**Cultural nationalists** may support innovation while resisting changes that undermine culture or cohesion.
-
-**Ancestral nationalists** may support expert-led innovation where it benefits the nation without transferring strategic advantage to external groups.
-
-## Local budgets and services
-
-Local budgets may support:
-
-* Council services.
-* Roads.
-* Waste collection.
-* Parks.
-* Libraries.
-* Community services.
-* Maintenance.
-
-**Civic nationalists** may support participation by local citizens or residents.
-
-**Cultural nationalists** may allow local flexibility within national cultural priorities.
-
-**Ancestral nationalists** may permit resident participation where decisions do not threaten ancestral continuity or national identity.
-
-## Local infrastructure
-
-Local facilities may include:
-
-* Streets and sidewalks.
-* Community halls.
-* Bridges.
-* Waste facilities.
-* Parks and playgrounds.
-* Libraries.
-* Public toilets.
-* Markets.
-* Fire stations.
-* Clinics.
-* Schools.
-* Sports fields.
-* Recreation facilities.
-
-These are commonly used by all residents and can often be governed through broader local participation.
-
-**Civic nationalists** favour equal access and local democracy.
-
-**Cultural nationalists** may protect historically significant buildings and sites.
-
-**Ancestral nationalists** may permit wider participation in routine infrastructure while retaining oversight of heritage-related assets.
-
-## Capacity and contribution
-
-Resources and infrastructure have both financial and practical limits. A person may contribute fairly while still adding demand to an overstretched service. Conversely, restricting access to some services can create broader costs, such as untreated health problems or unreported exploitation.
-
-The detailed proposed distinctions between minimum rights, reciprocal access and capacity-constrained benefits are set out in **Basic rights, public services and contribution-based benefits**.
-
-## National priorities and technical administration
-
-Some decisions are primarily questions of political priority: who receives support, which communities are protected and what outcomes matter most. Others are primarily questions of implementation: how to build safely, manage efficiently or apply standards consistently. A workable system needs to recognise both.
-
-Technical competence does not decide every question of fairness, while political preference does not replace engineering, medical or administrative expertise.
+Compare keeping the current policy, [changing the pace of recruitment](../immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration.md), training residents and [automating part of the work](../superintelligence-and-nations/automation-and-migration.md). Use the same standard of care and account for commuting, housing and school places. Report waiting times, costs and the effect on neighbouring districts a year later. If the problem is the timing of a grant, change the transfer before changing who may settle. If classrooms and staff are still unavailable, compare the cost of added capacity with the services lost by delaying recruitment.
