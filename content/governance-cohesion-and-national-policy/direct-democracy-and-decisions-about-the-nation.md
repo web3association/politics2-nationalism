@@ -62,6 +62,16 @@ Direct democracy need not mean holding a referendum on every visa category, admi
 
 Representatives and administrators could then implement the approved framework within defined limits. The important distinction is between a substantial change in national direction and ordinary decisions made within an established policy.
 
+## What happened when Switzerland voted on immigration?
+
+In February 2014, [50.3% of Swiss voters](https://www.swissinfo.ch/eng/directdemocracy/explainer_swiss-immigration-quotas--where-do-we-stand-/42715214) approved an initiative requiring ceilings and annual quotas on immigration. Quotas on workers from the European Union would have broken an agreement on free movement that Switzerland wanted to keep. Parliament chose a preference for local jobseekers instead. The party behind the initiative said voters had been betrayed.
+
+In June 2026, voters considered a proposal to keep the permanent population below ten million until 2050. [About 55% rejected it](https://www.swissinfo.ch/eng/votes/six-takeaways-from-switzerlands-population-cap-vote/91583656).
+
+The votes suggest three things. A public asked directly can choose either way, so a referendum does not guarantee the restrictive or the open answer. A result can lose much of its force when it conflicts with a commitment the ballot left unresolved. A majority of a few tenths of a per cent also gives representatives a weak mandate for a lasting change. State on the ballot which agreements would have to end and who would carry out the result, and consider a larger majority for changes that are hard to reverse.
+
+A direct vote also measures the wishes of today's electorate as a whole. If the concern is that a historical people has become a minority within it, compare [the rules that could protect a specific power](what-does-a-protected-electorate-protect.md#would-a-larger-majority-do-the-same-job).
+
 ## Who should participate?
 
 The electorate should be identified before the proposal is decided. Different decisions may involve different populations:

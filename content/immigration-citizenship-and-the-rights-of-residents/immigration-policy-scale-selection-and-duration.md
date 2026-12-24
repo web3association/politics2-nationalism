@@ -115,4 +115,4 @@ For states parties the [Migrant Workers Convention](https://www.ohchr.org/Docume
 
 Before extending a recruitment programme, compare [actual care hours and vacancies](../superintelligence-and-nations/automation-and-migration.md) with the assumptions used when places were authorised. Reassess future entry separately from the security of current residents.
 
-Compare [five cohorts and repeated renewals](what-happens-when-a-temporary-stay-becomes-a-life.md) and [access to services before a first tax payment](basic-rights-public-services-and-contribution-based-benefits.md).
+Compare [five cohorts and repeated renewals](when-should-temporary-workers-gain-a-right-to-stay.md) and [access to services before a first tax payment](basic-rights-public-services-and-contribution-based-benefits.md).

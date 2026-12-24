@@ -32,7 +32,7 @@ Set a deletion date for each kind of evidence and allow enough time to challenge
 
 ## Separation from other databases
 
-Separating from unrelated medical, policing and commercial databases can help with creating a safer model. Combining them could create risks of:
+Keep ancestry records separate from medical, policing and commercial databases. Combining them could create risks of:
 
 * Surveillance.
 * Discrimination.

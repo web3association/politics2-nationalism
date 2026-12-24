@@ -24,6 +24,16 @@ Close networks can help newcomers find housing and work. They can also give a la
 
 A school organised around a minority language may preserve a threatened tradition. Separate schools can also leave pupils with few opportunities to meet. Try shared sport, projects or teaching where appropriate. Ask whether children can participate, whether families chose the arrangement and whether anyone was driven out. Compulsory merger may destroy the language without resolving a housing dispute.
 
+## Does sharing power reduce the risk of violence?
+
+A [study of ethnic groups worldwide between 1946 and 2005](https://doi.org/10.1017/S0043887109990219) linked rebellion to exclusion from central government. Groups were more likely to fight the state when they were shut out of power, and especially when they had recently lost it. Organisation and earlier conflict added to the risk.
+
+This cuts both ways. A rule that denies some citizens a vote on who governs them creates a group with that grievance. So does a change that strips a historical people of authority it used to hold. Neither fear is a reason to ignore the other.
+
+Regional autonomy can help, but timing matters. [Later research](https://econpapers.repec.org/RePEc:cup:apsrev:v:109:y:2015:i:02:p:354-370_00) found that it reduced the chance of conflict where there had been none before. After a conflict, autonomy by itself could be too little and too late. It worked better together with a share of central government. Act on a credible claim before it hardens, and give a self-governing region a voice in the common government as well as its own.
+
+These are patterns across many countries. They cannot predict what one community will do, and a threat of violence does not make a demand fair.
+
 ## How much agreement is necessary?
 
 Neighbours can disagree about religion, family life, migration or national identity and still accept the same court's decision. Set out what public officials must enforce, which choices remain private and what happens if a person is coerced. Test [language requirements](../immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md) against actual duties and [security concerns](security-foreign-influence-and-public-accountability.md) against evidence of action.

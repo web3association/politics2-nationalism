@@ -39,10 +39,10 @@ In one district, 6,000 of 10,000 voters favour transferring school powers to the
 
 ## What happens at the port?
 
-The community can agree on a temporary post without offering a national vote. It owes the worker the pay and security it promised. After ten two-year contracts the family has lived there for twenty years. The worker's child made no such agreement. Ask whether the family can replace officials deciding their future, challenge a refusal and obtain secure status. [Compare three ways to staff the same jobs](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md).
+The community can agree on a temporary post without offering a national vote. It owes the worker the pay and security it promised. After ten two-year contracts the family has lived there for twenty years. The worker's child made no such agreement. Ask whether the family can replace officials deciding their future, challenge a refusal and obtain secure status. [Compare three ways to staff the same jobs](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md).
 
 If Northvale wants the last word on future settlement, none of the school arrangements supplies it. Negotiating [regional powers](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) may serve that aim better. If the need for labour changes as [work is automated](../superintelligence-and-nations/automation-and-migration.md), revisit future recruitment separately from the rights of people already there.
 
 ## What would change the answer?
 
-Suppose the community keeps its powers and families still stop using the language. The bottleneck may be class hours, time with friends or an absence of work in the language. Compare [translation with local tutors](../superintelligence-and-nations/northvales-decision.md). Now suppose everyone becomes fluent and the centre can still abolish the assembly. The language programme has succeeded and the political question remains.
+Suppose the community keeps its powers and families still stop using the language. The bottleneck may be class hours, time with friends or an absence of work in the language. Compare [translation with local tutors](../superintelligence-and-nations/translation-or-teaching.md). Now suppose everyone becomes fluent and the centre can still abolish the assembly. The language programme has succeeded and the political question remains.

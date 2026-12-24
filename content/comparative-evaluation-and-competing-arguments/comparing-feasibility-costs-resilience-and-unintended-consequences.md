@@ -22,7 +22,7 @@ Publish processing times, reasons for refusal and corrections by type of case. F
 
 ## Can temporary recruitment cost more than settlement?
 
-In [Northvale's ten-year comparison](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md), five cohorts fill the same 100 jobs as one cohort with four renewals. At the assumed prices, replacing everyone costs £500,000 in recruitment, against £180,000 for initial recruitment and renewals. The £320,000 difference leaves out training, housing, family life and the benefits of returning home. It says nothing about the value of citizenship.
+In [Northvale's ten-year comparison](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md), five cohorts fill the same 100 jobs as one cohort with four renewals. At the assumed prices, replacing everyone costs £500,000 in recruitment, against £180,000 for initial recruitment and renewals. The £320,000 difference leaves out training, housing, family life and the benefits of returning home. It says nothing about the value of citizenship.
 
 If workers prefer a short stay and demand ends in two years, repeated recruitment may never be necessary. If a region needs permanent staff and keeps losing experienced people, compare secure settlement, training local residents and [automation of particular tasks](../superintelligence-and-nations/automation-and-migration.md). Include what happens to the district losing trained staff.
 
@@ -38,7 +38,7 @@ Suppose the port loses a grant and must save money immediately. A common governm
 
 A shared identity might help people accept a sacrifice. Test who supplied help, whose wages were protected and whose complaints were heard. Apply [the same checks on influence](../governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability.md) to an outside lender and to a local official whose relatives hold the contract.
 
-## What changes the balance?
+## When is changing the membership rule worth the risk?
 
 If the current institutions protect the relevant powers and complaints are resolved, changing the national membership rule adds avoidable risk. If promised authority has repeatedly been withdrawn, compare a protected agreement with a territorial transfer. Include new administration, disputed boundaries, debt, services shared across borders and recognition by other authorities.
 

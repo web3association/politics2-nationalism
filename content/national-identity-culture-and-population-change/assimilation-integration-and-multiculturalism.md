@@ -36,7 +36,7 @@ Large groups may find it easier to maintain a language of their own. They may al
 
 ## What does each approach risk?
 
-A common public culture can reduce the work of translation and make shared expectations easier to learn. Enforcing it at home would put private life under official supervision. A society may prefer limited future settlement even when assimilation is feasible. That choice needs its own justification. If it creates a shortage of carers, compare training, [temporary recruitment](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) and [automation](../superintelligence-and-nations/automation-and-migration.md) at the same standard of care.
+A common public culture can reduce the work of translation and make shared expectations easier to learn. Enforcing it at home would put private life under official supervision. A society may prefer limited future settlement even when assimilation is feasible. That choice needs its own justification. If it creates a shortage of carers, compare training, [temporary recruitment](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) and [automation](../superintelligence-and-nations/automation-and-migration.md) at the same standard of care.
 
 Multiple cultures can broaden opportunities to learn, recruit and maintain family ties. Separate institutions can also leave people with little contact or give leaders power to speak for dissenters. Examine [trust and segregation](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md), protect the ability to leave a group and keep access to common services independent of affiliation.
 

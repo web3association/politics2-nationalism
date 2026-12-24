@@ -2,7 +2,7 @@
 description: "How a work invitation changes when permits keep being renewed, families settle and children grow up locally."
 ---
 
-# What happens when a temporary stay becomes a life?
+# When should temporary workers gain a right to stay?
 
 A community may want help running its port while keeping responsibility for its own political future. Suppose Northvale offers a two-year post. Before the worker accepts, Northvale explains what happens when the post ends, whether family members can come, who can renew the permit and which decisions the worker can take part in. There is no promise of citizenship or a vote in national elections.
 
@@ -44,7 +44,7 @@ A [2025 Dutch government report, page 12](https://www.government.nl/site/binarie
 
 The UAE illustrates how a country can allow long residence without promising citizenship. Voting presents a further question. [Half the Federal National Council is elected through an electoral college and half is nominated by the rulers](https://u.ae/en/about-the-uae/the-uae-government/political-system-and-government). That arrangement tells us little about how a community with an equal vote for adult citizens should govern, or how freely a particular worker accepted their terms.
 
-## Does political attachment have to come first?
+## Does citizenship encourage political participation?
 
 In some Swiss municipalities, naturalisation applications once went to a popular vote. [Researchers compared applicants who narrowly won with those who narrowly lost](https://pubmed.ncbi.nlm.nih.gov/26417099/). Close results made the groups more comparable than a general comparison of citizens with non-citizens. Those who gained citizenship showed greater subsequent political participation, knowledge and confidence in their ability to influence politics.
 

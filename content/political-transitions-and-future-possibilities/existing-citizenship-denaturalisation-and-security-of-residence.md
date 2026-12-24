@@ -50,7 +50,7 @@ If the difficulty lasts for years, repeated short extensions can leave the same 
 
 ## What if an invitation expires?
 
-A published end date, refusal of renewal, revocation during the agreed period and removal of a permanent resident each need a separate decision. [Ten temporary contracts](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) can create reliance that a single visit does not. Do not cancel an indefinite status because preferences change. Preserve independent access to wages, legal advice and review. A grace period, payment of moving expenses or an offer of other accommodation may reduce disruption but cannot supply a lawful ground for removal.
+A published end date, refusal of renewal, revocation during the agreed period and removal of a permanent resident each need a separate decision. [Ten temporary contracts](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) can create reliance that a single visit does not. Do not cancel an indefinite status because preferences change. Preserve independent access to wages, legal advice and review. A grace period, payment of moving expenses or an offer of other accommodation may reduce disruption but cannot supply a lawful ground for removal.
 
 ## Refusal by a receiving state
 

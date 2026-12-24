@@ -113,8 +113,9 @@ Imagine a port where a community is losing pupils, members and authority over it
 | A people governs its own affairs | Who sets the curriculum, pays for it and can withdraw the power | A board may have authority on paper and no teachers. |
 | Residents have a say | Who can vote, stand, object and obtain a remedy | Equal weights can conceal exclusions from the register. |
 | Institutions endure by consent | Whether dissenters can replace leaders and reopen the settlement | A lack of complaints can reflect fear of speaking. |
+| Disputes stay peaceful | Who shares central power, [who has recently lost it](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md#does-sharing-power-reduce-the-risk-of-violence) and whether agreements are kept | A quiet year can follow a settlement that one side means to overturn. |
 
-Start with [the arithmetic of continuity](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md). Compare the current arrangement, an affordable change within it and a transfer of power. Keep the same families, budget and time period in each comparison. Where the ranking changes with the weight placed on an outcome, [show the trade-off](../superintelligence-and-nations/northvales-decision.md).
+Start with [the arithmetic of continuity](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md). Compare the current arrangement, an affordable change within it and a transfer of power. Keep the same families, budget and time period in each comparison. Where the ranking changes with the weight placed on an outcome, [show the trade-off](../superintelligence-and-nations/translation-or-teaching.md).
 
 ## Evidence does not eliminate differences in preference
 

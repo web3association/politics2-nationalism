@@ -14,7 +14,7 @@ Civic nationalism emphasises citizenship, institutions and participation in a sh
 
 ## Different priorities
 
-A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. Some communities may prefer a stricter form, such as blood-and-soil nationalism. These principles can also be combined rather than treated as mutually exclusive.
+A society prioritising openness, mobility and institutional inclusion may prefer civic nationalism. One prioritising language and a shared way of life may prefer cultural nationalism. One prioritising the continuity of a historical ancestral population may prefer ancestral nationalism. Some communities may prefer [a rule that requires both descent and roots in the homeland](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify). These principles can also be combined rather than treated as mutually exclusive.
 
 ## The difficulty of replacing an established model
 

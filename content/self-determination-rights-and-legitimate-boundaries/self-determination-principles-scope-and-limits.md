@@ -64,7 +64,7 @@ The central questions are:
 * Which group's continuity needs protection?
 * What makes one claim stronger than another?
 
-Historically rooted ancestral groups and distinct societies with long-developed cultural and political institutions are proposed here as the two most compelling groupings at the national level. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
+At the national level, two kinds of group have the strongest claims: historical peoples rooted in a homeland and distinct societies with long-developed cultural and political institutions. Each would lose something it could not rebuild elsewhere. Priority at that level does not exclude others. Local and regional self-government allow several groups, including those defined by civic, cultural or stricter preferences, to exercise self-determination within the same state.
 
 ## Protecting distinct peoples
 

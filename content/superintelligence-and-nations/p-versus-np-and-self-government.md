@@ -2,7 +2,7 @@
 description: "How a small region could run more of its own economy while still relying on neighbours to recognise qualifications and settle payments."
 ---
 
-# Could P = NP make Northvale more independent?
+# Could P = NP make small nations more independent?
 
 [Northvale](../introduction/a-simple-worked-example.md) is a fictional region of two million people with its own language and institutions. Imagine it can now plan the work of its port as well as the national transport ministry can. It still needs buyers abroad to pay its exporters and neighbouring ports to recognise its workers' qualifications. Which powers would actually give residents more control?
 
@@ -32,7 +32,7 @@ A buyer abroad may also say it has paid while the exporter has received nothing.
 
 For the port, favour local scheduling and shared recognition if residents can challenge refusals and choose another provider. Reconsider if a partner can [withhold payment to dictate unrelated policy](../governance-cohesion-and-national-policy/security-foreign-influence-and-public-accountability.md). Compare wages actually received, journeys preserved and refusals corrected in time under each arrangement. A case for changing one service leaves the [constitutional decision](../political-transitions-and-future-possibilities/constitutional-change-consent-and-democratic-legitimacy.md) to the people affected.
 
-## Would Northvale give its villages the same freedom?
+## Should a self-governing region share power with its villages?
 
 Take a village that wants to keep evening bus connections for shift workers. Northvale's new software can produce a timetable for each village in minutes. It could also impose one timetable everywhere. The villages need the right to choose, a share of the transport budget they can direct and a way to require the operator to carry out their choice.
 

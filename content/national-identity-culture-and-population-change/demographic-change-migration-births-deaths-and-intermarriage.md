@@ -28,6 +28,19 @@ If departures matter more than arrivals, reducing new admissions may make little
 
 A child of two peoples may be accepted by both. Under a rule requiring every ancestor to belong, the same child might qualify for neither. A change of rule could therefore look like rapid demographic change even if nobody moved. Report overlaps and check how families themselves identify. Do not force people into exclusive categories to make a forecast add up. [Northvale's two counts](../understanding-nations-and-nationalism/what-does-it-mean-for-a-people-to-continue.md) illustrate the arithmetic.
 
+## When can the membership rule matter more than migration?
+
+Suppose a people of 10,000 stays the same size while 50 newcomers settle each year for 30 years. At the end 1,500 of 11,500 adults are newcomers and the people makes up 87.0%. Settlement then stops. Each couple has two children, and people choose partners without regard to background.
+
+| Rule for membership | Adults | Their children | Their grandchildren |
+| --- | ---: | ---: | ---: |
+| At least one line to the people | 87.0% | 98.3% | More than 99.9% |
+| Every line to the people | 87.0% | 75.6% | 57.2% |
+
+Nobody moved during the last two generations. One rule soon includes almost everyone and stops distinguishing members from neighbours. The other shrinks the people by a third in two generations, with no further settlement and no loss of descendants. If everyone instead married within their own group, both rules would stay at 87.0%.
+
+The figures assume random partnering and equal family sizes, which real communities rarely have. The comparison still shows what to check first. A people worried about its numbers may gain more by recognising mixed families than by reducing arrivals. A people that values every line of descent has to accept that marriage alone can reduce its numbers, or ask its members to limit whom they marry.
+
 ## When does the electorate change?
 
 A rise in residents can leave a citizen electorate unchanged. A change to naturalisation law can enlarge it without migration. Even if the composition of the roll changes, turnout, views and alliances can also change. A forecast of a new majority has to specify all those steps. Ancestry alone cannot tell us how any individual will vote.

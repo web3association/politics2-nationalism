@@ -2,7 +2,7 @@
 description: "How residents with different preferences can use the same evidence to reach different conclusions about membership, immigration and culture."
 ---
 
-# How should Northvale decide?
+# Should a language budget favour translation or teaching?
 
 Northvale can make translation available in both districts and let each test how best to sustain its language. A common service and different local choices can coexist.
 

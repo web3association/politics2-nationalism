@@ -18,7 +18,7 @@ Specify language use at home, inclusion of newcomers, protection of rights, trus
 
 Use the [Magenta Book's evaluation methods](https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html) to choose a comparison suited to the available data. If trends were already diverging, the difference after the trial is a weak estimate of its effect. Repeat with another district, or stagger introduction where acceptable.
 
-A shared programme may lower costs where demand is similar. Preserve local alternatives where results depend on volunteers, geography or a minority dialect. Agree how a district can withdraw and how neighbours recover shared costs before expanding. [Northvale](northvales-decision.md) shows how priorities can change the choice even when the evidence is accepted.
+A shared programme may lower costs where demand is similar. Preserve local alternatives where results depend on volunteers, geography or a minority dialect. Agree how a district can withdraw and how neighbours recover shared costs before expanding. [Northvale](translation-or-teaching.md) shows how priorities can change the choice even when the evidence is accepted.
 
 ## What would better forecasts add?
 

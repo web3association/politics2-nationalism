@@ -14,6 +14,16 @@ Suppose Northvale has records for 1920 and 1950. One family was driven out in 19
 
 An earlier proposal would add anyone able to trace a line to a founding people abroad. This recognises emigrants and their descendants but still leaves a question about how much continuing attachment an overseas member needs to decide present local services. Compare a return right, membership of a cultural body and a vote on the budget. They need different justifications.
 
+## What happened when Estonia and Latvia used a fixed date?
+
+When Estonia recovered its independence it restored citizenship to people who had been citizens [before 16 June 1940](https://www.ecoi.net/en/file/local/2106050/RSCAS_GLOBALCIT_CR_2019_7.pdf#page=8) and to their descendants, whatever their ethnicity. The date marked the end of the independent state before its annexation by the Soviet Union. About 80,000 people who were not ethnic Estonians qualified. Those who had settled during Soviet rule had to apply for naturalisation, with conditions on residence and knowledge of Estonian.
+
+The rule restored the continuity of a political community that an occupation had interrupted. It also left almost a third of the population outside citizenship in 1992. The electoral roll for that year's constitutional referendum was [about 455,000 smaller](https://www.ecoi.net/en/file/local/2106050/RSCAS_GLOBALCIT_CR_2019_7.pdf#page=7) than the roll for the independence referendum in 1991, and every member of the parliament elected in 1992 was an ethnic Estonian. Non-citizens could vote in local elections, which eased some of the tension. By 2018 people without any citizenship made up 5.7% of the population.
+
+Latvia took a similar course. Its non-citizens hold a protected status but [cannot vote](https://www.mfa.gov.lv/en/society-integration-latvia). They still made up [8.7% of the population](https://stat.gov.lv/en/shrt/RIR2602) at the start of 2026. Children born to two non-citizens since January 2020 receive citizenship automatically unless their parents choose another.
+
+These cases give the strongest modern support for a fixed date and the clearest warning about it. The date recorded a real break in self-government and did not depend on ethnicity. Its effects have still lasted for more than a generation. Any similar rule should start with a secure status for everyone already living there, a workable route to citizenship and automatic citizenship for children born locally who would otherwise have none.
+
 ## What kind of relationship counts?
 
 | Rule | Strongest reason for it | Hard case |

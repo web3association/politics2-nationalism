@@ -40,6 +40,14 @@ Argues that liberal commitments to personal autonomy and national commitments to
 
 A liberal case for some group-specific rights, distinguishing national minorities from groups formed by immigration. Relevant to [assimilation, integration and multiculturalism](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) and to [minority protection](../self-determination-rights-and-legitimate-boundaries/oppression-internal-dissent-and-minority-protection.md).
 
+[**Aliens and Citizens: The Case for Open Borders**](https://doi.org/10.1017/S0034670500033817) **(1987), Joseph Carens**
+
+Argues that leading liberal theories support far more open borders than states allow, and compares inherited citizenship to feudal privilege. It tests the assumption that a community may choose its members, discussed in [liberalism, nationalism and the critiques](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md#must-a-border-be-justified-to-the-people-it-keeps-out).
+
+[**Democratic Theory and Border Coercion**](https://profs-polisci.mcgill.ca/abizadeh/Border%20Coercion%20Fulltext.htm) **(2008), Arash Abizadeh**
+
+Argues that border controls coerce outsiders, so the rules must be justified to them as well as to citizens. It is one of the strongest challenges to a nation's right to decide admission alone.
+
 ## Self-determination
 
 [**Charter of the United Nations, Article 1**](https://www.un.org/en/about-us/un-charter/full-text) **(1945), United Nations**
@@ -62,13 +70,17 @@ Read Articles 3–5, 14 and 33 together. They address self-determination, a peop
 
 Sections 6–9 cover the right of domicile and electoral participation. Section 69 requires agreement to change the Act. The [example of regional autonomy](../territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy.md) distinguishes entry to the electorate from the power to change the agreement.
 
+[**Secession**](https://plato.stanford.edu/entries/secession/), **Stanford Encyclopedia of Philosophy**
+
+Compares the view that a people may leave only to escape injustice with views based on choice and on nationhood. Read it with [when a people may leave a state](../territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood.md#when-may-a-people-leave-a-state).
+
 ## Elections, minority consent and equality
 
 [**General Comment No. 25**](https://hrlibrary.law.umn.edu/gencomm/hrcom25.htm) **(1996), UN Human Rights Committee**
 
 Explains how Article 25 applies to public participation and elections, including the need to justify qualifications and restrictions. Read alongside [ordinary voting rights](../immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md).
 
-[**International Convention on the Elimination of All Forms of Racial Discrimination**](https://cambodia.ohchr.org/sites/default/files/book/ICERD_2009E_0.pdf) **(1965), United Nations**
+[**International Convention on the Elimination of All Forms of Racial Discrimination**](https://hrlibrary.umn.edu/instree/d1cerd.htm) **(1965), United Nations**
 
 Articles 1, 2 and 5 help distinguish citizenship rules, distinctions involving descent and the political rights at stake. See [discrimination and equal treatment](../self-determination-rights-and-legitimate-boundaries/discrimination-prejudice-racism-and-equal-treatment.md).
 
@@ -76,11 +88,23 @@ Articles 1, 2 and 5 help distinguish citizenship rules, distinctions involving d
 
 Explains why specific ties to New Caledonia could be required for particular referendums. The Committee considered the scope of the vote and participation in other elections.
 
+[**Py v France**](https://hudoc.echr.coe.int/eng?i=001-67928) **(2005), European Court of Human Rights**
+
+Accepts a ten-year residence condition for elections to New Caledonia's Congress because of the territory's history and its stage of self-determination. Its reasoning relies on local circumstances, so it gives limited support elsewhere.
+
+[**Rice v Cayetano**](https://www.law.cornell.edu/supct/html/98-818.ZS.html) **(2000), Supreme Court of the United States**
+
+Strikes down an electorate limited by ancestry for a state agency serving Native Hawaiians. It is important evidence against assuming that a people's own electorate will survive a legal challenge.
+
 [**Tiina Sanila-Aikio v Finland**](https://juris.ohchr.org/casedetails/2563/en-US) **(2018), UN Human Rights Committee**
 
-Examines how decisions on the roll for the Sámi Parliament affected participation in an Indigenous people's representative institution. Compare [the powers involved in both cases](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md).
+Examines how decisions on the roll for the Sámi Parliament affected participation in an Indigenous people's representative institution. Compare [the powers involved in each case](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md).
 
 ## Residence, work and nationality
+
+[**Report on Citizenship Law: Estonia**](https://www.ecoi.net/en/file/local/2106050/RSCAS_GLOBALCIT_CR_2019_7.pdf) **(2019), Priit Järve and Vadim Poleshchuk, GLOBALCIT**
+
+Explains how Estonia restored citizenship to people who held it before June 1940 and their descendants, and what happened to residents left out. See [the lessons for a fixed date](../immigration-citizenship-and-the-rights-of-residents/descent-based-membership-boundaries-and-contested-cases.md#what-happened-when-estonia-and-latvia-used-a-fixed-date).
 
 [**Convention on the Reduction of Statelessness**](https://www.unhcr.org/sites/default/files/2025-02/1961-convention-reduction-statelessness.pdf#page=9) **(1961), United Nations**
 
@@ -88,7 +112,7 @@ Articles 1, 8 and 9 address children born without another nationality and limits
 
 [**Thematic Country of Origin Information Report on Palestinians and other foreign nationals in the UAE**](https://www.government.nl/site/binaries/site-content/collections/documents/2025/03/20/thematic-country-of-origin-information-report-on-palestinians-and-other-foreign-nationals-in-the-uae/Thematic%2BCountry%2Bof%2BOrigin%2BInformation%2BReport%2Bon%2BPalestinians%2Band%2Bother%2Bforeign%2Bnationals%2Bin%2Bthe%2BUAE.pdf#page=12) **(2025), Netherlands Ministry of Foreign Affairs**
 
-Page 12 provides qualitative evidence about grants of citizenship. Read it alongside the law and the alternative routes discussed in [the case of a repeatedly renewed invitation](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md). It supplies no rate for workers with decades of residence.
+Page 12 provides qualitative evidence about grants of citizenship. Read it alongside the law and the alternative routes discussed in [the case of a repeatedly renewed invitation](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md). It supplies no rate for workers with decades of residence.
 
 [**Naturalization fosters the long-term political integration of immigrants**](https://pubmed.ncbi.nlm.nih.gov/26417099/) **(2015), Jens Hainmueller, Dominik Hangartner and Giuseppe Pietrantuono**
 
@@ -115,6 +139,10 @@ Uses differences in access to classes in Denmark to investigate participation an
 [**Ethnic Diversity and Social Trust**](https://pure.au.dk/ws/files/230771020/Ethnic_Diversity_and_Social_Trust_Final_version_2020.pdf) **(2020), Peter Thisted Dinesen, Merlin Schaeffer and Kim Mannemar Sønderskov**
 
 A review and meta-analysis comparing measures of diversity, geographical scale and different kinds of trust. See [what a local association can tell a council](../governance-cohesion-and-national-policy/social-cohesion-conflict-and-institutional-trust.md).
+
+[**Why Do Ethnic Groups Rebel? New Data and Analysis**](https://doi.org/10.1017/S0043887109990219) **(2010), Lars-Erik Cederman, Andreas Wimmer and Brian Min**
+
+Links rebellion to exclusion from central power, especially recent loss of it. Compare it with [Territorial Autonomy in the Shadow of Conflict](https://econpapers.repec.org/RePEc:cup:apsrev:v:109:y:2015:i:02:p:354-370_00) (2015), which examines when autonomy prevents violence.
 
 ## Genetic ancestry
 

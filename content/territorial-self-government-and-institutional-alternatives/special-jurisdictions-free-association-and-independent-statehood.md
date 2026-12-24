@@ -90,6 +90,22 @@ A community may prefer this to devolution if it wants to negotiate as a party to
 
 Independence can give a people final domestic authority over its constitution, citizenship and future admission rules. That matters when control of settlement itself is the disputed power. A small state may still depend on its neighbours for transport, defence or access to work. Cost those dependencies and establish who would be entitled to citizenship before asking people to decide.
 
+## When may a people leave a state?
+
+[Theories of secession](https://plato.stanford.edu/entries/secession/) give three main answers.
+
+| View | A people may leave when | Hardest question |
+| --- | --- | --- |
+| Remedy for injustice | The state has done it serious and lasting wrong and nothing less would end it. | Must a people governed fairly stay for ever against its will? |
+| Choice | Most people in a territory want to leave and both states could still govern themselves well. | Could a district inside the new state leave on the same grounds? |
+| National self-determination | It is a nation, or a distinct people, with a claim to its own state. | What happens where two nations claim the same place? |
+
+The answers agree more than they seem to. Each allows a separation both sides accept. Each gives the strongest claim to a people that has suffered lasting injustice, wants to go and has a homeland it can govern. They divide over a people treated fairly that still wants to leave.
+
+Canada offers a way to handle that case. In 1998 its Supreme Court held that [Quebec could not leave unilaterally](https://www.constitutionalstudies.ca/2019/07/reference-re-quebec-secession-2/). It also held that a clear majority on a clear question would oblige the rest of the country to negotiate. The vote opens a process that must then settle debt, borders and the position of minorities.
+
+Prefer that route. It respects a lasting wish to leave without letting one vote decide what happens to everyone else. First test whether a [binding autonomy](devolution-federalism-and-regional-autonomy.md#can-the-centre-take-the-power-back) would secure the powers sought. A state that refuses to negotiate, or repeatedly withdraws agreed powers, strengthens the case for leaving without its consent. The new state should offer its own minorities the protections its founders asked for.
+
 ## Recognition and territorial integrity
 
 Although new states are theoretically possible, their creation is unlikely in many present-day circumstances. The international system generally prioritises territorial integrity and stability.

@@ -37,7 +37,7 @@ This protects the status quo. That can be unjust where an earlier settlement dis
 
 ## What can different institutions protect?
 
-Under [section 69 of the Act on the Autonomy of Åland](https://www.finlex.fi/api/media/statute-foreign-language-translation/689007/mainPdf/main.pdf?timestamp=1991-08-15T21%3A00%3A00.000Z#page=29), changing the settlement requires corresponding decisions by Finland's Parliament under its constitutional procedure and by the Åland Parliament with at least two thirds of votes cast. [Åland's Parliament](https://www.lagtinget.ax/english/tasks-parliament) describes its actual responsibilities. The example shows how a territorial agreement can resist unilateral repeal. Northvale's dispersed families pose a different problem.
+A territory can be protected by requiring its parliament to agree to any change, as [Åland's settlement with Finland](devolution-federalism-and-regional-autonomy.md#can-the-centre-take-the-power-back) does. That works where a people forms most of a region. Northvale's families live among one another, so a regional parliament at the port would speak for both peoples and for neither.
 
 The [UN Declaration on the Rights of Indigenous Peoples](https://mandates.un.org/mandate/A/RES/61/295), particularly Articles 3–5, 14 and 33, connects self-government, institutions, education and membership with participation in the wider state. Its treatment of Indigenous peoples has a specific history and scope. A new association cannot establish an equivalent claim to public powers merely by adopting its terminology.
 

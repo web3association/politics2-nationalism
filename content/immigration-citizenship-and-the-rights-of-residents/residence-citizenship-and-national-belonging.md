@@ -61,7 +61,7 @@ A ten-year permit, an indefinitely renewable permit and a settled right of resid
 
 For genuinely temporary work, give each side clear terms and an enforceable remedy. Where the community relies on continuing settlement, offer a secure status, local participation and a fair way to seek citizenship. If citizenship remains closed, explain how settled people can challenge national policy and how their children can secure a nationality and a say in the only society they know. Reconsider a restriction when it makes exclusion hereditary.
 
-[Follow one household through repeated renewals](what-happens-when-a-temporary-stay-becomes-a-life.md) and compare [the commitments that survive a change of government](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
+[Follow one household through repeated renewals](when-should-temporary-workers-gain-a-right-to-stay.md) and compare [the commitments that survive a change of government](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 ## Membership and informed policy choices
 

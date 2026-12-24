@@ -29,7 +29,7 @@ The columns answer different questions. The same people may have good claims to 
 
 A numerical majority may let a people protect its interests through ordinary elections when its members agree. They might disagree on migration, taxation or which language to teach. A minority with guaranteed authority over a particular matter could have more reliable control of it. A guarantee that can be removed by a simple national majority offers much less.
 
-A mixed settlement can require both the common electorate and a people's assembly to agree before that authority moves. [Northvale's vote](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) shows that this gives some people additional influence over the transfer. It also shows why a veto over every annual budget would be much more expensive for other residents. If a court can already enforce the guarantee, show what separate consent would add.
+A mixed settlement can require both the common electorate and a people's assembly to agree before that authority moves. [Northvale's vote](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md) shows that this gives some people additional influence over the transfer. It also shows why a veto over every annual budget would be much more expensive for other residents. If a court can already enforce the guarantee, or [a two-thirds majority of all voters](../governance-cohesion-and-national-policy/what-does-a-protected-electorate-protect.md#would-a-larger-majority-do-the-same-job) would block the same transfers, show what separate consent would add.
 
 ## Which freedoms can conflict?
 

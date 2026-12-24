@@ -53,7 +53,7 @@ Representation is based on citizenship rather than ancestry. Citizens may become
 
 In a port where residents have several histories, one public citizenship gives people a reason to accept a loss today. They keep the same standing to organise and win tomorrow. A clear residence rule may be cheaper to administer than reconstructing missing family histories. If the state demands years of costly certificates, this advantage can disappear.
 
-A common status can also help attract people who want their children to have a secure home. It offers less to someone wanting only a short assignment. Compare the [actual routes to settlement](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md), including those who decline an offer.
+A common status can also help attract people who want their children to have a secure home. It offers less to someone wanting only a short assignment. Compare the [actual routes to settlement](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md), including those who decline an offer.
 
 The strongest objection comes from a smaller people that loses the same question at every election. Its members may be equals individually while the majority decides whether their assembly exists, whether its language can be used in a school and who moves into the region. Winning a different election later might come too late to restore the institution.
 

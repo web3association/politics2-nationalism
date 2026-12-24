@@ -55,7 +55,7 @@ A new settlement could have considerable practical independence while remaining 
 
 ## Ancestral communities
 
-People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change. They may choose stricter standards than a nation-state would, including blood-and-soil nationalism, where the people taking part want that.
+People with shared ancestry may organise locally to preserve identity, culture and norms. For historical populations with no other homeland, this can provide a way to maintain a preferred everyday environment without requiring immediate national change. They may choose stricter standards for their own association than a nation-state would, such as [both descent and roots in the homeland](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify), where the people taking part want that. Those standards cannot decide who may live, work or vote nearby.
 
 Ordinary association may be possible within existing arrangements. Special protections involving property, occupancy or public powers may require legal reform.
 

@@ -47,7 +47,7 @@ Settlement can affect a community's everyday environment even when newcomers are
 
 Territorial self-government can provide a means for communities to express and practise their preferences in areas with which they have an established connection. Its purpose may include protecting ancestral continuity, language, culture, heritage or institutions while retaining the ability to decide how those things develop.
 
-Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission, including stricter ancestral or blood-and-soil membership. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
+Different arrangements could accommodate different preferences. Some communities might welcome substantial settlement, while others might prefer more selective or limited admission, including [stricter rules of descent](../understanding-nations-and-nationalism/related-forms-of-nationalism-and-terminology.md#which-families-can-qualify) for their own institutions. This could give people opportunities to seek communities whose arrangements they support and reconsider their choices as their preferences change.
 
 However, authority over land use or public services does not automatically establish authority over entry, residence or settlement. Those powers require separate justification, particularly where other people already have homes, property or substantial connections within the territory. The broader importance of selective admission is discussed in [Membership boundaries and freedom of association](../self-determination-rights-and-legitimate-boundaries/membership-boundaries-and-freedom-of-association.md).
 
@@ -68,7 +68,7 @@ A territorial claim becomes stronger where it is supported by longstanding resid
 
 ## Settler populations and established societies
 
-Settler populations may develop distinct societies over generations. Their claims can concern both the society they created and continuity of its founding population. Relevant interests include Infrastructure and land development, institutions, historical contributions, cultural traditions or a shared way of life.
+Settler populations may develop distinct societies over generations. Their claims can concern both the society they created and continuity of its founding population. Relevant interests include infrastructure and land development, institutions, historical contributions, cultural traditions or a shared way of life.
 
 A society may have been established by one ancestral population or several. Its members may also have ancestral homelands elsewhere. These circumstances distinguish a claim based on an established society from a claim concerning an ancestral population in its original homeland.
 

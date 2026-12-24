@@ -26,7 +26,15 @@ If the dispute concerns who may settle in the homeland, a school guarantee offer
 
 [Michael Walzer's discussion of membership](https://www.hachettebookgroup.com/titles/michael-walzer/spheres-of-justice/9780465081899/) gives political communities considerable discretion over admission while challenging the permanent exclusion of people they recruit to live and work there. A community can choose fewer future invitations and offer a more secure future to those it already relies on.
 
-The strongest objection comes from a community offering an explicitly temporary exchange. People can benefit from work abroad and want to return home. Requiring every invitation to confer political membership could remove opportunities both sides want. That argument carries more weight when a person has real alternatives, can leave safely and can enforce the agreement. [Twenty years of renewals](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) or a child growing up locally change the question.
+The strongest objection comes from a community offering an explicitly temporary exchange. People can benefit from work abroad and want to return home. Requiring every invitation to confer political membership could remove opportunities both sides want. That argument carries more weight when a person has real alternatives, can leave safely and can enforce the agreement. [Twenty years of renewals](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) or a child growing up locally change the question.
+
+## Must a border be justified to the people it keeps out?
+
+The arguments so far assume that a community may decide whom to admit. Some critics reject that starting point. [Joseph Carens](https://plato.stanford.edu/entries/immigration/) compares citizenship in a rich country to feudal privilege, an inherited status that shapes a person's chances in life. [Arash Abizadeh](https://profs-polisci.mcgill.ca/abizadeh/Border%20Coercion%20Fulltext.htm) argues that border controls use force against outsiders, so they must be justified to outsiders as well as citizens.
+
+The first argument is strongest against borders that protect wealth. It is weaker against a small people with one homeland, which openness could cost its only place of self-government. Sharing money, knowledge or access to work could answer the claim about life chances without settling who governs the homeland.
+
+The second is harder to answer because a poor people's border also turns someone away by force. A nation can justify a decision to outsiders without giving them a vote on it. It can publish its reasons, hear claims of refuge and family life and show that people have somewhere else to go. The fewer places that will take someone, the weaker each refusal becomes. A nation that gives no reasons fails even this modest test.
 
 ## Does a common rule favour one culture?
 

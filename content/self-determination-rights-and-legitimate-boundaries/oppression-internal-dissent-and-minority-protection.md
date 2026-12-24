@@ -24,7 +24,7 @@ Inward oppression occurs when institutions within a political community unfairly
 
 For example, a majority may support large-scale immigration and expansive naturalisation while a substantial minority of the historical population opposes the resulting changes. Losing a particular vote does not by itself constitute oppression.
 
-The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life. The same would be true if an ancestral or blood-and-soil majority left people who prefer civic or liberal arrangements with no such mechanism.
+The concern arises when the affected population has no meaningful or enduring national, regional or local mechanism through which to preserve its preferred way of life. The same would be true if an ancestral majority left people who prefer civic or liberal arrangements with no such mechanism.
 
 ## When does a defeat become exclusion?
 
@@ -38,7 +38,7 @@ Individuals and communities may legitimately advocate different approaches to na
 
 These positions should be discussed and assessed according to their principles, preferences and consequences rather than excluded from debate.
 
-A long-established population should be able to pursue a different political and demographic direction where there is clear and sustained support. The specific proposals concerning citizenship, repatriation and national separation are addressed in the later pages on territorial arrangements and political transitions.
+A long-established population should be able to pursue a different political and demographic direction where there is clear and sustained support. Changes to [citizenship](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md) and [separation into different states](../territorial-self-government-and-institutional-alternatives/special-jurisdictions-free-association-and-independent-statehood.md#when-may-a-people-leave-a-state) raise further questions about people who already live there.
 
 ## Territorial differentiation
 
@@ -48,7 +48,7 @@ One response to sharply different preferences is territorial differentiation. Po
 * Decentralised authority.
 * Distinct political jurisdictions.
 
-Communities could gain greater control over immigration, settlement, cultural institutions and local government. Some territories may prioritise ancestral and cultural continuity, or adopt a stricter form such as blood-and-soil nationalism; others may adopt more pluralistic or liberal social models. This accommodates differences without requiring every part of a state to follow one arrangement, so that nobody's preference has to be imposed on anyone else.
+Communities could gain greater control over immigration, settlement, cultural institutions and local government. Some territories may prioritise ancestral and cultural continuity. Others may adopt more pluralistic or liberal social models. This accommodates differences without requiring every part of a state to follow one arrangement, so that nobody's preference has to be imposed on anyone else.
 
 ## Protecting dissent within communities
 

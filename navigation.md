@@ -45,7 +45,7 @@
 
 * [Immigration policy: scale, selection and duration](content/immigration-citizenship-and-the-rights-of-residents/immigration-policy-scale-selection-and-duration.md)
 * [Residence, citizenship and national belonging](content/immigration-citizenship-and-the-rights-of-residents/residence-citizenship-and-national-belonging.md)
-* [What happens when a temporary stay becomes a life?](content/immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md)
+* [When should temporary workers gain a right to stay?](content/immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md)
 * [Naturalisation and civic or cultural citizenship tests](content/immigration-citizenship-and-the-rights-of-residents/naturalisation-and-civic-or-cultural-citizenship-tests.md)
 * [Basic rights, public services and contribution-based benefits](content/immigration-citizenship-and-the-rights-of-residents/basic-rights-public-services-and-contribution-based-benefits.md)
 * [Voting, representation and eligibility for public office](content/immigration-citizenship-and-the-rights-of-residents/voting-representation-and-eligibility-for-public-office.md)
@@ -93,8 +93,8 @@
 * [What can communities learn from one another?](content/superintelligence-and-nations/comparing-communities.md)
 * [Would automation change the case for immigration?](content/superintelligence-and-nations/automation-and-migration.md)
 * [What happens to a shared language and culture?](content/superintelligence-and-nations/language-and-culture.md)
-* [Could P = NP make Northvale more independent?](content/superintelligence-and-nations/p-versus-np-and-self-government.md)
-* [How should Northvale decide?](content/superintelligence-and-nations/northvales-decision.md)
+* [Could P = NP make small nations more independent?](content/superintelligence-and-nations/p-versus-np-and-self-government.md)
+* [Should a language budget favour translation or teaching?](content/superintelligence-and-nations/translation-or-teaching.md)
 
 ## Evidence and technical reference
 

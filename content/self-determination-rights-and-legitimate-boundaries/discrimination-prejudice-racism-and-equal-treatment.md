@@ -12,7 +12,7 @@ Discrimination means treating people differently. In law the grounds, effect and
 
 People use racism to describe beliefs in racial superiority, hostility to people because of their background and practices that put racial or ethnic groups at a disadvantage. A community can value its own continuity without believing it superior. Someone excluded by its rules is still entitled to ask what the exclusion achieves and who bears the cost.
 
-[Articles 1, 2 and 5 of the International Convention on the Elimination of All Forms of Racial Discrimination](https://cambodia.ohchr.org/sites/default/files/book/ICERD_2009E_0.pdf) cover distinctions involving descent and national or ethnic origin and address purpose as well as effect. Article 1 also addresses distinctions between citizens and non-citizens, nationality rules and special measures. Check the state's obligations and the specific right affected. Describing a rule as a preference leaves those questions open.
+[Articles 1, 2 and 5 of the International Convention on the Elimination of All Forms of Racial Discrimination](https://hrlibrary.umn.edu/instree/d1cerd.htm) cover distinctions involving descent and national or ethnic origin and address purpose as well as effect. Article 1 also addresses distinctions between citizens and non-citizens, nationality rules and special measures. Check the state's obligations and the specific right affected. Describing a rule as a preference leaves those questions open.
 
 ## When is a distinction relevant?
 

@@ -30,9 +30,7 @@ A family tree may document a line of descent. [Kinship evidence](../evidence-and
 
 ## Blood-and-soil nationalism
 
-The term has a specific history. The [United States Holocaust Memorial Museum](https://www.ushmm.org/confront-antisemitism/origins-of-neo-nazi-and-white-supremacist-terms-and-symbols?sf109196458=1) explains the Nazi use of "blood and soil" to link racial ideology with territorial expansion. Calling any attachment to a homeland by this name would obscure that history and the very different reasons people seek self-government.
-
-In the narrower comparison here, the proposed rule combines descent from a particular people with rootedness in a place. Some versions require the person's own formative connection. A descendant who grew up abroad may fail the second test. A family rooted in the district for centuries could fail the first. The rule offers a close fit if both connections define a particular association. It creates serious questions of exclusion if the association controls public rights, housing or the only route to a school.
+Blood-and-soil nationalism, as used here, combines descent from a particular people with rootedness in a place. Some versions require the person's own formative connection. A descendant who grew up abroad may fail the second test. A family rooted in the district for centuries could fail the first. The rule offers a close fit if both connections define a particular association. It creates serious questions of exclusion if the association controls public rights, housing or the only route to a school.
 
 ## Which families can qualify?
 

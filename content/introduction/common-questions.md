@@ -18,7 +18,7 @@ Civic nationalism defines the nation through shared citizenship and institutions
 
 ## Which form of nationalism is best?
 
-Choose [civic membership](../three-models-of-national-membership/civic-nationalism.md) when shared citizenship defines the nation, [cultural membership](../three-models-of-national-membership/cultural-nationalism.md) when joining requires adopting practices open to newcomers and [ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) when the aim is the continuity of a particular people. [Combining them](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md) can serve a shared territory better if the division of power is clear and enforceable.
+It depends on which loss would matter most. [Civic membership](../three-models-of-national-membership/civic-nationalism.md) suits people who want one government answerable to everyone and can accept that its culture and population may change. [Cultural membership](../three-models-of-national-membership/cultural-nationalism.md) suits a people that wants its way of life to continue, whoever carries it, provided newcomers can learn it as fast as they arrive. [Ancestral membership](../three-models-of-national-membership/ancestral-nationalism.md) suits a historical people that would count the loss of its own descendants' self-government as a loss even if others kept its culture alive. [Compare what each protects and gives up](../comparative-evaluation-and-competing-arguments/context-dependent-conclusions-and-mixed-model-alternatives.md#which-model-fits-which-aim), including when several peoples share a territory.
 
 ## Does ancestral nationalism require a single bloodline?
 
@@ -42,11 +42,11 @@ Yes. Permission to work, secure settlement, citizenship, national belonging and 
 
 ## Has an invited worker agreed to remain outside national politics?
 
-Someone who understands a two-year offer and can decline it can accept a job without a promise of citizenship. [Repeated renewals](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) create new circumstances. Parents cannot agree to their children's exclusion as adults. A local voice may still leave a national authority unaccountable to the people whose residence it controls.
+Someone who understands a two-year offer and can decline it can accept a job without a promise of citizenship. [Repeated renewals](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) create new circumstances. Parents cannot agree to their children's exclusion as adults. A local voice may still leave a national authority unaccountable to the people whose residence it controls.
 
 ## Does long residence in the UAE lead to citizenship?
 
-Length of residence alone gives no guarantee. One route includes 30 years of lawful residence and other conditions, and a grant remains discretionary. Other routes differ. [The available evidence](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) describes rare grants without establishing a rate for long-serving workers. Citizenship and the electoral system require separate comparisons.
+Length of residence alone gives no guarantee. One route includes 30 years of lawful residence and other conditions, and a grant remains discretionary. Other routes differ. [The available evidence](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) describes rare grants without establishing a rate for long-serving workers. Citizenship and the electoral system require separate comparisons.
 
 ## Could inherited differences affect how people learn a language?
 

@@ -56,7 +56,7 @@ Civic tests can establish basic knowledge, language ability and some participati
 
 A successful applicant can later vote to change the institutions they understand. A citizen by birth can do the same. A test of constitutional knowledge establishes neither lifelong agreement nor a duty to support the government. Compare applicants' actual experience with that of citizens taking the same test, including how wording, fees, language and disability affect results.
 
-[Research on learning](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) distinguishes individual attainment from a claim about a population's capabilities. [The Swiss naturalisation comparison](what-happens-when-a-temporary-stay-becomes-a-life.md) also raises a question about direction of cause. Participation may grow after citizenship. Requiring it all to come first can turn the effects of exclusion into a reason to continue it.
+[Research on learning](../national-identity-culture-and-population-change/assimilation-integration-and-multiculturalism.md) distinguishes individual attainment from a claim about a population's capabilities. [The Swiss naturalisation comparison](when-should-temporary-workers-gain-a-right-to-stay.md) also raises a question about direction of cause. Participation may grow after citizenship. Requiring it all to come first can turn the effects of exclusion into a reason to continue it.
 
 ## Cultural naturalisation
 
@@ -80,7 +80,7 @@ None of these approaches reliably establishes that a person has adopted the cult
 
 ## Cultural change and testing standards
 
-Culture can change through technology, economic conditions and social preferences even within a homogeneous population. This makes it difficult to determine which version of the culture applicants should be expected to adopt. The relationship between culture, ancestry and genetic influences is discussed in [Cultural continuity, transmission and change](../national-identity-culture-and-population-change/cultural-continuity-transmission-and-change.md).
+Culture can change through technology, economic conditions and social preferences even within a homogeneous population. This makes it difficult to determine which version of the culture applicants should be expected to adopt. The relationship between culture, ancestry and genetic influences is discussed in [Ancestry, genetics, heritage and cultural identity](../national-identity-culture-and-population-change/ancestry-genetics-heritage-and-cultural-identity.md).
 
 ## Which practices may public authorities restrict?
 

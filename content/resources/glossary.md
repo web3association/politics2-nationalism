@@ -24,6 +24,7 @@ These terms describe how this documentation uses the words. Legal definitions va
 | Franchise | The right to vote and the conditions defining who holds it. |
 | Free association | An arrangement in which a self-governing territory is linked to another state while keeping its own constitution and powers. |
 | Genetic ancestry inference | Estimating a person's ancestry by comparing their genetic data with reference populations. |
+| Fixed date | The day used to decide whose descendants belong under rooted ancestry. Estonia used 16 June 1940 when it restored citizenship. |
 | Heritability | The share of observed variation in a trait attributed to genetic variation in a specified population and environment under a particular model. It cannot apportion the causes of a difference between group averages. |
 | Historical people | A community that understands itself as continuing across generations, often through family ties, common institutions and a relationship with a homeland. |
 | Integration | Newcomers taking part in national life while retaining aspects of their own culture. |
@@ -51,6 +52,7 @@ These terms describe how this documentation uses the words. Legal definitions va
 | Special jurisdiction | A territory with its own rules within a wider state, such as a special economic zone or charter city. |
 | State | A political and legal institution with authority over a territory and the people within it. |
 | Statelessness | Having no nationality recognised by any state. |
+| Supermajority | A required share of votes above half, such as two thirds. It can protect a large minority without identifying its members. |
 | Superintelligence | The capacity of advanced systems to carry out a wide range of intellectual tasks at a speed and scale beyond unaided human ability. |
 | Vote weight | How much each vote counts under the decision rule. Equal weight among voters leaves the choice of electorate to be justified. |
 

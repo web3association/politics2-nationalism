@@ -202,14 +202,14 @@ Any authorisation should specify its scope. Emergency measures require prompt in
 
 ## Compensation and responsibility for costs
 
-Where relocation is authorised for a community's benefit, that community should ordinarily bear the associated costs. Compensation could include:
+Where land is acquired for essential infrastructure, the authorities that benefit should ordinarily bear the costs. The same applies to a community that offers to help willing residents move. Compensation could include:
 
 * An above-market purchase price.
 * Moving expenses.
 * Replacement accommodation.
 * Support for future rent.
 
-Compensation can address losses and discourage unnecessary applications. It does not independently establish that displacement is justified. Questions involving national citizenship deprivation or international departure are addressed separately in [Existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
+Compensation can address losses and discourage unnecessary applications. It cannot justify a move intended to change who lives in an area. Questions involving national citizenship deprivation or international departure are addressed separately in [Existing citizenship, denaturalisation and security of residence](../political-transitions-and-future-possibilities/existing-citizenship-denaturalisation-and-security-of-residence.md).
 
 ## Competing claims
 

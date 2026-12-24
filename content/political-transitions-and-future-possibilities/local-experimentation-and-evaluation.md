@@ -78,7 +78,7 @@ Private association is different from governing everyone within a territory. The
 
 ## Internal disagreement
 
-Local communities are not necessarily unanimous. Residents may disagree about cultural expectations, spending, admission or the direction of the experiment. Local self-government therefore require:
+Local communities are not necessarily unanimous. Residents may disagree about cultural expectations, spending, admission or the direction of the experiment. Local self-government therefore requires:
 
 * Fair decision-making.
 * Minority protection in some cases.
@@ -94,7 +94,7 @@ Smaller communities may lack the revenue or expertise needed to exercise extensi
 
 ## Evaluation and revision
 
-Publish costs, a baseline and what would lead to continuation, revision or closure before recruiting participants. Include people who decline and people who leave in the account of who was reached. Do not assume that a comparison district stood still. [Northvale's two programmes](../superintelligence-and-nations/northvales-decision.md) rank differently depending on what residents want to achieve.
+Publish costs, a baseline and what would lead to continuation, revision or closure before recruiting participants. Include people who decline and people who leave in the account of who was reached. Do not assume that a comparison district stood still. [Northvale's two programmes](../superintelligence-and-nations/translation-or-teaching.md) rank differently depending on what residents want to achieve.
 
 Name the authority that can stop the trial and the service that will continue if it ends. Give pupils time to finish their term and arrange alternative teaching before withdrawing a contract. A new arrangement needs an appeal that remains available after the trial closes.
 
@@ -144,4 +144,4 @@ Successful local arrangements may attract wider support and influence national p
 
 Local experiments provide evidence and experience. They do not automatically settle every question involved in national change.
 
-A result may depend on local volunteers or transport links. Repeat [the comparison](../superintelligence-and-nations/comparing-communities.md) in a different setting before wider adoption and record the conditions for [ending a trial](../superintelligence-and-nations/northvales-decision.md).
+A result may depend on local volunteers or transport links. Repeat [the comparison](../superintelligence-and-nations/comparing-communities.md) in a different setting before wider adoption and record the conditions for [ending a trial](../superintelligence-and-nations/translation-or-teaching.md).

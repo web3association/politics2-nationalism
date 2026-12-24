@@ -52,4 +52,4 @@ This does not necessarily mean that everyone residing within a nation-state must
 
 A people can see itself as a nation while sharing a state with others. Its members can have a strong claim to choose their own representatives without a settled claim to every power of a state. Conversely, a citizen may be entitled to help replace the government while declining to identify with a historical nation.
 
-Follow [one household through the different statuses](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md). For each person ask who can grant or terminate the status, what decision that person can make, what the authority owes them and how to contest its answer.
+Follow [one household through the different statuses](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md). For each person ask who can grant or terminate the status, what decision that person can make, what the authority owes them and how to contest its answer.

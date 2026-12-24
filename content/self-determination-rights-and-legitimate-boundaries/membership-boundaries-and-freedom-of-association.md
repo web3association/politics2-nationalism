@@ -36,7 +36,7 @@ A league that controls every route into paid sport has more power over an exclud
 
 An association formed to keep a language in use can ask members to conduct meetings in it. Imagine it wins the contract to run the town's only school. A family asking for a place now depends on the association for a public service. The town can protect its teaching mission, fund language support and require fair admission and an appeal. The conditions for joining its committee need a separate defence.
 
-A business can also choose whom to recruit, subject to employment law. Once it sponsors a worker's permit it may influence that person's ability to stay in the country. Give [invited workers](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) a way to contest dismissal independent of the sponsor.
+A business can also choose whom to recruit, subject to employment law. Once it sponsors a worker's permit it may influence that person's ability to stay in the country. Give [invited workers](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) a way to contest dismissal independent of the sponsor.
 
 ## Nation-states
 
@@ -72,7 +72,7 @@ Entry, settlement and citizenship are distinct arrangements. Permission for one 
 
 In this sense, non-membership is the starting point. Admission occurs through the country's rules, permission or an applicable entitlement.
 
-The argument made here is that a nation should not face an open-ended obligation to create settlement or citizenship pathways for every willing outsider. Subject to its existing obligations, it should be able to decide that it wants fewer new associations or no additional discretionary settlement.
+A nation should not face an open-ended obligation to create settlement or citizenship pathways for every willing outsider. Subject to its existing obligations, it should be able to decide that it wants fewer new associations or no additional discretionary settlement.
 
 A population may be satisfied with its existing community. It need not regard every shortage or economic opportunity as a reason to redefine that community.
 
@@ -145,4 +145,4 @@ Immigration policy, local variation, regional arrangements and voluntary associa
 
 A population should be able to debate lower discretionary immigration openly and weigh continuity alongside prospective gains from recruitment. A serious objection is that a rule protecting insiders' freedom to associate may leave outsiders with little choice over where they can be safe, work or live with family. Consider the effect if every neighbouring state adopted the rule.
 
-The strongest disagreement often concerns people already invited. A community that has relied on [the same workers for decades](../immigration-citizenship-and-the-rights-of-residents/what-happens-when-a-temporary-stay-becomes-a-life.md) has continuing obligations to them. Compare [liberal arguments for national discretion and for a route to citizenship](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md).
+The strongest disagreement often concerns people already invited. A community that has relied on [the same workers for decades](../immigration-citizenship-and-the-rights-of-residents/when-should-temporary-workers-gain-a-right-to-stay.md) has continuing obligations to them. Compare [liberal arguments for national discretion and for a route to citizenship](../comparative-evaluation-and-competing-arguments/liberalism-nationalism-and-the-critiques.md).
